@@ -1,0 +1,4 @@
+#:schema https://schemas.cyber.mp/resource/schema.json
+
+server_script = ["./server/dist/index.js"]
+client_script = ["./client/dist/index.js"]

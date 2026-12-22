@@ -1,0 +1,4988 @@
+[
+  {
+    "id": "safehouses/dlc6_apart_cct_dtn",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": -1606.57,
+      "y": 359.04,
+      "z": 49.42
+    }
+  },
+  {
+    "id": "safehouses/dlc6_apart_hey_gle",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": -1525.41,
+      "y": -969.75,
+      "z": 87.37
+    }
+  },
+  {
+    "id": "safehouses/dlc6_apart_wat_nid",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": -1504.78,
+      "y": 2228.61,
+      "z": 22.27
+    }
+  },
+  {
+    "id": "safehouses/dlc6_apart_wbr_jpn",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": -784.79,
+      "y": 978.12,
+      "z": 28.21
+    }
+  },
+  {
+    "id": "safehouses/judys_apartment",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": -895.13,
+      "y": 1859.91,
+      "z": 43.12
+    }
+  },
+  {
+    "id": "safehouses/kerry_villa",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": 132.21,
+      "y": 1080.54,
+      "z": 202.8
+    }
+  },
+  {
+    "id": "safehouses/nomad_camp_01",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": 3436.59,
+      "y": -368.47,
+      "z": 133.62
+    }
+  },
+  {
+    "id": "safehouses/nomad_camp_02",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": 1789.38,
+      "y": 2249.47,
+      "z": 180.21
+    }
+  },
+  {
+    "id": "safehouses/river_trailer_park",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": 1236.1,
+      "y": -517.37,
+      "z": 38.41
+    }
+  },
+  {
+    "id": "safehouses/v_room",
+    "variant": "ApartmentVariant",
+    "position": {
+      "x": -1382.2,
+      "y": 1270.59,
+      "z": 123.06
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_02",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -150.47,
+      "y": -4424.42,
+      "z": 58.96
+    }
+  },
+  {
+    "id": "street_stories/sts_cct_dtn_02",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -1948.87,
+      "y": -32.81,
+      "z": 0.53
+    }
+  },
+  {
+    "id": "street_stories/sts_cct_dtn_04",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -2144.79,
+      "y": 471.9,
+      "z": 11.04
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_gle_01",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -1682.54,
+      "y": -972.96,
+      "z": 20.05
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_rey_01",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -981.8,
+      "y": 70.45,
+      "z": 52.59
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_rey_08",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -928.6,
+      "y": -199.38,
+      "z": 9.12
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_spr_01",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -2071.41,
+      "y": -993.99,
+      "z": 7.65
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_spr_06",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -2256.29,
+      "y": -405.17,
+      "z": 2.38
+    }
+  },
+  {
+    "id": "street_stories/sts_pac_wwd_05",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -508.66,
+      "y": -1917.34,
+      "z": 13.34
+    }
+  },
+  {
+    "id": "street_stories/sts_std_rcr_01",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": 131,
+      "y": -1591.18,
+      "z": 9.04
+    }
+  },
+  {
+    "id": "street_stories/sts_std_rcr_05",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": 258.62,
+      "y": -1800.64,
+      "z": -7.83
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_06",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -936.75,
+      "y": 1788.64,
+      "z": 32.36
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_07",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -1036.84,
+      "y": 1348.92,
+      "z": 13.29
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_08",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -1233.94,
+      "y": 1967.67,
+      "z": 7.87
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_101",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -1094.6,
+      "y": 1457.36,
+      "z": 16.06
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_107",
+    "variant": "BountyHuntVariant",
+    "position": {
+      "x": -1179.47,
+      "y": 1771.05,
+      "z": 23.37
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_05",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -101.09,
+      "y": -5216.22,
+      "z": 88.58
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_06",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": 2130.76,
+      "y": -1806.78,
+      "z": 66.7
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_08",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -1379.93,
+      "y": -3644.13,
+      "z": 55.01
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_09",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -2917.34,
+      "y": -4728.83,
+      "z": 67.87
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_rey_09",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -533.93,
+      "y": 1312.65,
+      "z": 46.7
+    }
+  },
+  {
+    "id": "street_stories/sts_std_rcr_02",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": 676.98,
+      "y": -1430.81,
+      "z": 29.82
+    }
+  },
+  {
+    "id": "street_stories/sts_std_rcr_03",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": 455.04,
+      "y": -1231.46,
+      "z": 28.59
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_01",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -1185.76,
+      "y": 1735.89,
+      "z": 23.48
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_02",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -1157.63,
+      "y": 2413.02,
+      "z": 7.11
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_lch_03",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -1894.72,
+      "y": 1245.03,
+      "z": 17.84
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_01",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -1209.09,
+      "y": 2267.99,
+      "z": 6.97
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_03",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -1499.15,
+      "y": 2207.09,
+      "z": 18.19
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_12",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -1846.66,
+      "y": 2254.36,
+      "z": 18.27
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_jpn_01",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -556.94,
+      "y": 690.6,
+      "z": 35.31
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_jpn_02",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -253.55,
+      "y": 1641.36,
+      "z": 36.33
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_jpn_05",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -502.93,
+      "y": 582.58,
+      "z": 26.76
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_jpn_09",
+    "variant": "ClientInDistressVariant",
+    "position": {
+      "x": -376.93,
+      "y": 1440.98,
+      "z": 36.3
+    }
+  },
+  {
+    "id": "minor_quests/mq001_scorpion",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 3328.83,
+      "y": -446.9,
+      "z": 135.55
+    }
+  },
+  {
+    "id": "minor_quests/mq002_veterans",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -357.26,
+      "y": -952.36,
+      "z": 6.62
+    }
+  },
+  {
+    "id": "minor_quests/mq003_orbitals",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -285.45,
+      "y": -1950.43,
+      "z": 11.44
+    }
+  },
+  {
+    "id": "minor_quests/mq005_alley",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1034.02,
+      "y": -81.44,
+      "z": 7.3
+    }
+  },
+  {
+    "id": "minor_quests/mq005_desert_quest_marker",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 2556.5,
+      "y": -1816.5,
+      "z": 91.51
+    }
+  },
+  {
+    "id": "minor_quests/mq006_rollercoaster",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -2391.48,
+      "y": -1952.9,
+      "z": 17.97
+    }
+  },
+  {
+    "id": "minor_quests/mq007_smartgun",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -995.71,
+      "y": -710.87,
+      "z": 8.26
+    }
+  },
+  {
+    "id": "minor_quests/mq008_party",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 504.4,
+      "y": -2120.2,
+      "z": 27.69
+    }
+  },
+  {
+    "id": "minor_quests/mq010_barry",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1395.43,
+      "y": 1301.77,
+      "z": 119.07
+    }
+  },
+  {
+    "id": "minor_quests/mq012_stud",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1444.59,
+      "y": 1480.5,
+      "z": 19.63
+    }
+  },
+  {
+    "id": "minor_quests/mq013_punks",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1022.07,
+      "y": -1563.99,
+      "z": 26.65
+    }
+  },
+  {
+    "id": "minor_quests/mq014_first",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1624.31,
+      "y": -386.77,
+      "z": -12.9
+    }
+  },
+  {
+    "id": "minor_quests/mq014_fourth",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 431.43,
+      "y": -2747.82,
+      "z": 171.99
+    }
+  },
+  {
+    "id": "minor_quests/mq014_second",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -303.91,
+      "y": 649.18,
+      "z": 50.86
+    }
+  },
+  {
+    "id": "minor_quests/mq014_third",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 45.84,
+      "y": 799.7,
+      "z": 132.04
+    }
+  },
+  {
+    "id": "minor_quests/mq016_bartmoss",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 1553.94,
+      "y": -1983.78,
+      "z": 73.44
+    }
+  },
+  {
+    "id": "minor_quests/mq021_guide",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 1793.45,
+      "y": 2233.61,
+      "z": 180.13
+    }
+  },
+  {
+    "id": "minor_quests/mq022_ezekiel",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -537.95,
+      "y": -740.44,
+      "z": 7.8
+    }
+  },
+  {
+    "id": "minor_quests/mq023_bootleg",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -678.49,
+      "y": 893.91,
+      "z": 12
+    }
+  },
+  {
+    "id": "minor_quests/mq025_arroyo_start",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -984.03,
+      "y": -1593.07,
+      "z": 10.63
+    }
+  },
+  {
+    "id": "minor_quests/mq025_fightclub_start",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -499.05,
+      "y": -1935.79,
+      "z": 8
+    }
+  },
+  {
+    "id": "minor_quests/mq025_glen_start",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1789.75,
+      "y": -1268.43,
+      "z": 21.92
+    }
+  },
+  {
+    "id": "minor_quests/mq025_kabuki_start",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1032.15,
+      "y": 1809.46,
+      "z": 45.82
+    }
+  },
+  {
+    "id": "minor_quests/mq025_pacifica_start",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -2119.39,
+      "y": -1999.27,
+      "z": 15.95
+    }
+  },
+  {
+    "id": "minor_quests/mq025_psycho_brawl",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1430.09,
+      "y": 1331.35,
+      "z": 120.99
+    }
+  },
+  {
+    "id": "minor_quests/mq026_prophet",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1554.16,
+      "y": 1197.29,
+      "z": 16.91
+    }
+  },
+  {
+    "id": "minor_quests/mq030_melisa",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1890.47,
+      "y": 79.21,
+      "z": 8.81
+    }
+  },
+  {
+    "id": "minor_quests/mq032_sacrum",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1921,
+      "y": 2765.42,
+      "z": 7.23
+    }
+  },
+  {
+    "id": "minor_quests/mq036_overload",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -694.51,
+      "y": 955.36,
+      "z": 12.01
+    }
+  },
+  {
+    "id": "minor_quests/mq037_brendan",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -693.13,
+      "y": 761.75,
+      "z": 35.69
+    }
+  },
+  {
+    "id": "minor_quests/mq037_theo",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -695.59,
+      "y": 761.43,
+      "z": 34.66
+    }
+  },
+  {
+    "id": "minor_quests/mq038_newer_identity",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1433.34,
+      "y": 1018.27,
+      "z": 16.52
+    }
+  },
+  {
+    "id": "minor_quests/mq040_biosculpt",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1259.15,
+      "y": -995.65,
+      "z": 13.97
+    }
+  },
+  {
+    "id": "minor_quests/mq046_cave_vehicle",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 1859.68,
+      "y": -62.25,
+      "z": 56.31
+    }
+  },
+  {
+    "id": "minor_quests/mq047_ad_vehicle",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": 3207.58,
+      "y": 649.35,
+      "z": 105.28
+    }
+  },
+  {
+    "id": "minor_quests/mq049_edgerunners",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -883.6,
+      "y": -1658.45,
+      "z": 11.35
+    }
+  },
+  {
+    "id": "minor_quests/q001_fistfight",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1430.18,
+      "y": 1330.82,
+      "z": 119.5
+    }
+  },
+  {
+    "id": "minor_quests/q001_wilson",
+    "variant": "DefaultQuestVariant",
+    "position": {
+      "x": -1449.96,
+      "y": 1318.04,
+      "z": 119.07
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_12_b",
+    "variant": "DefaultVariant",
+    "position": {
+      "x": -1566.2,
+      "y": 649.01,
+      "z": 15.84
+    }
+  },
+  {
+    "id": "service_points/bls_fixer",
+    "variant": "FixerVariant",
+    "position": {
+      "x": 2411.97,
+      "y": -796.43,
+      "z": 67
+    }
+  },
+  {
+    "id": "service_points/cct_fixer",
+    "variant": "FixerVariant",
+    "position": {
+      "x": -1969.88,
+      "y": 377.76,
+      "z": 8.06
+    }
+  },
+  {
+    "id": "service_points/hey_fixer",
+    "variant": "FixerVariant",
+    "position": {
+      "x": -1804.66,
+      "y": -1275.56,
+      "z": 21.84
+    }
+  },
+  {
+    "id": "service_points/std_fixer",
+    "variant": "FixerVariant",
+    "position": {
+      "x": 411.46,
+      "y": -2358.71,
+      "z": 182.03
+    }
+  },
+  {
+    "id": "service_points/std_fixer_default_off_variant",
+    "variant": "FixerVariant",
+    "position": {
+      "x": 411.46,
+      "y": -2358.71,
+      "z": 182.28
+    }
+  },
+  {
+    "id": "service_points/wat_fixer",
+    "variant": "FixerVariant",
+    "position": {
+      "x": -1142.47,
+      "y": 1568.52,
+      "z": 71.72
+    }
+  },
+  {
+    "id": "service_points/wat_fixer_intercom",
+    "variant": "FixerVariant",
+    "position": {
+      "x": -1160.02,
+      "y": 1584.65,
+      "z": 24.48
+    }
+  },
+  {
+    "id": "service_points/wbr_fixer",
+    "variant": "FixerVariant",
+    "position": {
+      "x": -671.49,
+      "y": 822.41,
+      "z": 19.76
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 1055.31,
+      "y": -713.43,
+      "z": 22.27
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 4331.69,
+      "y": -1279.82,
+      "z": 134.86
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 2292.98,
+      "y": 604.25,
+      "z": 101.05
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 2483.65,
+      "y": -2176.49,
+      "z": 181.99
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_12",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 4169.95,
+      "y": 97.77,
+      "z": 118.09
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_13",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 1486.03,
+      "y": -1399.13,
+      "z": 51.3
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_14",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 2983.42,
+      "y": -1953.06,
+      "z": 119.04
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_15",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 806.37,
+      "y": -2148.87,
+      "z": 173.5
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_16",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 3785.72,
+      "y": -2066.36,
+      "z": 124.96
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_19",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 4640.87,
+      "y": -311.1,
+      "z": 175.05
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_20",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 2843.3,
+      "y": -1267.8,
+      "z": 63.89
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_21",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 3669.53,
+      "y": 5.23,
+      "z": 141.17
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_23",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 4974.33,
+      "y": -683.22,
+      "z": 135.29
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 252.82,
+      "y": -2794.45,
+      "z": 69.58
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_03",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -753.27,
+      "y": -3640.95,
+      "z": 51.72
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1153.34,
+      "y": -3210.59,
+      "z": 42.13
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_06",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1032.45,
+      "y": -3335.63,
+      "z": 42.38
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_11",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 739.28,
+      "y": -3949.88,
+      "z": 173.86
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_12",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -811.03,
+      "y": -5712.55,
+      "z": 96.94
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_13",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1702.78,
+      "y": -5009.08,
+      "z": 80.42
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_14",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1298.06,
+      "y": -4222.75,
+      "z": 62.51
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_15",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -362.04,
+      "y": -2543.09,
+      "z": 27.23
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_16",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -473.81,
+      "y": -5657.46,
+      "z": 86.04
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1676.02,
+      "y": 23.3,
+      "z": 7.46
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_06",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1306.99,
+      "y": -46.75,
+      "z": 2.94
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_10",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1283.76,
+      "y": 350.71,
+      "z": 9.58
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_15",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1050.46,
+      "y": 76.92,
+      "z": 7.57
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_16",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1119.91,
+      "y": 545.57,
+      "z": 18.01
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_17",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1377.06,
+      "y": 610.48,
+      "z": 4.69
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1722.79,
+      "y": 508.03,
+      "z": 7.5
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2243.25,
+      "y": -2.07,
+      "z": 11.04
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1791.57,
+      "y": 70.91,
+      "z": 7.55
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_14",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1778.37,
+      "y": 737.09,
+      "z": 10.65
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_15",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2162.44,
+      "y": 584.21,
+      "z": 8.58
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_03",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1983.45,
+      "y": -1028.41,
+      "z": 7.63
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1724.03,
+      "y": -214.31,
+      "z": -13.43
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1246.2,
+      "y": -946.85,
+      "z": 31.42
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_11",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1569.31,
+      "y": -1047.95,
+      "z": 9.16
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_13",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1607.33,
+      "y": -1106.96,
+      "z": 10.45
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_15",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1413.86,
+      "y": -1216.19,
+      "z": 27.81
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_rey_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -841.64,
+      "y": 227.37,
+      "z": 13.65
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_rey_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1107.21,
+      "y": -203.49,
+      "z": -3.55
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_rey_03",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -958.11,
+      "y": -508.93,
+      "z": 20.07
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_rey_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -492.94,
+      "y": -127.58,
+      "z": 7.9
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_rey_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -953.84,
+      "y": -783.6,
+      "z": 9.27
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_spr_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2452.54,
+      "y": -830.06,
+      "z": 14.05
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_spr_03",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2260.93,
+      "y": -633.11,
+      "z": 7.4
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_spr_10",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2106.34,
+      "y": -759.8,
+      "z": 7.63
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_spr_12",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2197.58,
+      "y": -985.32,
+      "z": 36.16
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1214.83,
+      "y": -1721.5,
+      "z": 44.24
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_07",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1535,
+      "y": -1848.29,
+      "z": 73.55
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1981.59,
+      "y": -2173.87,
+      "z": 25.92
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_11",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1108.48,
+      "y": -1799.84,
+      "z": 44.1
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_wwd_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2792.69,
+      "y": -2372.05,
+      "z": 8.43
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_wwd_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2887.21,
+      "y": -2145.15,
+      "z": 1.09
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_wwd_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2573.98,
+      "y": -2420.95,
+      "z": 43
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_wwd_08",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -2466.88,
+      "y": -2880.47,
+      "z": 42.95
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -641.66,
+      "y": -685.73,
+      "z": 8.18
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -833.11,
+      "y": -914.09,
+      "z": 7.88
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -863.74,
+      "y": -1353.96,
+      "z": 7.79
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_08",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -516.07,
+      "y": -1815.06,
+      "z": 7.19
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -873.58,
+      "y": -1006.99,
+      "z": 11.4
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_10",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -738.44,
+      "y": -1782.01,
+      "z": 4.62
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_11",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -399.01,
+      "y": -1990.88,
+      "z": 7.63
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_12",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -25.76,
+      "y": -1001.51,
+      "z": 7.38
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 238.24,
+      "y": -1433.76,
+      "z": 9.55
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 468.11,
+      "y": -1439.39,
+      "z": 19.65
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_03",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 747.11,
+      "y": -1154.48,
+      "z": 28.98
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 645.19,
+      "y": -932.6,
+      "z": 28.58
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_05",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 298.14,
+      "y": -987.24,
+      "z": 20.46
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_06",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -45.3,
+      "y": -1417.84,
+      "z": -0.88
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_07",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -70.37,
+      "y": -1896.12,
+      "z": 2.62
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 983.12,
+      "y": -850.3,
+      "z": 32.31
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_14",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 193.67,
+      "y": -1508.1,
+      "z": 8.81
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_16",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -70.83,
+      "y": -2235.41,
+      "z": 7.13
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_17",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 1098.22,
+      "y": -1036.88,
+      "z": 29.59
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1113.8,
+      "y": 1194.8,
+      "z": 17.91
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_03",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -843.13,
+      "y": 1927.94,
+      "z": 35.83
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_06",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1016.34,
+      "y": 2030.17,
+      "z": 45.43
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_07",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -970.43,
+      "y": 1766.5,
+      "z": 36.65
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1165.15,
+      "y": 1495.73,
+      "z": 18.05
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_12",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1182.68,
+      "y": 1946.79,
+      "z": 20.2
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_16",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -923.88,
+      "y": 1708.64,
+      "z": 1.48
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1935.87,
+      "y": 1577.45,
+      "z": 8.93
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1307.67,
+      "y": 1432.53,
+      "z": 20.84
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_07",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1872.07,
+      "y": 1601.27,
+      "z": 10.19
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1785.43,
+      "y": 1251.86,
+      "z": 18.35
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_11",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1541.81,
+      "y": 1488.9,
+      "z": 24.32
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_12",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1270.84,
+      "y": 1764.13,
+      "z": 18.16
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_13",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1496.14,
+      "y": 1329.06,
+      "z": 24.11
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_14",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1283.22,
+      "y": 1590.77,
+      "z": 18.19
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1390.08,
+      "y": 2017.86,
+      "z": 27.56
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_07",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1611.48,
+      "y": 2494.29,
+      "z": 7.11
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_08",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1227.24,
+      "y": 2902.78,
+      "z": 7.16
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_09",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -738.3,
+      "y": 2526.21,
+      "z": 53.68
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_13",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1348.64,
+      "y": 2164.83,
+      "z": 16.67
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_14",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1234.1,
+      "y": 2684.76,
+      "z": 7.16
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_19",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -568.13,
+      "y": 1956.18,
+      "z": 38.15
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_20",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -367.53,
+      "y": 2304.93,
+      "z": 36.92
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_23",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -1305.78,
+      "y": 2417.53,
+      "z": 11.14
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_hil_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 347.65,
+      "y": -498.35,
+      "z": 7.25
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_hil_02",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 242.1,
+      "y": 52.05,
+      "z": 31.45
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_hil_03",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -196.64,
+      "y": 139,
+      "z": 14.66
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_hil_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -352.49,
+      "y": -4.54,
+      "z": 7.2
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_hil_06",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 565.78,
+      "y": -453.5,
+      "z": 6.63
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_01",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -375.27,
+      "y": 535.91,
+      "z": 30.18
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_06",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -205.39,
+      "y": 995.03,
+      "z": 65.52
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_08",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -650.76,
+      "y": 282.84,
+      "z": 20.18
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_12",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -647.66,
+      "y": 776.02,
+      "z": 34.31
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_13",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -396.95,
+      "y": 252.18,
+      "z": 22.82
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_15",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -728.87,
+      "y": 879.3,
+      "z": 21.42
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_16",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -582.25,
+      "y": 986.23,
+      "z": 20.05
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_19",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": -572.21,
+      "y": 1511.64,
+      "z": 37.25
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_nok_04",
+    "variant": "GangWatchVariant",
+    "position": {
+      "x": 576.66,
+      "y": 1172.6,
+      "z": 227.22
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_02",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 1242.78,
+      "y": -229.18,
+      "z": 36.28
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_03",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 4244.78,
+      "y": -901.95,
+      "z": 141.09
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_06",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 1032.74,
+      "y": -1489.53,
+      "z": 50.09
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_18",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 4689.61,
+      "y": -2007.51,
+      "z": 175.79
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_12",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1427.09,
+      "y": 694.75,
+      "z": 4.46
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_07",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1539.86,
+      "y": -635.6,
+      "z": 29.53
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_10",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -2032.42,
+      "y": -2232.87,
+      "z": 19.92
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_13",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1785.93,
+      "y": -1774.28,
+      "z": 57.49
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_07",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -949.28,
+      "y": -1505.59,
+      "z": 25.6
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_14",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -41.51,
+      "y": -430.97,
+      "z": 7.65
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_10",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 358.58,
+      "y": -2021.04,
+      "z": -2.89
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_12",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 69.73,
+      "y": -1725.63,
+      "z": -10.21
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_13",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 59.89,
+      "y": -1808.8,
+      "z": -9.4
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_05",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1010.64,
+      "y": 1660.99,
+      "z": 19.61
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_03",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1951.98,
+      "y": 997.51,
+      "z": 1.32
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_05",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1241.35,
+      "y": 1287.97,
+      "z": 17.23
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_15",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1417.95,
+      "y": 1872.3,
+      "z": 18.16
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_10",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -529.1,
+      "y": 2445.61,
+      "z": 57.67
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_12",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1516.47,
+      "y": 2571.16,
+      "z": 7.14
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_26",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -907.4,
+      "y": 2413.9,
+      "z": 34.51
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_27",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -1114,
+      "y": 3329.96,
+      "z": 9.3
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_hil_05",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 380.48,
+      "y": -271.95,
+      "z": 6.77
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_hil_05_01",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 351.18,
+      "y": -387.14,
+      "z": 7.45
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_07",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -757.49,
+      "y": 971.55,
+      "z": 12.01
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_09",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": -520.84,
+      "y": 155.4,
+      "z": 29.81
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_nok_01",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 262.39,
+      "y": 309.92,
+      "z": 78.37
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_nok_03",
+    "variant": "HiddenStashVariant",
+    "position": {
+      "x": 39.71,
+      "y": 1139.48,
+      "z": 139.75
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_07_01",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": 2544.03,
+      "y": -1697.54,
+      "z": 76.27
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_dtn_03",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -2143.37,
+      "y": 266.49,
+      "z": 8
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_08",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -2034.46,
+      "y": -1561.57,
+      "z": 12.19
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_11",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": 317.36,
+      "y": -1909.22,
+      "z": -5.88
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_03",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -1686.98,
+      "y": 2236.83,
+      "z": 18.18
+    }
+  },
+  {
+    "id": "minor_quests/ma_bls_ina_se1_07",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": 2544.03,
+      "y": -1697.54,
+      "z": 76.27
+    }
+  },
+  {
+    "id": "minor_quests/ma_bls_ina_se1_08",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": 2673.93,
+      "y": -567.06,
+      "z": 103.69
+    }
+  },
+  {
+    "id": "minor_quests/ma_bls_ina_se1_22",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": 4604.38,
+      "y": -1242.17,
+      "z": 142.75
+    }
+  },
+  {
+    "id": "minor_quests/ma_cct_dtn_03",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -2131.28,
+      "y": 298.16,
+      "z": 11.89
+    }
+  },
+  {
+    "id": "minor_quests/ma_cct_dtn_07",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -1669.38,
+      "y": 255.08,
+      "z": 8.2
+    }
+  },
+  {
+    "id": "minor_quests/ma_hey_spr_04",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -2236.34,
+      "y": -1312.22,
+      "z": 12.16
+    }
+  },
+  {
+    "id": "minor_quests/ma_hey_spr_06",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -2391.62,
+      "y": -1098.07,
+      "z": 15.68
+    }
+  },
+  {
+    "id": "minor_quests/ma_pac_cvi_08",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -1938.14,
+      "y": -1605.03,
+      "z": 6
+    }
+  },
+  {
+    "id": "minor_quests/ma_pac_cvi_15",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -2217.1,
+      "y": -1942.64,
+      "z": 7.74
+    }
+  },
+  {
+    "id": "minor_quests/ma_std_arr_06",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -638.26,
+      "y": -1335.79,
+      "z": 7.67
+    }
+  },
+  {
+    "id": "minor_quests/ma_std_rcr_11",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": 322.2,
+      "y": -1920.69,
+      "z": -6.69
+    }
+  },
+  {
+    "id": "minor_quests/ma_wat_kab_02",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -794.94,
+      "y": 1906.47,
+      "z": 53
+    }
+  },
+  {
+    "id": "minor_quests/ma_wat_kab_08",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -1093.42,
+      "y": 1547.02,
+      "z": 2.1
+    }
+  },
+  {
+    "id": "minor_quests/ma_wat_lch_06",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -2051.38,
+      "y": 1228.82,
+      "z": 3.89
+    }
+  },
+  {
+    "id": "minor_quests/ma_wat_nid_03",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -1697.47,
+      "y": 2242.81,
+      "z": 18.14
+    }
+  },
+  {
+    "id": "minor_quests/ma_wat_nid_15",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -1531.44,
+      "y": 2510.29,
+      "z": 7.12
+    }
+  },
+  {
+    "id": "minor_quests/ma_wat_nid_22",
+    "variant": "HuntForPsychoVariant",
+    "position": {
+      "x": -1096.73,
+      "y": 2812.55,
+      "z": 7.19
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_17",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": 2871.14,
+      "y": -1015.33,
+      "z": 68.37
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_07",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -248.89,
+      "y": -4880.77,
+      "z": 77.71
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_gle_02",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -1646.78,
+      "y": -1228.89,
+      "z": 25.5
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_rey_06",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -820.47,
+      "y": -392.95,
+      "z": 9.1
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_spr_11",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -2041.05,
+      "y": -1323.95,
+      "z": 7.29
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_12",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -2478.98,
+      "y": -2176.73,
+      "z": 20.22
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_wwd_02",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -2801.87,
+      "y": -2715.24,
+      "z": 22.31
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_03",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -597.76,
+      "y": -1035.63,
+      "z": 8.48
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_08",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -161.61,
+      "y": -2188.76,
+      "z": 5.73
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_rcr_18",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": 822.86,
+      "y": -1543.04,
+      "z": 47.48
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_11",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -920.1,
+      "y": 1708.67,
+      "z": 2.24
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_01",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -1546.9,
+      "y": 1815.05,
+      "z": 32.35
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_08",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -1603.39,
+      "y": 1534.26,
+      "z": 18.7
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_01",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -1730.03,
+      "y": 2447.3,
+      "z": 8.27
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_02",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -1806.01,
+      "y": 2544.14,
+      "z": 27.11
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_06",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -1159.2,
+      "y": 2441.73,
+      "z": 7.1
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_20",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": -554.54,
+      "y": 525.4,
+      "z": 18.28
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_nok_05",
+    "variant": "OutpostVariant",
+    "position": {
+      "x": 304.36,
+      "y": 1480.54,
+      "z": 163.15
+    }
+  },
+  {
+    "id": "minor_quests/sq025_resurgence",
+    "variant": "QuestionMarkVariant",
+    "position": {
+      "x": -1551.6,
+      "y": -159.2,
+      "z": 11.45
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_10",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": 2286.79,
+      "y": -1050.78,
+      "z": 55.5
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se1_11",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": 2877.86,
+      "y": -1592.85,
+      "z": 76.8
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_01",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": 287.01,
+      "y": -3280.77,
+      "z": 48.33
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_04",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1318.47,
+      "y": -2863.34,
+      "z": 34.86
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_08",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -421.88,
+      "y": -4252.24,
+      "z": 61
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_09",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1254.22,
+      "y": -3805.71,
+      "z": 50.85
+    }
+  },
+  {
+    "id": "minor_activities/ma_bls_ina_se5_10",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -683.22,
+      "y": -4606.75,
+      "z": 63.39
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_03",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -978.02,
+      "y": 459.9,
+      "z": -14.91
+    }
+  },
+  {
+    "id": "minor_activities/ma_cct_cpz_18",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1356.43,
+      "y": 444.38,
+      "z": 13.09
+    }
+  },
+  {
+    "id": "minor_activities/ma_hey_spr_01",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -2576.19,
+      "y": -90.4,
+      "z": -0.29
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_01",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -2148.89,
+      "y": -1829.36,
+      "z": 0.16
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_03",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1770.49,
+      "y": -1968.18,
+      "z": 44.8
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_cvi_14",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -2473.81,
+      "y": -1733.39,
+      "z": -9.38
+    }
+  },
+  {
+    "id": "minor_activities/ma_pac_wwd_03",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -2702.52,
+      "y": -2458.86,
+      "z": 26.73
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_04",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -493.7,
+      "y": -1145.92,
+      "z": 15.8
+    }
+  },
+  {
+    "id": "minor_activities/ma_std_arr_13",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -470.68,
+      "y": -943.81,
+      "z": 20.85
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_10",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1028.9,
+      "y": 1792.78,
+      "z": 74.08
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_13",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1122.94,
+      "y": 1644.39,
+      "z": -2.23
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_kab_15",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1110.26,
+      "y": 1413.16,
+      "z": 21.83
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_10",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1721.74,
+      "y": 1247.4,
+      "z": 18.19
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_lch_16",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1168.21,
+      "y": 905.39,
+      "z": 27.55
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_11",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -786.53,
+      "y": 1937.51,
+      "z": 38.41
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_16",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -964.05,
+      "y": 2773.66,
+      "z": 31.45
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_17",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -972.62,
+      "y": 2323.04,
+      "z": 30.56
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_21",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -1645.07,
+      "y": 2125.99,
+      "z": 18.12
+    }
+  },
+  {
+    "id": "minor_activities/ma_wat_nid_30",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -495.49,
+      "y": 1977.25,
+      "z": 42.44
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_04",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -452.22,
+      "y": 852.96,
+      "z": -2.3
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_jpn_17",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": -799.28,
+      "y": 1281.14,
+      "z": 47.65
+    }
+  },
+  {
+    "id": "minor_activities/ma_wbr_nok_02",
+    "variant": "ResourceVariant",
+    "position": {
+      "x": 203.22,
+      "y": 864.46,
+      "z": 162.93
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_07",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": 4962.89,
+      "y": -1572.48,
+      "z": 137.87
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_gle_06",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -1439.19,
+      "y": -1299.19,
+      "z": 48.18
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_rey_06",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -1108.05,
+      "y": -665.95,
+      "z": 9.41
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_spr_03",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -2472.02,
+      "y": -924.89,
+      "z": 9.38
+    }
+  },
+  {
+    "id": "street_stories/sts_std_arr_01",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -567.72,
+      "y": -817.88,
+      "z": 8.2
+    }
+  },
+  {
+    "id": "street_stories/sts_std_arr_06",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -650.15,
+      "y": -1153.92,
+      "z": 13.46
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_03",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -1182.66,
+      "y": 1122.27,
+      "z": 29.54
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_lch_05",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -1929.49,
+      "y": 1148.58,
+      "z": 13.27
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_hil_06",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": 413.7,
+      "y": -429.61,
+      "z": 3.86
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_hil_07",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -50.03,
+      "y": -275.95,
+      "z": 3.54
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_jpn_12",
+    "variant": "RetrievingVariant",
+    "position": {
+      "x": -785.68,
+      "y": 970.56,
+      "z": 17.06
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_03",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": 1914,
+      "y": -572.41,
+      "z": 54.74
+    }
+  },
+  {
+    "id": "street_stories/sts_cct_dtn_03",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": -1620.22,
+      "y": 396.04,
+      "z": 8.1
+    }
+  },
+  {
+    "id": "street_stories/sts_std_arr_05",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": -275.63,
+      "y": -1724.85,
+      "z": 9.86
+    }
+  },
+  {
+    "id": "street_stories/sts_std_arr_11",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": -226.04,
+      "y": -835.56,
+      "z": 259.95
+    }
+  },
+  {
+    "id": "street_stories/sts_std_rcr_04",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": 259.56,
+      "y": -1078.37,
+      "z": 21.35
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_102",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": -1028.36,
+      "y": 1240.76,
+      "z": 6.01
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_lch_01",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": -1392.2,
+      "y": 1962.47,
+      "z": -23.77
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_lch_06",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": -1742.57,
+      "y": 1516.23,
+      "z": 13.72
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_jpn_03",
+    "variant": "SabotageVariant",
+    "position": {
+      "x": 30.97,
+      "y": 1652.36,
+      "z": 128.86
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_foodshop_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": 1636.23,
+      "y": -798.96,
+      "z": 54.91
+    }
+  },
+  {
+    "id": "service_points/cct_cpz_foodstore_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1522.73,
+      "y": -325.51,
+      "z": -4.18
+    }
+  },
+  {
+    "id": "service_points/cct_cpz_foodstore_01_duplicate_hill",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -103.62,
+      "y": 219.31,
+      "z": 14.85
+    }
+  },
+  {
+    "id": "service_points/cct_dtn_food_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1620.6,
+      "y": 367.77,
+      "z": 8.11
+    }
+  },
+  {
+    "id": "service_points/cct_dtn_food_02",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1936.97,
+      "y": -38.5,
+      "z": -1.51
+    }
+  },
+  {
+    "id": "service_points/hey_gle_food_02",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1524.34,
+      "y": -1104.21,
+      "z": 9.14
+    }
+  },
+  {
+    "id": "service_points/hey_rey_food_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1256.64,
+      "y": -998.97,
+      "z": 12.16
+    }
+  },
+  {
+    "id": "service_points/hey_rey_food_02",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -795.81,
+      "y": -85.55,
+      "z": 8.7
+    }
+  },
+  {
+    "id": "service_points/std_arr_food_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -724.73,
+      "y": -998.76,
+      "z": 8
+    }
+  },
+  {
+    "id": "service_points/wat_awf_food_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -2205.34,
+      "y": 1765.95,
+      "z": 20.2
+    }
+  },
+  {
+    "id": "service_points/wat_kab_foodshop_02",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1172.29,
+      "y": 1572.53,
+      "z": 25.06
+    }
+  },
+  {
+    "id": "service_points/wat_kab_foodshop_04",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1031.79,
+      "y": 1351.06,
+      "z": 5.28
+    }
+  },
+  {
+    "id": "service_points/wat_lch_foodshop_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1448.66,
+      "y": 1010.64,
+      "z": 16.65
+    }
+  },
+  {
+    "id": "service_points/wat_lch_foodshop_03",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1645.77,
+      "y": 1005.44,
+      "z": 28.89
+    }
+  },
+  {
+    "id": "service_points/wat_nid_foodshop_02",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -1714.71,
+      "y": 2223.47,
+      "z": 86.2
+    }
+  },
+  {
+    "id": "service_points/wbr_hil_foodshop_01",
+    "variant": "ServicePointBarVariant",
+    "position": {
+      "x": -258.12,
+      "y": -53.29,
+      "z": 0.87
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_clothingshop_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": 1208.05,
+      "y": -563.73,
+      "z": 33.26
+    }
+  },
+  {
+    "id": "service_points/cct_cpz_clothingstore_02",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -1574.84,
+      "y": -282.1,
+      "z": -4.44
+    }
+  },
+  {
+    "id": "service_points/cct_dtn_cloth_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -1888.27,
+      "y": 79.23,
+      "z": 8.86
+    }
+  },
+  {
+    "id": "service_points/hey_spr_cloth_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -2439.66,
+      "y": -667.72,
+      "z": 6.92
+    }
+  },
+  {
+    "id": "service_points/pac_cvi_clothing_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -2475.93,
+      "y": -2539.3,
+      "z": 16.96
+    }
+  },
+  {
+    "id": "service_points/std_arr_cloth_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -1014.44,
+      "y": -1560.44,
+      "z": 27.15
+    }
+  },
+  {
+    "id": "service_points/std_rcr_cloth_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": 254.25,
+      "y": -1470.2,
+      "z": 9.52
+    }
+  },
+  {
+    "id": "service_points/wat_kab_clothingshop_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -1122.03,
+      "y": 1752.62,
+      "z": 33.84
+    }
+  },
+  {
+    "id": "service_points/wat_lch_clothingshop_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -1525.49,
+      "y": 1702.87,
+      "z": 20.12
+    }
+  },
+  {
+    "id": "service_points/wat_nid_clothingshop_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -1899.01,
+      "y": 2503.15,
+      "z": 18.26
+    }
+  },
+  {
+    "id": "service_points/wbr_hil_clothingshop_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -229.94,
+      "y": -34.18,
+      "z": 0.86
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_cloth_01",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -684.71,
+      "y": 1236.12,
+      "z": 37.97
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_cloth_02",
+    "variant": "ServicePointClothesVariant",
+    "position": {
+      "x": -670.29,
+      "y": 913.53,
+      "z": 11.43
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_foodshop_02",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": 1198.75,
+      "y": -549.42,
+      "z": 32.77
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_foodshop_03",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": 1482.98,
+      "y": -1401.15,
+      "z": 51.59
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se5_foodshop_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -3491.66,
+      "y": -4010.19,
+      "z": 77.74
+    }
+  },
+  {
+    "id": "service_points/cct_cpz_foodstore_02",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1540.68,
+      "y": -304.29,
+      "z": -4.43
+    }
+  },
+  {
+    "id": "service_points/cct_cpz_foodstore_02_duplicate_hill",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1540.68,
+      "y": -304.29,
+      "z": -4.43
+    }
+  },
+  {
+    "id": "service_points/hey_gle_food_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1726.57,
+      "y": -1247.63,
+      "z": 21.85
+    }
+  },
+  {
+    "id": "service_points/hey_rey_03_food",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -923.57,
+      "y": -213.2,
+      "z": 8.77
+    }
+  },
+  {
+    "id": "service_points/hey_rey_food_04",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -882.55,
+      "y": -667.43,
+      "z": 8.21
+    }
+  },
+  {
+    "id": "service_points/hey_spr_food_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -2408,
+      "y": -540.69,
+      "z": 6.89
+    }
+  },
+  {
+    "id": "service_points/pac_cvi_food_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1924.7,
+      "y": -1914.2,
+      "z": 49.3
+    }
+  },
+  {
+    "id": "service_points/std_arr_food_02",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -985.82,
+      "y": -1157.4,
+      "z": 12.61
+    }
+  },
+  {
+    "id": "service_points/std_arr_food_03",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1021.76,
+      "y": -1563.61,
+      "z": 28.09
+    }
+  },
+  {
+    "id": "service_points/std_arr_food_04",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -537.95,
+      "y": -740.44,
+      "z": 7.8
+    }
+  },
+  {
+    "id": "service_points/std_rcr_foodshop_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": 324.24,
+      "y": -1626.88,
+      "z": 9.3
+    }
+  },
+  {
+    "id": "service_points/wat_kab_foodshop_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1170.47,
+      "y": 2025.27,
+      "z": 7.79
+    }
+  },
+  {
+    "id": "service_points/wat_kab_foodshop_03",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1234.12,
+      "y": 1983.71,
+      "z": 8.02
+    }
+  },
+  {
+    "id": "service_points/wat_lch_foodshop_02",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1929.58,
+      "y": 1149.43,
+      "z": 13.9
+    }
+  },
+  {
+    "id": "service_points/wat_nid_foodshop_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -1913.47,
+      "y": 2740.62,
+      "z": 10.45
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_food_01",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -651.53,
+      "y": 926.33,
+      "z": 9.4
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_food_02",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -690.46,
+      "y": 774.32,
+      "z": 36.26
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_food_03",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -645.25,
+      "y": 850.7,
+      "z": 18.9
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_food_04",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -483.59,
+      "y": 582.26,
+      "z": 31.3
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_foodshop_05",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -970.8,
+      "y": 1721.65,
+      "z": 14.34
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_foodshop_05_japantown",
+    "variant": "ServicePointFoodVariant",
+    "position": {
+      "x": -580.14,
+      "y": 1279.45,
+      "z": 32.99
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_gunsmith_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": 3429.58,
+      "y": -370.45,
+      "z": 134.2
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_gunsmith_01b",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": 1794.14,
+      "y": 2257.44,
+      "z": 180.76
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se5_gunsmith_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -1845.91,
+      "y": -4258.67,
+      "z": 74.04
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se_gunsmith_02",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": 1677.11,
+      "y": -774.73,
+      "z": 50.52
+    }
+  },
+  {
+    "id": "service_points/cct_dtn_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -1771.71,
+      "y": 223.97,
+      "z": 43.73
+    }
+  },
+  {
+    "id": "service_points/hey_gle_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -1896.98,
+      "y": -1019.22,
+      "z": 7.69
+    }
+  },
+  {
+    "id": "service_points/hey_rey_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -907.53,
+      "y": -706.06,
+      "z": 8.27
+    }
+  },
+  {
+    "id": "service_points/hey_spr_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -2402.42,
+      "y": -628.08,
+      "z": 6.8
+    }
+  },
+  {
+    "id": "service_points/pac_wwd_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -2440.76,
+      "y": -2401.44,
+      "z": 17.36
+    }
+  },
+  {
+    "id": "service_points/std_arr_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -995.68,
+      "y": -1588.05,
+      "z": 26.79
+    }
+  },
+  {
+    "id": "service_points/std_rcr_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": 572.09,
+      "y": -2204,
+      "z": 35.37
+    }
+  },
+  {
+    "id": "service_points/wat_kab_gun_trainer_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -1208.45,
+      "y": 2046.44,
+      "z": 8
+    }
+  },
+  {
+    "id": "service_points/wat_kab_gunsmith_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -1208.45,
+      "y": 2046.44,
+      "z": 8
+    }
+  },
+  {
+    "id": "service_points/wat_kab_gunsmith_02",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -830.75,
+      "y": 2202.9,
+      "z": 54.84
+    }
+  },
+  {
+    "id": "service_points/wat_lch_gunsmith_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -1449.99,
+      "y": 1317.98,
+      "z": 119.13
+    }
+  },
+  {
+    "id": "service_points/wat_nid_gunsmith_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -1890.51,
+      "y": 2730.49,
+      "z": 6.97
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_guns_01",
+    "variant": "ServicePointGunsVariant",
+    "position": {
+      "x": -457.71,
+      "y": 1452.42,
+      "z": 37.38
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_junkshop_01",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": 1386.61,
+      "y": -1673.91,
+      "z": 51.3
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se5_junkshop_01",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": -986.34,
+      "y": -4417.85,
+      "z": 64.31
+    }
+  },
+  {
+    "id": "service_points/hey_gle_junkshop_01",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": -1844.66,
+      "y": -583.41,
+      "z": 8.12
+    }
+  },
+  {
+    "id": "service_points/hey_rey_junkshop_01",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": -863.27,
+      "y": 132.18,
+      "z": 7.77
+    }
+  },
+  {
+    "id": "service_points/wat_kab_junkshop_01",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": -1022.67,
+      "y": 1440.83,
+      "z": 16.5
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_junk_01",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": -668.11,
+      "y": 852.38,
+      "z": 19.5
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_junk_02",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": -613.74,
+      "y": 810.9,
+      "z": 17.92
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_junk_03",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": 50.68,
+      "y": 1632.97,
+      "z": 126.57
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_tech_01",
+    "variant": "ServicePointJunkVariant",
+    "position": {
+      "x": -677.67,
+      "y": 915.95,
+      "z": 11.43
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_medicstore_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": 3443.77,
+      "y": -1981.35,
+      "z": 100.29
+    }
+  },
+  {
+    "id": "service_points/cct_cpz_medicstore_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -1127.96,
+      "y": 231.77,
+      "z": 5.18
+    }
+  },
+  {
+    "id": "service_points/cct_dtn_medic_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -1883.49,
+      "y": 379.38,
+      "z": 27.72
+    }
+  },
+  {
+    "id": "service_points/hey_spr_medic_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -2185.89,
+      "y": -940.92,
+      "z": 7.99
+    }
+  },
+  {
+    "id": "service_points/pac_cvi_medic_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -1901.88,
+      "y": -1898.78,
+      "z": 49.37
+    }
+  },
+  {
+    "id": "service_points/std_arr_medic_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -1005.25,
+      "y": -1573.43,
+      "z": 26.8
+    }
+  },
+  {
+    "id": "service_points/std_rcr_medic_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": 433.55,
+      "y": -1445.1,
+      "z": 15.2
+    }
+  },
+  {
+    "id": "service_points/wat_kab_medicstore_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -954.55,
+      "y": 1778.12,
+      "z": 22.88
+    }
+  },
+  {
+    "id": "service_points/wat_lch_medicstore_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -1703.73,
+      "y": 1252.97,
+      "z": 20.13
+    }
+  },
+  {
+    "id": "service_points/wat_nid_medicstore_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -1585.06,
+      "y": 2076.76,
+      "z": 18.24
+    }
+  },
+  {
+    "id": "service_points/wat_nid_medicstore_02",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -1933.19,
+      "y": 2744.04,
+      "z": 10.94
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_medic_01",
+    "variant": "ServicePointMedsVariant",
+    "position": {
+      "x": -436.54,
+      "y": 1433.76,
+      "z": 37.28
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se5_melee_01",
+    "variant": "ServicePointMeleeTrainerVariant",
+    "position": {
+      "x": 138.53,
+      "y": -4670.82,
+      "z": 55.09
+    }
+  },
+  {
+    "id": "service_points/pac_wwd_ripperdoc_01",
+    "variant": "ServicePointMeleeTrainerVariant",
+    "position": {
+      "x": -2531.19,
+      "y": -2465.05,
+      "z": 17.52
+    }
+  },
+  {
+    "id": "service_points/std_arr_melee_01",
+    "variant": "ServicePointMeleeTrainerVariant",
+    "position": {
+      "x": -511.22,
+      "y": -1914.55,
+      "z": 7.97
+    }
+  },
+  {
+    "id": "service_points/wat_lch_melee_01",
+    "variant": "ServicePointMeleeTrainerVariant",
+    "position": {
+      "x": -1430.22,
+      "y": 1338.43,
+      "z": 119.13
+    }
+  },
+  {
+    "id": "service_points/wat_lch_melee_02",
+    "variant": "ServicePointMeleeTrainerVariant",
+    "position": {
+      "x": -1894.77,
+      "y": 1253.79,
+      "z": 18.28
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_ws_melee_01",
+    "variant": "ServicePointMeleeTrainerVariant",
+    "position": {
+      "x": -334.88,
+      "y": 562.98,
+      "z": 38.39
+    }
+  },
+  {
+    "id": "service_points/hey_rey_netrunner_01_mp",
+    "variant": "ServicePointNetTrainerVariant",
+    "position": {
+      "x": -854.42,
+      "y": -387.33,
+      "z": 8.53
+    }
+  },
+  {
+    "id": "service_points/pac_cvi_tech_01",
+    "variant": "ServicePointNetTrainerVariant",
+    "position": {
+      "x": -1907.14,
+      "y": -1925.46,
+      "z": 48.95
+    }
+  },
+  {
+    "id": "service_points/wat_kab_netrunner_01",
+    "variant": "ServicePointNetTrainerVariant",
+    "position": {
+      "x": -1177.99,
+      "y": 2039.44,
+      "z": 20.15
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_netrun_01",
+    "variant": "ServicePointNetTrainerVariant",
+    "position": {
+      "x": -354.21,
+      "y": 1366.49,
+      "z": 42.13
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_netrun_02",
+    "variant": "ServicePointNetTrainerVariant",
+    "position": {
+      "x": -487,
+      "y": 578.3,
+      "z": 27.33
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_poor_prostitute_female",
+    "variant": "ServicePointProstituteVariant",
+    "position": {
+      "x": -650.55,
+      "y": 841.67,
+      "z": 20.62
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_poor_prostitute_male",
+    "variant": "ServicePointProstituteVariant",
+    "position": {
+      "x": -660.01,
+      "y": 850.1,
+      "z": 20.55
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_rich_prostitute_female",
+    "variant": "ServicePointProstituteVariant",
+    "position": {
+      "x": -331.75,
+      "y": 231.97,
+      "z": 190.08
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_rich_prostitute_male",
+    "variant": "ServicePointProstituteVariant",
+    "position": {
+      "x": -317.68,
+      "y": 236.68,
+      "z": 190.18
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_ripperdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": 3441.86,
+      "y": -385.3,
+      "z": 135.58
+    }
+  },
+  {
+    "id": "service_points/bls_ina_se1_ripperdoc_01b",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": 1814.84,
+      "y": 2276.16,
+      "z": 182.27
+    }
+  },
+  {
+    "id": "service_points/cct_dtn_ripdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -2414.21,
+      "y": 393.02,
+      "z": 11.89
+    }
+  },
+  {
+    "id": "service_points/hey_spr_ripperdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -2362.65,
+      "y": -926.91,
+      "z": 12.52
+    }
+  },
+  {
+    "id": "service_points/pac_wwd_medic_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -2606.8,
+      "y": -2500.2,
+      "z": 17.7
+    }
+  },
+  {
+    "id": "service_points/std_arr_rippdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -1070.34,
+      "y": -1272.81,
+      "z": 11.46
+    }
+  },
+  {
+    "id": "service_points/std_rcr_ripperdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": 584.93,
+      "y": -2180.19,
+      "z": 44.23
+    }
+  },
+  {
+    "id": "service_points/wat_kab_ripperdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -1035.29,
+      "y": 1447.22,
+      "z": 0.46
+    }
+  },
+  {
+    "id": "service_points/wat_kab_ripperdoc_02",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -1093.87,
+      "y": 2148.54,
+      "z": 13.33
+    }
+  },
+  {
+    "id": "service_points/wat_kab_ripperdoc_03",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -1241.85,
+      "y": 1946.01,
+      "z": 8.05
+    }
+  },
+  {
+    "id": "service_points/wat_lch_ripperdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -1546.81,
+      "y": 1231.62,
+      "z": 11.58
+    }
+  },
+  {
+    "id": "service_points/wat_nid_ripperdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -1689.45,
+      "y": 2384.87,
+      "z": 17.79
+    }
+  },
+  {
+    "id": "service_points/wbr_hil_ripperdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -37.56,
+      "y": -51.39,
+      "z": 7.18
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_netrunner_02",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -574.27,
+      "y": 792.23,
+      "z": 24.9
+    }
+  },
+  {
+    "id": "service_points/wbr_jpn_ripdoc_01",
+    "variant": "ServicePointRipperdocVariant",
+    "position": {
+      "x": -714.98,
+      "y": 869.09,
+      "z": 13.51
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_death",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1808.13,
+      "y": -539.23,
+      "z": 14.28
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_judgement",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1360.88,
+      "y": 157.94,
+      "z": -24.18
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_justice",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 47.67,
+      "y": -486.47,
+      "z": 21.33
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_knight_of_cups",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 2412.55,
+      "y": -1368.5,
+      "z": 65.6
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_knight_of_pentacles",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 1283.09,
+      "y": -798.67,
+      "z": 47.23
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_knight_of_swords",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 1120.37,
+      "y": -3484.68,
+      "z": 181.93
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_knight_of_wands",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 3028.81,
+      "y": -1838.87,
+      "z": 110.3
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_page_of_cups",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1215.21,
+      "y": -1154.65,
+      "z": 34.69
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_page_of_pentacles",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -2426.39,
+      "y": -31.93,
+      "z": 5.54
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_page_of_swords",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -694.78,
+      "y": 756.27,
+      "z": 133.06
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_page_of_wands",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 1826.55,
+      "y": 2294.36,
+      "z": 181.06
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_queen_of_cups",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 1244.21,
+      "y": -534.73,
+      "z": 38.06
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_queen_of_pentacles",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 194.19,
+      "y": 1048.09,
+      "z": 200.94
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_queen_of_swords",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -911.2,
+      "y": 1871.34,
+      "z": 37.39
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_minor_queen_of_wands",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 1813.59,
+      "y": -1064.18,
+      "z": 58.98
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_strength",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 688.59,
+      "y": -618.45,
+      "z": 10.76
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_temperance",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 194.42,
+      "y": 576.65,
+      "z": 121.98
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_chariot",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1501.74,
+      "y": 1138.21,
+      "z": 18.95
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_emperor",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -2106.88,
+      "y": 1771.07,
+      "z": 22
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_empress",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1463.1,
+      "y": 1048.24,
+      "z": 19.7
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_fool",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1388.92,
+      "y": 1267.68,
+      "z": 123.95
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_hanged_man",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1835.76,
+      "y": 3879.25,
+      "z": 21.06
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_hermit",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1738.44,
+      "y": -1932.15,
+      "z": 64.69
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_hierophant",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -879.2,
+      "y": 1322.49,
+      "z": 6.57
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_high_priestess",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -632.65,
+      "y": -214.41,
+      "z": 21.63
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_lovers",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -106.64,
+      "y": 1937.78,
+      "z": 104.88
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_magician",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1235.38,
+      "y": 1559.21,
+      "z": 24.92
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_moon",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 395.26,
+      "y": 1151.14,
+      "z": 222.2
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_star",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -612.52,
+      "y": -3850.47,
+      "z": 74.03
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_sun",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1327.23,
+      "y": 1202.37,
+      "z": 21.45
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_tower",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1574.03,
+      "y": 150.34,
+      "z": 4.77
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_wheel_of_fortune",
+    "variant": "TarotVariant",
+    "position": {
+      "x": 1650.5,
+      "y": -796.47,
+      "z": 51.58
+    }
+  },
+  {
+    "id": "tarot_collectibles/mq033_the_world",
+    "variant": "TarotVariant",
+    "position": {
+      "x": -1551.31,
+      "y": 1210.48,
+      "z": 58.68
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_04",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": 3645.72,
+      "y": -889.85,
+      "z": 120.34
+    }
+  },
+  {
+    "id": "street_stories/sts_bls_ina_11",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": 1376.39,
+      "y": -1687.12,
+      "z": 49.31
+    }
+  },
+  {
+    "id": "street_stories/sts_cct_cpz_01",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1344.79,
+      "y": -13.88,
+      "z": -6.77
+    }
+  },
+  {
+    "id": "street_stories/sts_cct_dtn_05",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -2443.62,
+      "y": 65.3,
+      "z": 4.12
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_gle_03",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1451.39,
+      "y": -1033.26,
+      "z": 9.24
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_gle_04",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1516.03,
+      "y": -1096.5,
+      "z": 9.16
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_gle_05",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1607.53,
+      "y": -556.99,
+      "z": 5.28
+    }
+  },
+  {
+    "id": "street_stories/sts_hey_rey_02",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -806.31,
+      "y": -74.01,
+      "z": 13.67
+    }
+  },
+  {
+    "id": "street_stories/sts_pac_cvi_02",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -2494.49,
+      "y": -2590.31,
+      "z": -1.88
+    }
+  },
+  {
+    "id": "street_stories/sts_std_arr_03",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -579.82,
+      "y": -1734.67,
+      "z": 15.37
+    }
+  },
+  {
+    "id": "street_stories/sts_std_arr_10",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -745.42,
+      "y": -1440.01,
+      "z": 15.37
+    }
+  },
+  {
+    "id": "street_stories/sts_std_arr_12",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1102.06,
+      "y": -1534.05,
+      "z": 26.3
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_04",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1197,
+      "y": 1398.11,
+      "z": 24.59
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_kab_05",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1131.53,
+      "y": 2152.96,
+      "z": 12.36
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_02",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1697.35,
+      "y": 2011,
+      "z": 18.13
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_04",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1815.83,
+      "y": 2668.42,
+      "z": 14.51
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_05",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1510.56,
+      "y": 2926.28,
+      "z": 12.32
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_06",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -1345.26,
+      "y": 2751.19,
+      "z": 8.13
+    }
+  },
+  {
+    "id": "street_stories/sts_wat_nid_07",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -891.18,
+      "y": 2356,
+      "z": 53.06
+    }
+  },
+  {
+    "id": "street_stories/sts_wbr_hil_01",
+    "variant": "ThieveryVariant",
+    "position": {
+      "x": -3.24,
+      "y": 8.16,
+      "z": 138.9
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_01",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1804.98,
+      "y": -4286.72,
+      "z": 75.72
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_02",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1696.14,
+      "y": -5005.21,
+      "z": 81.79
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_03",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -116.39,
+      "y": -4372.96,
+      "z": 60.51
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_04",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 1478.77,
+      "y": -1394.91,
+      "z": 52.68
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_05",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 3446.31,
+      "y": -1998.08,
+      "z": 104.97
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_06",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 3317.79,
+      "y": -1538.26,
+      "z": 109.42
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_07",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 1703.94,
+      "y": -765.77,
+      "z": 51.21
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_08",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 1209.78,
+      "y": -577.09,
+      "z": 34.55
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_09",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 753.52,
+      "y": -1012.49,
+      "z": 29.37
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_10",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 322.07,
+      "y": -884.56,
+      "z": 25.93
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_11",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -281.85,
+      "y": -1887.55,
+      "z": 10.16
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_12",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -148.59,
+      "y": -1953.1,
+      "z": 7.3
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_13",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -579.28,
+      "y": -735.07,
+      "z": 10.32
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_15",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -370.1,
+      "y": 1453.17,
+      "z": 37.23
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_16",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1483.81,
+      "y": 1909.55,
+      "z": 19.56
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_17_fixed",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1886.45,
+      "y": -1912.5,
+      "z": 50.01
+    }
+  },
+  {
+    "id": "autofixer_spots/autofixer_spot_19",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1878.06,
+      "y": -913.9,
+      "z": 8.74
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1357.54,
+      "y": 1277.79,
+      "z": 35.81
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena1",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1185.24,
+      "y": 2634.74,
+      "z": 7.49
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena10",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1368.35,
+      "y": 1314.48,
+      "z": 41.87
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena11",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1887.58,
+      "y": 2511.21,
+      "z": 18.44
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena12",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 486.82,
+      "y": -404.58,
+      "z": 6.81
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena13",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -152.16,
+      "y": -2024.78,
+      "z": 6.29
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena14",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -2499.33,
+      "y": -285.52,
+      "z": 8.27
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena15",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -461.3,
+      "y": -998.85,
+      "z": 7.8
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena16",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -2414.37,
+      "y": -974.97,
+      "z": 8.34
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena17",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -415.8,
+      "y": -1227.74,
+      "z": 7.14
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena19",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 1648.35,
+      "y": -756.23,
+      "z": 50.32
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena2",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1857.92,
+      "y": -934.7,
+      "z": 7.95
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena20",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 156.11,
+      "y": -1778,
+      "z": -9.72
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena21",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -2148.7,
+      "y": 186.75,
+      "z": 8.37
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena23",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 3642.87,
+      "y": -850.89,
+      "z": 119.61
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena25",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 172.5,
+      "y": -332.26,
+      "z": 7.19
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena26",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1609.2,
+      "y": 352.32,
+      "z": 8.55
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena27",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1184.82,
+      "y": 356.43,
+      "z": 4.89
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena28",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -3454.74,
+      "y": -4044.91,
+      "z": 74.85
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena3",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -2444.3,
+      "y": -19.53,
+      "z": 4.45
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena4",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 89.55,
+      "y": 810.15,
+      "z": 129.32
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena5",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1732.74,
+      "y": -123.45,
+      "z": 8.03
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena6",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 3463.97,
+      "y": -1991.18,
+      "z": 103.72
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena7",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1362.04,
+      "y": 1272.11,
+      "z": 41.86
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena8",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": 2377.07,
+      "y": -787.6,
+      "z": 66.83
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena9",
+    "variant": "Zzz01_CarForPurchaseVariant",
+    "position": {
+      "x": -1357.54,
+      "y": 1277.79,
+      "z": 35.81
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena18",
+    "variant": "Zzz02_MotorcycleForPurchaseVariant",
+    "position": {
+      "x": -828.1,
+      "y": -106.16,
+      "z": 7.87
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena22",
+    "variant": "Zzz02_MotorcycleForPurchaseVariant",
+    "position": {
+      "x": -353.76,
+      "y": 1477.36,
+      "z": 36.07
+    }
+  },
+  {
+    "id": "vehicles/thorton_galena24",
+    "variant": "Zzz02_MotorcycleForPurchaseVariant",
+    "position": {
+      "x": -21.24,
+      "y": 1658.11,
+      "z": 122.35
+    }
+  },
+  {
+    "id": "apartments_buying/city_centre",
+    "variant": "Zzz05_ApartmentToPurchaseVariant",
+    "position": {
+      "x": -1602.9,
+      "y": 357.42,
+      "z": 9.32
+    }
+  },
+  {
+    "id": "apartments_buying/glen",
+    "variant": "Zzz05_ApartmentToPurchaseVariant",
+    "position": {
+      "x": -1528.69,
+      "y": -979.64,
+      "z": 10.15
+    }
+  },
+  {
+    "id": "apartments_buying/japantown",
+    "variant": "Zzz05_ApartmentToPurchaseVariant",
+    "position": {
+      "x": -786.7,
+      "y": 986.75,
+      "z": 13.32
+    }
+  },
+  {
+    "id": "apartments_buying/nid",
+    "variant": "Zzz05_ApartmentToPurchaseVariant",
+    "position": {
+      "x": -1504.66,
+      "y": 2226.18,
+      "z": 23.48
+    }
+  },
+  {
+    "id": "street_race/mq056_badlands_poi",
+    "variant": "Zzz18_RacingVariant",
+    "position": {
+      "x": 898.64,
+      "y": -3008.79,
+      "z": 205.16
+    }
+  },
+  {
+    "id": "street_race/mq056_big_race_poi",
+    "variant": "Zzz18_RacingVariant",
+    "position": {
+      "x": 61.81,
+      "y": 5.54,
+      "z": 14.91
+    }
+  },
+  {
+    "id": "street_race/mq056_city_center_poi",
+    "variant": "Zzz18_RacingVariant",
+    "position": {
+      "x": -753.85,
+      "y": -513.22,
+      "z": 8.65
+    }
+  },
+  {
+    "id": "street_race/mq056_santo_domingo_poi",
+    "variant": "Zzz18_RacingVariant",
+    "position": {
+      "x": -1045.39,
+      "y": -1519.45,
+      "z": 26.48
+    }
+  },
+  {
+    "id": "service_points/cct_dtn_glamdoc_01",
+    "variant": "Zzz21_ServicePointGlamdocVariant",
+    "position": {
+      "x": -2400.03,
+      "y": 430.54,
+      "z": 11.33
+    }
+  },
+  {
+    "id": "service_points/pac_wwe_glamdoc_01",
+    "variant": "Zzz21_ServicePointGlamdocVariant",
+    "position": {
+      "x": -2629.47,
+      "y": -2472.28,
+      "z": 16.82
+    }
+  },
+  {
+    "id": "service_points/std_rcr_glamdoc_01",
+    "variant": "Zzz21_ServicePointGlamdocVariant",
+    "position": {
+      "x": 611.42,
+      "y": -2220.62,
+      "z": 38.07
+    }
+  },
+  {
+    "id": "service_points/wat_kab_glamdoc_01",
+    "variant": "Zzz21_ServicePointGlamdocVariant",
+    "position": {
+      "x": -1046.31,
+      "y": 1416.63,
+      "z": 4.84
+    }
+  },
+  {
+    "id": "service_points/wbr_hil_glamdoc_01",
+    "variant": "Zzz21_ServicePointGlamdocVariant",
+    "position": {
+      "x": -37.28,
+      "y": -42.18,
+      "z": 7.18
+    }
+  }
+]

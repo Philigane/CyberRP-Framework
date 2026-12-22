@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline tool: reads the Cyberpunk 2077 TweakDB, localization and world sectors with the DLLs of a local WolvenKit 10 install. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <WolvenKitDir Condition="'$(WolvenKitDir)' == '' and '$(WOLVENKIT_DIR)' != ''">$(WOLVENKIT_DIR)</WolvenKitDir>
+    <WolvenKitDir Condition="'$(WolvenKitDir)' == ''">C:\Games\WolvenKit-10.0.0-beta.1</WolvenKitDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="WolvenKit.RED4"><HintPath>$(WolvenKitDir)\WolvenKit.RED4.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="WolvenKit.Common"><HintPath>$(WolvenKitDir)\WolvenKit.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="WolvenKit.Core"><HintPath>$(WolvenKitDir)\WolvenKit.Core.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

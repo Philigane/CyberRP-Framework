@@ -1,0 +1,44 @@
+# Headless integration test: MariaDB + CyberMP server with the cyberrp core
+# and the SDK probes. Run through `pnpm test:integration` (run.mjs).
+# Test-only credentials; nothing is published on the host.
+name: cyberrp-it
+
+services:
+  it-db:
+    image: mariadb:10.6
+    container_name: cyberrp-it-db
+    environment:
+      MARIADB_DATABASE: cyberrp_it
+      MARIADB_USER: cyberrp_it
+      MARIADB_PASSWORD: it-only-password
+      MARIADB_ROOT_PASSWORD: it-only-root-password
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 5s
+      retries: 30
+    tmpfs:
+      - /var/lib/mysql
+
+  it-server:
+    image: ghcr.io/cyber-mp/server:latest
+    container_name: cyberrp-it-server
+    # the server exits on stdin EOF
+    stdin_open: true
+    tty: true
+    depends_on:
+      it-db:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      IS_DOCKER: "true"
+      CYBERRP_DB_HOST: it-db
+      CYBERRP_DB_PORT: "3306"
+      CYBERRP_DB_NAME: cyberrp_it
+      CYBERRP_DB_USER: cyberrp_it
+      CYBERRP_DB_PASSWORD: it-only-password
+    volumes:
+      - ./server.toml:/cybermp/server.toml:ro
+      - ../../../resources/cyberrp:/cybermp/resources/cyberrp:ro
+      - ./resources/cyberrp-sdk-probe:/cybermp/resources/cyberrp-sdk-probe:ro
+      - ./resources/cyberrp-sdk-probe-v2:/cybermp/resources/cyberrp-sdk-probe-v2:ro

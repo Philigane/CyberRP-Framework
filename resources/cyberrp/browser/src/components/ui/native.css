@@ -1,0 +1,141 @@
+/* Shared native-style controls. Frame shapes come from .cut / .cut-top in styles/index.css. */
+
+/* ---- Toggle: OUI / NON ---- */
+.rp-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+  font-size: 1.35rem;
+  color: var(--color-red);
+}
+.rp-toggle[aria-checked='true'] { color: var(--color-cyan); }
+.rp-toggle:disabled { opacity: 0.4; cursor: not-allowed; }
+.rp-toggle-label { min-width: 3.2rem; text-align: right; text-transform: uppercase; }
+.rp-toggle-track {
+  --edge: var(--color-red);
+  position: relative;
+  display: block;
+  width: 11rem;
+  height: 2.6rem;
+  border: 1px solid var(--edge);
+  background-color: color-mix(in srgb, var(--color-void) 80%, transparent);
+}
+.rp-toggle-fill {
+  --c: 0.75rem;
+  --edge: var(--color-red);
+  position: absolute;
+  top: 0.3rem;
+  bottom: 0.3rem;
+  left: 0.3rem;
+  width: 48%;
+  border: 1px solid var(--edge);
+  background-color: color-mix(in srgb, var(--color-red) 45%, transparent);
+  transition: left 120ms ease, background-color 120ms ease;
+}
+.rp-toggle[aria-checked='true'] .rp-toggle-fill {
+  --edge: var(--color-cyan);
+  left: calc(52% - 0.3rem);
+  background-color: var(--color-cyan);
+}
+.rp-toggle:hover:not(:disabled) .rp-toggle-track { --edge: var(--color-cyan); }
+/* Compact switch of the menus: same look, a menu line high. */
+.rp-toggle-sm { gap: 0.5rem; font-size: 0.8rem; }
+.rp-toggle-sm .rp-toggle-label { min-width: 2rem; }
+/* The track's cut corner shrinks with it, and the fill stays clear of that diagonal on the right. */
+.rp-toggle-sm .rp-toggle-track { --c: 0.45rem; width: 4.2rem; height: 1.2rem; }
+.rp-toggle-sm .rp-toggle-fill { --c: 0.3rem; top: 0.15rem; bottom: 0.15rem; left: 0.2rem; width: calc(50% - 0.35rem); }
+.rp-toggle-sm[aria-checked='true'] .rp-toggle-fill { left: calc(50% + 0.15rem); }
+
+/* ---- Arrow selector and slider ---- */
+.rp-selector {
+  --edge: var(--color-red);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  min-height: 3.6rem;
+  padding: 0.3rem 1.1rem;
+  border: 1px solid var(--edge);
+  background-color: color-mix(in srgb, var(--color-void) 75%, transparent);
+}
+.rp-arrow svg {
+  width: 1.3rem;
+  height: 1.6rem;
+  fill: none;
+  stroke: var(--color-cyan);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+.rp-arrow:hover:not(:disabled) svg { fill: color-mix(in srgb, var(--color-cyan) 30%, transparent); }
+.rp-arrow:disabled { opacity: 0.3; cursor: not-allowed; }
+.rp-selector-value {
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  color: var(--color-red);
+  transition: color 120ms ease;
+  font-size: 1.35rem;
+}
+.rp-dots { display: flex; gap: 0.3rem; }
+.rp-dots i {
+  width: 1.6rem;
+  height: 2px;
+  background: var(--color-edge);
+}
+.rp-dots i[data-active='true'] { background: currentColor; }
+.rp-count { font-size: 0.85rem; color: var(--color-dim); letter-spacing: 0.1em; }
+.rp-selector:hover .rp-selector-value { color: var(--color-cyan); }
+.rp-slider {
+  position: relative;
+  height: 2.6rem;
+  margin: 0 0.6rem;
+}
+.rp-slider::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--color-edge);
+}
+.rp-slider input[type='range'] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+.rp-slider-value {
+  --c: 0.6rem;
+  --edge: var(--color-red);
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  min-width: 5.5rem;
+  padding: 0 1rem;
+  border: 1px solid var(--edge);
+  background-color: color-mix(in srgb, var(--color-red) 25%, var(--color-void));
+  color: var(--color-cyan);
+  font-size: 1.3rem;
+  pointer-events: none;
+}
+
+/* ---- Title frame ---- */
+.rp-title-frame {
+  --c: 1.1rem;
+  --edge: var(--color-yellow);
+  --edge-w: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.6rem;
+  border: 2px solid var(--edge);
+  background-color: color-mix(in srgb, var(--color-void) 85%, transparent);
+  color: var(--color-yellow);
+}
+.rp-title-frame span { font-size: 2.2rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; }

@@ -1,0 +1,27 @@
+{
+  "name": "@cyberrp-appearance/server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development tsdown --mode development --watch",
+    "build": "tsc && tsdown",
+    "type:check": "tsc -b",
+    "test": "vitest run --passWithNoTests"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@cybermp/server-types": "^3.2.5",
+    "@types/node": "^25.3.5",
+    "cross-env": "^7.0.3",
+    "tsdown": "^0.22.3",
+    "typescript": "^7.0.2",
+    "unrun": "^0.3.1",
+    "vitest": "^5.1.0"
+  },
+  "dependencies": {
+    "@cybermp/rpc-router": "0.2.0",
+    "@cybermp/rpc-server": "0.2.0",
+    "@cyberrp/sdk": "workspace:*",
+    "zod": "^4.3.6"
+  }
+}

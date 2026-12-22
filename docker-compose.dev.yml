@@ -1,0 +1,38 @@
+services:
+  server:
+    depends_on:
+      cyberrp-db:
+        condition: service_healthy
+    container_name: cybermp-freeroam-dev
+    image: ghcr.io/cyber-mp/server:latest
+    env_file: .env
+    stdin_open: true
+    tty: true
+    environment:
+      NODE_ENV: development
+      IS_DOCKER: "true"
+    volumes:
+      - ./server.toml:/cybermp/server.toml
+      - ./resources:/cybermp/resources
+      - ./crashdumps:/cybermp/crashdumps
+      - ./logs:/cybermp/logs
+      - ./.local-data/character-profiles:/cybermp/character-profiles
+    ports:
+      - 2077:2077/tcp
+      - 2077:2077/udp
+  cyberrp-db:
+    image: mariadb:10.6
+    environment:
+      MARIADB_DATABASE: ${CYBERRP_DB_NAME}
+      MARIADB_USER: ${CYBERRP_DB_USER}
+      MARIADB_PASSWORD: ${CYBERRP_DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${CYBERRP_DB_ROOT_PASSWORD}
+    volumes:
+      - ./.local-data/cyberrp-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    ports:
+      - "127.0.0.1:${CYBERRP_DB_PUBLISH_PORT:-3307}:3306"

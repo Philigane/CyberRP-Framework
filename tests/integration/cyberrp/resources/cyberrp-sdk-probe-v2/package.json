@@ -1,0 +1,17 @@
+{
+  "name": "@cyberrp-it/sdk-probe-v2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p . && tsdown",
+    "type:check": "tsc -p ."
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "tsdown": "^0.22.3",
+    "typescript": "^7.0.2",
+    "unrun": "^0.3.1"
+  }
+}

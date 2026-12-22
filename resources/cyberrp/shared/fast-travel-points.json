@@ -1,0 +1,1694 @@
+[
+  {
+    "id": "cct_cpz_dataterm_02",
+    "name": "Arasaka Tower",
+    "nameFr": "Tour Arasaka",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -1447.89,
+      "y": 43.99,
+      "z": 16.2
+    }
+  },
+  {
+    "id": "cct_dtn_dataterm_02",
+    "name": "Berkeley & Bruce Skiv",
+    "nameFr": "Berkeley & Bruce Skiv",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -1859.69,
+      "y": 674.89,
+      "z": 10.72
+    }
+  },
+  {
+    "id": "dlc6_apart_cct_dtn_dataterm",
+    "name": "Corpo Plaza Apartment",
+    "nameFr": "Appartement de Corpo Plaza",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -1598.48,
+      "y": 346.46,
+      "z": 8.28
+    }
+  },
+  {
+    "id": "cct_dtn_dataterm_07",
+    "name": "Downtown Central",
+    "nameFr": "Centre-ville",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -2115.13,
+      "y": 260.1,
+      "z": 7.9
+    }
+  },
+  {
+    "id": "cct_dtn_dataterm_05",
+    "name": "Downtown North",
+    "nameFr": "Centre-ville Nord",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -1520.68,
+      "y": 692.79,
+      "z": 8.97
+    }
+  },
+  {
+    "id": "cct_dtn_dataterm_04",
+    "name": "Gold Beach Marina",
+    "nameFr": "Marina de Gold Beach",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -2392.8,
+      "y": 88.86,
+      "z": 12.25
+    }
+  },
+  {
+    "id": "cct_dtn_dataterm_01",
+    "name": "Halsey & MLK",
+    "nameFr": "Halsey & MLK",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -1755.35,
+      "y": 185.96,
+      "z": 16.68
+    }
+  },
+  {
+    "id": "cct_cpz_dataterm_03",
+    "name": "Reconciliation Park",
+    "nameFr": "Reconciliation Park",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -1624.47,
+      "y": -333.64,
+      "z": -13.77
+    }
+  },
+  {
+    "id": "cct_cpz_dataterm_01",
+    "name": "Ring Road",
+    "nameFr": "Rocade",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -1148.65,
+      "y": 135.86,
+      "z": 7.35
+    }
+  },
+  {
+    "id": "cct_dtn_dataterm_03",
+    "name": "Skyline & Republic",
+    "nameFr": "Skyline & Republic",
+    "district": "City Center",
+    "districtFr": "Centre-ville",
+    "position": {
+      "x": -2354.45,
+      "y": 432.62,
+      "z": 7.87
+    }
+  },
+  {
+    "id": "hey_spr_dataterm_03",
+    "name": "Berkeley & Bay",
+    "nameFr": "Berkeley & Bay",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -2232.67,
+      "y": -364.55,
+      "z": 17.33
+    }
+  },
+  {
+    "id": "hey_spr_dataterm_02",
+    "name": "Cannery Plaza",
+    "nameFr": "Cannery Plaza",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -2439.82,
+      "y": -537.76,
+      "z": 6.9
+    }
+  },
+  {
+    "id": "hey_rey_dataterm_03",
+    "name": "College St",
+    "nameFr": "College Street",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -982.03,
+      "y": -597.9,
+      "z": 8.2
+    }
+  },
+  {
+    "id": "hey_rey_dataterm_05",
+    "name": "Congress & Madison",
+    "nameFr": "Congress & Madison",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1222.09,
+      "y": -448.07,
+      "z": 8.15
+    }
+  },
+  {
+    "id": "hey_spr_dataterm_01",
+    "name": "Corporation St",
+    "nameFr": "Corporation Street",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -2402.89,
+      "y": -72.03,
+      "z": 8.11
+    }
+  },
+  {
+    "id": "hey_rey_dataterm_07",
+    "name": "Delamain HQ",
+    "nameFr": "QG de Delamain",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -889.9,
+      "y": -83.5,
+      "z": 7.24
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_04",
+    "name": "El Coyote Cojo",
+    "nameFr": "El Coyote Cojo",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1327.79,
+      "y": -1003.42,
+      "z": 12.35
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_08",
+    "name": "Embers",
+    "nameFr": "Embers",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1773.87,
+      "y": -510.85,
+      "z": 10.14
+    }
+  },
+  {
+    "id": "dlc6_apart_hey_gle_dataterm",
+    "name": "Glen Apartment",
+    "nameFr": "Appartement du Glen",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1523.81,
+      "y": -992.12,
+      "z": 9.1
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_06",
+    "name": "Hanford Overpass",
+    "nameFr": "Passerelle de Hanford",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1219.72,
+      "y": -1208.22,
+      "z": 32.81
+    }
+  },
+  {
+    "id": "hey_spr_dataterm_04",
+    "name": "Megabuilding H2",
+    "nameFr": "Mégabuilding H2",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -2121.75,
+      "y": -1120.47,
+      "z": 32.8
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_05",
+    "name": "Megabuilding H3",
+    "nameFr": "Mégabuilding H3",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1177.89,
+      "y": -916.88,
+      "z": 12.87
+    }
+  },
+  {
+    "id": "hey_spr_dataterm_06",
+    "name": "Palms View Plaza",
+    "nameFr": "Palms View Plaza",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -2357.73,
+      "y": -810.31,
+      "z": 12.92
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_03",
+    "name": "Palms View Way",
+    "nameFr": "Palms View Way",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1719.9,
+      "y": -886.14,
+      "z": 8.59
+    }
+  },
+  {
+    "id": "hey_spr_dataterm_05",
+    "name": "Parque del Mar",
+    "nameFr": "Parque del Mar",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -2302.28,
+      "y": -1107.94,
+      "z": 14
+    }
+  },
+  {
+    "id": "hey_rey_dataterm_02",
+    "name": "Petrel St",
+    "nameFr": "Petrel Street",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -923.72,
+      "y": 105.7,
+      "z": 7.32
+    }
+  },
+  {
+    "id": "hey_spr_dataterm_07",
+    "name": "Pumping Station",
+    "nameFr": "Station de pompage",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -2410.06,
+      "y": -961,
+      "z": 8.14
+    }
+  },
+  {
+    "id": "hey_rey_dataterm_01",
+    "name": "Republic & Vine",
+    "nameFr": "Republic & Vine",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -596.92,
+      "y": -121.98,
+      "z": 7.69
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_01",
+    "name": "Senate & Market",
+    "nameFr": "Senate & Market",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1888.37,
+      "y": -574.49,
+      "z": 7.88
+    }
+  },
+  {
+    "id": "hey_rey_dataterm_06",
+    "name": "Shooting Range",
+    "nameFr": "Stand de tir",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1048.27,
+      "y": -914.85,
+      "z": 8.19
+    }
+  },
+  {
+    "id": "hey_rey_dataterm_04",
+    "name": "Skyline East",
+    "nameFr": "Skyline Est",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -657.99,
+      "y": -434.3,
+      "z": 8.21
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_07",
+    "name": "Valentino Alley",
+    "nameFr": "Allée des Valentinos",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1610.9,
+      "y": -1180.62,
+      "z": 24.89
+    }
+  },
+  {
+    "id": "hey_gle_dataterm_02",
+    "name": "Ventura & Skyline",
+    "nameFr": "Ventura & Skyline",
+    "district": "Heywood",
+    "districtFr": "Heywood",
+    "position": {
+      "x": -1860.26,
+      "y": -1206.4,
+      "z": 20.23
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_07",
+    "name": "101 North",
+    "nameFr": "101\u00A0Nord",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": -2495.54,
+      "y": 3583.9,
+      "z": 12.95
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_12",
+    "name": "Big Rock",
+    "nameFr": "Big Rock",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 4347.31,
+      "y": -721.6,
+      "z": 147.85
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_08",
+    "name": "Dam",
+    "nameFr": "Barrage",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 880.84,
+      "y": -2992.09,
+      "z": 204.61
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_14",
+    "name": "Desert Film Set",
+    "nameFr": "Plateau de cinéma du désert",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 3202.73,
+      "y": 620.89,
+      "z": 104.46
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_15",
+    "name": "Edgewood Farm",
+    "nameFr": "Ferme d'Edgewood",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 2458.24,
+      "y": -1281,
+      "z": 63.63
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_16",
+    "name": "Far Ridge",
+    "nameFr": "Far Ridge",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 4539.04,
+      "y": -2131.33,
+      "z": 183.2
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_13",
+    "name": "I-9 East",
+    "nameFr": "I-9\u00A0Est",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 4963.14,
+      "y": -739.96,
+      "z": 135.51
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_17",
+    "name": "Lake Farm",
+    "nameFr": "Ferme du Lac",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 911.5,
+      "y": -3498.1,
+      "z": 184.08
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_02",
+    "name": "Medeski Fuel Station",
+    "nameFr": "Station-service Medeski",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 1444.56,
+      "y": -1370.57,
+      "z": 51.34
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_03",
+    "name": "Mobile Camp",
+    "nameFr": "Camp mobile",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 3427.93,
+      "y": -360.96,
+      "z": 134.07
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_06",
+    "name": "Nomad Camp",
+    "nameFr": "Camp de nomades",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 1802.31,
+      "y": 2248.61,
+      "z": 180.14
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_05",
+    "name": "Oil Fields",
+    "nameFr": "Gisements de pétrole",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": -1835.7,
+      "y": 3719.3,
+      "z": 6.74
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_09",
+    "name": "Old Turbines",
+    "nameFr": "Vieilles éoliennes",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 3702.76,
+      "y": -1682.34,
+      "z": 123.68
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_04",
+    "name": "Rocky Ridge",
+    "nameFr": "Rocky Ridge",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 2534.72,
+      "y": -95.23,
+      "z": 81.4
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_01",
+    "name": "Sunset Motel",
+    "nameFr": "Sunset Motel",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 1634.16,
+      "y": -738.69,
+      "z": 49.83
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_11",
+    "name": "Sunshine Motel",
+    "nameFr": "Sunshine Motel",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 3583.74,
+      "y": -895.68,
+      "z": 119.47
+    }
+  },
+  {
+    "id": "bls_nth_dataterm_10",
+    "name": "Wraith Camp",
+    "nameFr": "Camp de Wraiths",
+    "district": "Northern Badlands",
+    "districtFr": "Badlands Nord",
+    "position": {
+      "x": 3079.32,
+      "y": -2223.86,
+      "z": 131.49
+    }
+  },
+  {
+    "id": "pac_cvi_dataterm_05",
+    "name": "Batty's Hotel",
+    "nameFr": "Hôtel Batty's",
+    "district": "Pacifica",
+    "districtFr": "Pacifica",
+    "position": {
+      "x": -1861.66,
+      "y": -1936.72,
+      "z": 48.51
+    }
+  },
+  {
+    "id": "pac_cvi_dataterm_03",
+    "name": "Chapel",
+    "nameFr": "Chappelle",
+    "district": "Pacifica",
+    "districtFr": "Pacifica",
+    "position": {
+      "x": -1770.87,
+      "y": -1947.13,
+      "z": 57.2
+    }
+  },
+  {
+    "id": "pac_cvi_dataterm_01",
+    "name": "Grand Imperial Mall",
+    "nameFr": "Grand Imperial Mall",
+    "district": "Pacifica",
+    "districtFr": "Pacifica",
+    "position": {
+      "x": -2187.51,
+      "y": -2205.99,
+      "z": 11.87
+    }
+  },
+  {
+    "id": "pac_cvi_dataterm_02",
+    "name": "Pacifica Pier",
+    "nameFr": "Jetée de Pacifica",
+    "district": "Pacifica",
+    "districtFr": "Pacifica",
+    "position": {
+      "x": -1879.23,
+      "y": -1626.8,
+      "z": 18.03
+    }
+  },
+  {
+    "id": "pac_cvi_dataterm_04",
+    "name": "Stadium Parking",
+    "nameFr": "Parking du stade",
+    "district": "Pacifica",
+    "districtFr": "Pacifica",
+    "position": {
+      "x": -1306.25,
+      "y": -1670.88,
+      "z": 44.05
+    }
+  },
+  {
+    "id": "pac_wwd_dataterm_03",
+    "name": "West Wind Apartments",
+    "nameFr": "Appartements de West Wind",
+    "district": "Pacifica",
+    "districtFr": "Pacifica",
+    "position": {
+      "x": -2658.61,
+      "y": -2487.47,
+      "z": 18.04
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_01",
+    "name": "Almunecar & Jerez",
+    "nameFr": "Almunecar & Jerez",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 60.16,
+      "y": -1927.08,
+      "z": 2.52
+    }
+  },
+  {
+    "id": "std_arr_dataterm_06",
+    "name": "Arasaka Industrial Park",
+    "nameFr": "Parc industriel d'Arasaka",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -187.07,
+      "y": -1498.73,
+      "z": 7.67
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_08",
+    "name": "Dam Viewpoint",
+    "nameFr": "Panorama du barrage",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 772.52,
+      "y": -2112.23,
+      "z": 172.7
+    }
+  },
+  {
+    "id": "std_arr_dataterm_04",
+    "name": "Hargreaves St",
+    "nameFr": "Hargreaves Street",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -681.63,
+      "y": -1253.22,
+      "z": 8.97
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_06",
+    "name": "Kendal Park",
+    "nameFr": "Kendal Park",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 365.21,
+      "y": -1689.1,
+      "z": 9.44
+    }
+  },
+  {
+    "id": "std_arr_dataterm_08",
+    "name": "MLK & Brandon",
+    "nameFr": "MLK & Brandon",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -506.4,
+      "y": -760.19,
+      "z": 7.43
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_09",
+    "name": "Mallagra & Manzanita",
+    "nameFr": "Mallagra & Manzanita",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 312.58,
+      "y": -1420.84,
+      "z": 15.11
+    }
+  },
+  {
+    "id": "std_arr_dataterm_05",
+    "name": "Megabuilding H4",
+    "nameFr": "Mégabuilding H4",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -966.77,
+      "y": -1772.52,
+      "z": 11.15
+    }
+  },
+  {
+    "id": "std_arr_dataterm_02",
+    "name": "Megabuilding H6",
+    "nameFr": "Mégabuilding H6",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -210.27,
+      "y": -851.6,
+      "z": 7.64
+    }
+  },
+  {
+    "id": "std_arr_dataterm_09",
+    "name": "Mission Waterfront",
+    "nameFr": "Front de mer de Mission",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -1066.04,
+      "y": -1230.35,
+      "z": 11.23
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_10",
+    "name": "PieZ",
+    "nameFr": "PieZ",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -152.41,
+      "y": -2017.03,
+      "z": 6.18
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_05",
+    "name": "Rancho Coronado East",
+    "nameFr": "Rancho Coronado Est",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 436.23,
+      "y": -2147.13,
+      "z": 14.61
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_02",
+    "name": "Rancho Coronado North",
+    "nameFr": "Rancho Coronado Nord",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 703.35,
+      "y": -980.74,
+      "z": 28.84
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_03",
+    "name": "Rancho Coronado South",
+    "nameFr": "Rancho Coronado Sud",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -498.18,
+      "y": -1850.8,
+      "z": 7.44
+    }
+  },
+  {
+    "id": "std_arr_dataterm_03",
+    "name": "Red Dirt Bar",
+    "nameFr": "Red Dirt",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": -735.43,
+      "y": -978.52,
+      "z": 7.9
+    }
+  },
+  {
+    "id": "std_arr_dataterm_01",
+    "name": "Republic East",
+    "nameFr": "Republic Est",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 121.32,
+      "y": -631.64,
+      "z": 7.58
+    }
+  },
+  {
+    "id": "std_arr_dataterm_07",
+    "name": "San Amaro St",
+    "nameFr": "San Amaro Street",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 683.63,
+      "y": -593.34,
+      "z": 9.96
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_07",
+    "name": "Trailer Park",
+    "nameFr": "Parc à caravanes",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 1194.17,
+      "y": -592.34,
+      "z": 32.62
+    }
+  },
+  {
+    "id": "std_rcr_dataterm_11",
+    "name": "Woodhaven Street",
+    "nameFr": "Woodhaven Street",
+    "district": "Santo Domingo",
+    "districtFr": "Santo Domingo",
+    "position": {
+      "x": 628.61,
+      "y": -2172.81,
+      "z": 38.43
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_12",
+    "name": "Abandoned Fuel Station",
+    "nameFr": "Station-service abandonnée",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -1121.17,
+      "y": -5584.01,
+      "z": 92.31
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_11",
+    "name": "Abandoned Parking Lot",
+    "nameFr": "Parking abandonné",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -765.47,
+      "y": -2437.06,
+      "z": 14.15
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_08",
+    "name": "Autowerks",
+    "nameFr": "Autowerks",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -86.02,
+      "y": -4357.51,
+      "z": 58.93
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_01",
+    "name": "Border Checkpoint",
+    "nameFr": "Poste-frontière",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -2810,
+      "y": -5435.22,
+      "z": 96.82
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_02",
+    "name": "Fuel Station",
+    "nameFr": "Station-service",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -1795.66,
+      "y": -4323.81,
+      "z": 74.41
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_10",
+    "name": "Las Palapas Motel",
+    "nameFr": "Las Palapas Motel",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -1354.46,
+      "y": -3702.41,
+      "z": 55.55
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_04",
+    "name": "Protein Farm",
+    "nameFr": "Ferme de protéines",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -3478.91,
+      "y": -4183.66,
+      "z": 68.06
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_05",
+    "name": "Regional Airport",
+    "nameFr": "Aéroport régional",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -1513.86,
+      "y": -5080.91,
+      "z": 83.01
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_09",
+    "name": "Solar Arrays",
+    "nameFr": "Ferme solaire",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -660.85,
+      "y": -3837.26,
+      "z": 72.02
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_03",
+    "name": "Solar Power Station",
+    "nameFr": "Centrale solaire",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -176.84,
+      "y": -2613.23,
+      "z": 28.6
+    }
+  },
+  {
+    "id": "bls_sth_dataterm_06",
+    "name": "Tango Tors Motel",
+    "nameFr": "Tango Tors Motel",
+    "district": "Southern Badlands",
+    "districtFr": "Badlands Sud",
+    "position": {
+      "x": -202.3,
+      "y": -4915.82,
+      "z": 77.36
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_04",
+    "name": "Afterlife",
+    "nameFr": "Afterlife",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1470.31,
+      "y": 1062.67,
+      "z": 22.69
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_07",
+    "name": "All Foods Plant",
+    "nameFr": "Usine All Foods",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -715.87,
+      "y": 2181.9,
+      "z": 53.09
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_10",
+    "name": "Allen St South",
+    "nameFr": "Allen Street Sud",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1087.16,
+      "y": 1312.51,
+      "z": 5.36
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_12",
+    "name": "Allen Street",
+    "nameFr": "Allen Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1065.76,
+      "y": 1435.83,
+      "z": 4.94
+    }
+  },
+  {
+    "id": "wat_awf_dataterm_01",
+    "name": "Arasaka Waterfront North",
+    "nameFr": "Front de mer d'Arasaka Nord",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -2249.3,
+      "y": 2790.43,
+      "z": 7
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_08",
+    "name": "Bellevue Overwalk",
+    "nameFr": "Passerelle Bellevue",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1129.64,
+      "y": 1486.72,
+      "z": 30.3
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_05",
+    "name": "Bradbury & Buran",
+    "nameFr": "Bradbury & Buran",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1556.03,
+      "y": 1246.02,
+      "z": 19.08
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_03",
+    "name": "California & Cartwright",
+    "nameFr": "California & Cartwright",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -2022.43,
+      "y": 1641.82,
+      "z": 9.11
+    }
+  },
+  {
+    "id": "wat_awf_dataterm_03",
+    "name": "California & Pershing",
+    "nameFr": "California & Pershing",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -2158.69,
+      "y": 1993.11,
+      "z": 18.19
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_06",
+    "name": "Charter St",
+    "nameFr": "Charter Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -845.9,
+      "y": 1835.43,
+      "z": 36.19
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_07",
+    "name": "Clarendon St",
+    "nameFr": "Clarendon Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1974.55,
+      "y": 1180.3,
+      "z": 12.14
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_03",
+    "name": "Creek Loop",
+    "nameFr": "Creek Loop",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1054.57,
+      "y": 1573.06,
+      "z": 2.54
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_02",
+    "name": "Drake Ave",
+    "nameFr": "Drake Avenue",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1608.11,
+      "y": 1772.7,
+      "z": 18.38
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_08",
+    "name": "Ebunike Docks",
+    "nameFr": "Quais d'Ebunike",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1481.1,
+      "y": 2956.65,
+      "z": 7.19
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_01",
+    "name": "Goldsmith St",
+    "nameFr": "Goldsmith Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1520.23,
+      "y": 1551.88,
+      "z": 18.2
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_09",
+    "name": "Goldsmith Street",
+    "nameFr": "Goldsmith Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1595.39,
+      "y": 2384.53,
+      "z": 18.26
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_01",
+    "name": "Kabuki Market",
+    "nameFr": "Marché de Kabuki",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1158.78,
+      "y": 2014.22,
+      "z": 12.06
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_04",
+    "name": "Kabuki: Central",
+    "nameFr": "Kabuki\u00A0: Centre",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1183.18,
+      "y": 1364.93,
+      "z": 20.31
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_02",
+    "name": "Kennedy North",
+    "nameFr": "Kennedy Nord",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1213.87,
+      "y": 1880.76,
+      "z": 22.5
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_04",
+    "name": "Longshore North",
+    "nameFr": "Longshore Nord",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -600.88,
+      "y": 2582.96,
+      "z": 53.8
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_01",
+    "name": "Martin St",
+    "nameFr": "Martin Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1419.19,
+      "y": 2225.59,
+      "z": 18.2
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_10",
+    "name": "Megabuilding H10: Atrium",
+    "nameFr": "Mégabuilding H10\u00A0: Atrium",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1397.31,
+      "y": 1278.07,
+      "z": 123.08
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_09",
+    "name": "Megabuilding H11",
+    "nameFr": "Mégabuilding H11",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1381.79,
+      "y": 1970.73,
+      "z": 23.31
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_02",
+    "name": "NID: Docks",
+    "nameFr": "DIN\u00A0: Quais",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1869.27,
+      "y": 2701.62,
+      "z": 7.2
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_03",
+    "name": "NID: East",
+    "nameFr": "DIN\u00A0: Est",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -541.7,
+      "y": 1855.46,
+      "z": 36.3
+    }
+  },
+  {
+    "id": "dlc6_apart_wat_nid_dataterm",
+    "name": "Northside Apartment",
+    "nameFr": "Appartement de Northside",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1474.95,
+      "y": 2188.04,
+      "z": 18.29
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_05",
+    "name": "Offshore St",
+    "nameFr": "Offshore Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1256.38,
+      "y": 2913.91,
+      "z": 7.19
+    }
+  },
+  {
+    "id": "wat_nid_dataterm_06",
+    "name": "Pershing St",
+    "nameFr": "Pershing Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1731.35,
+      "y": 2308.19,
+      "z": 18.16
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_11",
+    "name": "Pinewood Junction",
+    "nameFr": "Pinewood Junction",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1073.9,
+      "y": 2176.04,
+      "z": 13.21
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_05",
+    "name": "Pinewood St South",
+    "nameFr": "Pinewood Street Sud",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1154.42,
+      "y": 1160.81,
+      "z": 17.33
+    }
+  },
+  {
+    "id": "wat_lch_dataterm_11",
+    "name": "Riot",
+    "nameFr": "Riot",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1658.87,
+      "y": 997.37,
+      "z": 23.7
+    }
+  },
+  {
+    "id": "wat_kab_dataterm_07",
+    "name": "Sutter St",
+    "nameFr": "Sutter Street",
+    "district": "Watson",
+    "districtFr": "Watson",
+    "position": {
+      "x": -1202.81,
+      "y": 1616.38,
+      "z": 22.92
+    }
+  },
+  {
+    "id": "wbr_nok_dataterm_01",
+    "name": "Arasaka Estate",
+    "nameFr": "Domaine Arasaka",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": 485.98,
+      "y": 1224.23,
+      "z": 229.25
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_01",
+    "name": "Capitola St",
+    "nameFr": "Capitola Street",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -519.17,
+      "y": 1608.5,
+      "z": 32.85
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_02",
+    "name": "Cherry Blossom Market",
+    "nameFr": "Marché des Fleurs de cerisier",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -701.16,
+      "y": 952.27,
+      "z": 12.01
+    }
+  },
+  {
+    "id": "wbr_nok_dataterm_03",
+    "name": "Columbarium",
+    "nameFr": "Columbarium",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": 153.16,
+      "y": 576.6,
+      "z": 117.25
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_06",
+    "name": "Crescent & Broad",
+    "nameFr": "Crescent & Broad",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -418.7,
+      "y": 484.74,
+      "z": 30.25
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_11",
+    "name": "Dark Matter",
+    "nameFr": "Dark Matter",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -304.85,
+      "y": 221.93,
+      "z": 28.83
+    }
+  },
+  {
+    "id": "wbr_nok_dataterm_04",
+    "name": "Drive-In Theater",
+    "nameFr": "Drive-in",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -72.29,
+      "y": 1988.24,
+      "z": 100.9
+    }
+  },
+  {
+    "id": "wbr_hil_dataterm_05",
+    "name": "Dynalar",
+    "nameFr": "Dynalar",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": 192.32,
+      "y": -280.54,
+      "z": 6.87
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_07",
+    "name": "Fourth Wall Studios",
+    "nameFr": "Fourth Wall Studios",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -301.37,
+      "y": 1089.11,
+      "z": 65.65
+    }
+  },
+  {
+    "id": "wbr_hil_dataterm_01",
+    "name": "Gold Niwaki Plaza",
+    "nameFr": "Gold Niwaki Plaza",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -230.49,
+      "y": 306.01,
+      "z": 29.55
+    }
+  },
+  {
+    "id": "dlc6_apart_wbr_jpn_dataterm",
+    "name": "Japantown Apartment",
+    "nameFr": "Appartement de Japantown",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -783.72,
+      "y": 992.39,
+      "z": 12.08
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_10",
+    "name": "Japantown West",
+    "nameFr": "Japantown Ouest",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -836.03,
+      "y": 1334.49,
+      "z": 22.44
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_12",
+    "name": "Jig-Jig Street",
+    "nameFr": "Jig-Jig Street",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -643.02,
+      "y": 886.22,
+      "z": 19.91
+    }
+  },
+  {
+    "id": "wbr_nok_dataterm_02",
+    "name": "Kerry Eurodyne's Residence",
+    "nameFr": "Résidence de Kerry Eurodyne",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": 222.26,
+      "y": 1076.99,
+      "z": 200.59
+    }
+  },
+  {
+    "id": "wbr_hil_dataterm_02",
+    "name": "Lele Park",
+    "nameFr": "Lele Park",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -176.45,
+      "y": -82.81,
+      "z": 7.2
+    }
+  },
+  {
+    "id": "wbr_hil_dataterm_04",
+    "name": "Longshore South",
+    "nameFr": "Longshore Sud",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": 3.22,
+      "y": -343.18,
+      "z": 8.24
+    }
+  },
+  {
+    "id": "wbr_hil_dataterm_03",
+    "name": "Luxury Apartments",
+    "nameFr": "Appartements de luxe",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -57.23,
+      "y": -49.42,
+      "z": 7.18
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_05",
+    "name": "Megabuilding H8",
+    "nameFr": "Mégabuilding H8",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -704.24,
+      "y": 762.16,
+      "z": 32.71
+    }
+  },
+  {
+    "id": "wbr_nok_dataterm_05",
+    "name": "North Oak Sign",
+    "nameFr": "Panneau North Oak",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": 282.84,
+      "y": 801.34,
+      "z": 146.42
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_09",
+    "name": "Redwood Market",
+    "nameFr": "Marché de Redwood",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -388.4,
+      "y": 702.52,
+      "z": 114.99
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_04",
+    "name": "Sagan & Diamond",
+    "nameFr": "Sagan & Diamond",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -715.03,
+      "y": 1278.14,
+      "z": 29.57
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_03",
+    "name": "Silk Road West",
+    "nameFr": "Silk Road Ouest",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -695.71,
+      "y": 403.71,
+      "z": 19.43
+    }
+  },
+  {
+    "id": "wbr_jpn_dataterm_08",
+    "name": "Skyline & Salinas",
+    "nameFr": "Skyline & Salinas",
+    "district": "Westbrook",
+    "districtFr": "Westbrook",
+    "position": {
+      "x": -457.24,
+      "y": 1402.6,
+      "z": 37.28
+    }
+  }
+]

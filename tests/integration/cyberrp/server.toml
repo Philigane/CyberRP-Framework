@@ -1,0 +1,9 @@
+#:schema https://schemas.cyber.mp/server/schema.json
+
+# Headless integration test server (tests/integration/cyberrp/run.mjs).
+tcp_host = "0.0.0.0:2077"
+udp_host = "0.0.0.0:2077"
+
+max_players = 4
+
+resources = ["cyberrp", "cyberrp-sdk-probe", "cyberrp-sdk-probe-v2"]

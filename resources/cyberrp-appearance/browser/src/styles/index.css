@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Rajdhani, sans-serif;
+  --font-mono: "Geist Mono Variable", monospace;
+  --color-red: #ff6158;
+  --color-edge: #5e2c2a;
+  --color-yellow: #fcee0a;
+  --color-cyan: #5ef6ff;
+  --color-void: #0a0a0f;
+  --color-panel: #121218;
+  --color-fg: #fff1ea;
+  --color-dim: #bd9f9e;
+  /* old names, kept as aliases during lot 11i */
+  --color-neon: var(--color-cyan);
+  --color-neon-dim: #2a8f95;
+  --color-hot: var(--color-red);
+  --color-line: var(--color-edge);
+}
+
+/* 1rem = 16px on a 1080px high viewport, everything scales with the height */
+html {
+  font-size: calc(100vh / 1080 * 16);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  color: var(--color-red);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+body {
+  margin: 0;
+  background: transparent;
+  overflow: hidden;
+  user-select: none;
+}
+
+input,
+textarea {
+  user-select: text;
+}
+
+/* dev server only: stand-in for the game picture behind the page */
+html[data-mocked] body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 20% 10%, #1b0d17 0%, transparent 60%),
+    radial-gradient(ellipse at 90% 90%, #06222a 0%, transparent 55%), #05070a;
+}
+
+/* One corner cut, bottom right, as in the game's own menus. */
+/* The diagonal gets its border from a gradient: clip-path alone would leave it bare. */
+:where(.cut, .cut-sm, .cut-top) {
+  --c: 0.9rem;
+  --edge: var(--color-edge);
+  --edge-w: 1px;
+}
+:where(.cut-sm) { --c: 0.5rem; }
+.cut,
+.cut-sm {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%);
+}
+.cut.border,
+.cut-sm.border {
+  background-image: linear-gradient(to top left,
+    transparent calc(50% - var(--edge-w) * 0.75),
+    var(--edge) calc(50% - var(--edge-w) * 0.75),
+    var(--edge) calc(50% + var(--edge-w) * 0.75),
+    transparent calc(50% + var(--edge-w) * 0.75));
+  background-origin: border-box;
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: var(--c) var(--c);
+}
+:is(button, input, textarea, select, a):is(.cut, .cut-sm, .cut-top).border:is(:hover:not(:disabled), :focus) { --edge: var(--color-cyan); }
+
+/* Top right: a long shallow bevel, then the usual cut at the bottom. Only ArrowSelector and Slider use it. */
+.cut-top {
+  --t: 1.6rem;
+  clip-path: polygon(0 0, calc(100% - var(--t)) 0, 100% 0.45rem, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%);
+  background-image:
+    linear-gradient(to top right, transparent calc(50% - 0.6px), var(--edge) calc(50% - 0.6px), var(--edge) calc(50% + 0.6px), transparent calc(50% + 0.6px)),
+    linear-gradient(to top left, transparent calc(50% - 0.75px), var(--edge) calc(50% - 0.75px), var(--edge) calc(50% + 0.75px), transparent calc(50% + 0.75px));
+  background-position: right top, right bottom;
+  background-repeat: no-repeat;
+  background-size: var(--t) 0.45rem, var(--c) var(--c);
+}
+
+/* The cursor follows the active drag even when it crosses an option button. */
+html[data-camera-drag='rotate'],
+html[data-camera-drag='rotate'] * {
+  cursor: grabbing !important;
+}
+
+html[data-camera-drag='pan'],
+html[data-camera-drag='pan'] * {
+  cursor: ns-resize !important;
+}

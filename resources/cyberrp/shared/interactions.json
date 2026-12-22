@@ -1,0 +1,38 @@
+{
+  "places": {
+    "bench": {
+      "workspot": "cyberrp\\interactions\\bench.workspot",
+      "smokeTag": "smoke",
+      "exitTag": "exit"
+    },
+    "couch": {
+      "workspot": "cyberrp\\interactions\\couch.workspot",
+      "smokeTag": "smoke",
+      "exitTag": "exit"
+    },
+    "rail": {
+      "workspot": "cyberrp\\interactions\\rail.workspot"
+    },
+    "wall": {
+      "workspot": "cyberrp\\interactions\\wall.workspot"
+    }
+  },
+  "consumables": {
+    "eat": {
+      "workspot": "cyberrp\\interactions\\eat.workspot",
+      "prop": "Items.crowd_burger_half_large",
+      "slot": "AttachmentSlots.WeaponRight",
+      "propDelayMs": 500,
+      "jump": {
+        "tag": "bite",
+        "atMs": 2000
+      }
+    },
+    "drink": {
+      "workspot": "cyberrp\\interactions\\drink.workspot",
+      "prop": "Items.crowd_bottle_e_beer",
+      "slot": "AttachmentSlots.WeaponLeft",
+      "propDelayMs": 500
+    }
+  }
+}

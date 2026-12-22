@@ -1,0 +1,26 @@
+{
+  "name": "@cyberrp/sdk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./server": "./src/server/index.ts",
+    "./client": "./src/client/index.ts",
+    "./loading-events": "./src/loading-events.ts",
+    "./types": "./src/types.ts",
+    "./i18n": "./src/i18n.ts",
+    "./errors": "./src/errors.ts",
+    "./describe-error": "./src/describe-error.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "type:check": "tsc -b"
+  },
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

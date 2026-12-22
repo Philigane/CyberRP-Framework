@@ -1,0 +1,13 @@
+packages:
+  - "libs/**"
+  - "resources/**"
+  - "tests/integration/*/resources/*"
+allowBuilds:
+  "@swc/core": true
+  esbuild: true
+  msw: true
+  sharp: true
+  simple-git-hooks: true
+minimumReleaseAge: 20
+minimumReleaseAgeExclude:
+  - "@cybermp/client-types@2.7.1"

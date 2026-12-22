@@ -1,0 +1,10 @@
+mp
+**/node_modules
+crashdumps
+cache
+**/dist
+.git
+.env
+.local-data
+logs
+share

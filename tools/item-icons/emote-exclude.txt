@@ -1,0 +1,40 @@
+# Workspots kept out of the emote catalogue (one depot path per line, # comments).
+# Add a line for an animation that misbehaves in game, then run --emote-catalog again.
+
+# 2026-12-12 in-game sweep (emotecheck, female V): refused, or V left within 1.2 s (refusals checked twice)
+base\open_world\street_stories\badlands\inland_avenue\sts_bls_ina_11\workspots\sts_bls_ina_11_crouch_use_tablet_ws.workspot
+base\open_world\street_stories\watson\northside_industrial_district\sts_wat_nid_06\workspots\nid_06_stand_lean0_balcony_rail.workspot
+base\open_world\street_stories\watson\northside_industrial_district\sts_wat_nid_06\workspots\nid_06_stand_lean180_wall_smoke_cigarette.workspot
+base\open_world\street_stories\watson\northside_industrial_district\sts_wat_nid_06\workspots\nid_06_stand_smoke_cigarette.workspot
+base\open_world\street_stories\watson\northside_industrial_district\sts_wat_nid_06\workspots\stand_drink_beer.workspot
+base\open_world\street_stories\watson\northside_industrial_district\sts_wat_nid_06\workspots\stand_shout_angry.workspot
+base\open_world\workspots\rest\vs_sit_lean0_stairs_smoke_cigarette.workspot
+base\open_world\workspots\rest\vs_sit_smoke_cigarette.workspot
+base\quest\main_quests\part1\q110\workspots\q110_ws_stand_wait.workspot
+base\quest\main_quests\prologue\q000\temp\q000_kid_child_standing.workspot
+base\quest\main_quests\prologue\q001\workspots\jackie_kneel_cover.workspot
+base\quest\main_quests\prologue\q001\workspots\q001_boxing_match_cheers.workspot
+base\quest\main_quests\prologue\q005\workspots\patrol_stand_aim_rifle.workspot
+base\quest\main_quests\prologue\q005\workspots\patrol_stand_observe_crowd_cautious.workspot
+base\quest\main_quests\prologue\q005\workspots\q005_ws_stand_aim_rifle.workspot
+base\workspots\animals\cat\cat__sit_ground_food__eat__01.workspot
+base\workspots\car\v_standard2_thorton_colby_01\car__stand_car_lean_front__work__04.workspot
+base\workspots\car\v_standard2_thorton_colby_01\panam__stand_car_lean_front__work__04.workspot
+base\workspots\car\v_standard3_thorton_mackinaw_01\car__stand_car_lean_front__work__05.workspot
+base\workspots\car\v_standard3_thorton_mackinaw_01\panam__stand_car_lean_front__work__05.workspot
+base\workspots\common\chair\generic__sit_chair_lean_front_takeout__eat__01.workspot
+base\workspots\common\ground\crackhead__stand__ground_lean_front__drugged__04.workspot
+base\workspots\common\ground\crackhead__stand__ground_lean_front__hand_ward_off__01.workspot
+base\workspots\common\ground\crackhead__stand__ground_lean_front__phone_play__02.workspot
+base\workspots\player\couch\player__sit_couch_lean180__guitar__01.workspot
+base\workspots\quest\main_quests\epilogue\q204\q204_ws_player_playing_guitar.workspot
+base\workspots\quest\main_quests\part1\q101\06c_memories_adam_smasher\generic__sit_chair_drums__play__01.workspot
+base\workspots\quest\main_quests\part1\q101\06c_memories_adam_smasher\parasite__stand_ground__arms_open__01.workspot
+base\workspots\quest\main_quests\prologue\q001\dex__sit_car__sit_around__01.workspot
+base\workspots\common\ground\crackhead__stand__ground_lean_front__drugged__01.workspot
+base\workspots\common\rail\generic__stand_rail_lean_front_cigarette__smoke__01.workspot
+base\workspots\quest\main_quests\part1\q103\q103_15_roadhouse_bar\q103__player__sit_barstool_bar__sit_around__02.workspot
+base\workspots\quest\main_quests\part1\q110\q110_13_alt_intro\q110__dirtgirl__sit_bathtube__01.workspot
+base\workspots\quest\minor_quests\mq062\mq062_07_bathroom_mirror.workspot
+base\workspots\quest\side_quests\sq004\sq004_02_intro\sq004__player__stand_thorton_colby__stand_around__01.workspot
+base\workspots\quest\side_quests\sq011\sq011_10_concert\sq011_10_concert__player_cheer__01.workspot

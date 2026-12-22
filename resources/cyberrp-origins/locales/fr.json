@@ -1,0 +1,33 @@
+{
+  "name": "Français",
+  "server": {
+    "step_title": "Origine",
+    "heading": "Choisissez votre origine",
+    "confirm": "Continuer",
+    "back": "Retour",
+    "select_prompt": "Choisissez une origine pour continuer.",
+    "unknown_origin": "Cette origine n'existe pas.",
+    "no_session": "La création de personnage n'est plus en cours."
+  },
+  "ui": {
+    "heading": "Choisissez votre origine",
+    "confirm": "Continuer",
+    "back": "Retour",
+    "arrival": "Point de départ",
+    "default_arrival": "Point de départ du serveur",
+    "appearance": "Apparence",
+    "all_options": "Toutes les options sont autorisées",
+    "blocked": "indisponibles",
+    "unavailable": "Indisponible",
+    "clothing": "Vêtements",
+    "default_wardrobe": "Garde-robe commune",
+    "configured_wardrobe": "Voir les vêtements autorisés",
+    "starter": "Dotation de départ",
+    "no_starter": "Aucune dotation",
+    "select_prompt": "Choisissez une origine pour continuer.",
+    "unknown_origin": "Cette origine n'existe pas.",
+    "no_session": "La création de personnage n'est plus en cours.",
+    "timeout": "Le serveur ne répond pas. Réessayez.",
+    "internal": "Une erreur est survenue. Réessayez."
+  }
+}

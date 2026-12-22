@@ -1,0 +1,33 @@
+{
+  "name": "English",
+  "server": {
+    "step_title": "Origin",
+    "heading": "Choose your origin",
+    "confirm": "Continue",
+    "back": "Back",
+    "select_prompt": "Pick an origin to continue.",
+    "unknown_origin": "This origin does not exist.",
+    "no_session": "Character creation is no longer in progress."
+  },
+  "ui": {
+    "heading": "Choose your origin",
+    "confirm": "Continue",
+    "back": "Back",
+    "arrival": "Starting point",
+    "default_arrival": "Server starting point",
+    "appearance": "Appearance",
+    "all_options": "All options are allowed",
+    "blocked": "unavailable",
+    "unavailable": "Unavailable",
+    "clothing": "Clothing",
+    "default_wardrobe": "Shared wardrobe",
+    "configured_wardrobe": "See allowed clothing",
+    "starter": "Starter kit",
+    "no_starter": "No starter kit",
+    "select_prompt": "Pick an origin to continue.",
+    "unknown_origin": "This origin does not exist.",
+    "no_session": "Character creation is no longer in progress.",
+    "timeout": "The server is not answering. Try again.",
+    "internal": "Something went wrong. Please try again."
+  }
+}

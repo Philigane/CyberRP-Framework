@@ -1,0 +1,41 @@
+services:
+  server:
+    depends_on:
+      cyberrp-db:
+        condition: service_healthy
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      IS_DOCKER: "true"
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./cache:/cybermp/cache
+      - ./crashdumps:/cybermp/crashdumps
+      - ./logs:/cybermp/logs
+      - ./.local-data/character-profiles:/cybermp/character-profiles
+    ports:
+      - ${PORT:-2077}:2077/tcp
+      - ${PORT:-2077}:2077/udp
+
+  cyberrp-db:
+    image: mariadb:10.6
+    environment:
+      MARIADB_DATABASE: ${CYBERRP_DB_NAME}
+      MARIADB_USER: ${CYBERRP_DB_USER}
+      MARIADB_PASSWORD: ${CYBERRP_DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${CYBERRP_DB_ROOT_PASSWORD}
+    volumes:
+      - ./.local-data/cyberrp-db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  cache:
+  crashdumps:

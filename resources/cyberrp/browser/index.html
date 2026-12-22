@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html class="dark" lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberRP</title>
+    <style>
+      #startup-loading {
+        position: fixed; inset: 0; z-index: 70; display: grid; place-items: center;
+        background: radial-gradient(ellipse at 80% 82%, #122331, transparent 62%),
+          radial-gradient(ellipse at 15% 25%, #251521, transparent 64%), #07090d;
+        color: #19e6f0; text-align: center; font: 600 clamp(1.4rem, 2.7vw, 2.5rem) monospace;
+        letter-spacing: .06em;
+      }
+      #startup-loading small { display: block; color: #a6b8c4; font-size: .58em; margin-top: .7rem; }
+    </style>
+    <script defer src="/mock-mp.js"></script>
+  </head>
+  <body>
+    <div id="startup-loading" role="status">
+      <div>Chargement de CyberRP<small>Préparation de l’interface</small></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

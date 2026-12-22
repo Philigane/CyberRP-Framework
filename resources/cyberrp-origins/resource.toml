@@ -1,0 +1,17 @@
+#:schema https://schemas.cyber.mp/resource/schema.json
+version = "1.0.0"
+
+server_script = ["./server/dist/index.js"]
+client_script = ["./client/dist/index.js"]
+file = [
+  "./locales/*",
+  "./browser/dist/*",
+  "./browser/dist/assets/*",
+  "./cyberrp-origins.config.json"
+]
+
+cef_url = "./browser/dist/index.html"
+
+use_game_natives = "true"
+
+hotreload = true

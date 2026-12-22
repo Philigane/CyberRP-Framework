@@ -1,0 +1,122 @@
+{
+  "city_center": {
+    "parent": null,
+    "fr": "Centre-ville",
+    "en": "City Center"
+  },
+  "heywood": {
+    "parent": null,
+    "fr": "Heywood",
+    "en": "Heywood"
+  },
+  "pacifica": {
+    "parent": null,
+    "fr": "Pacifica",
+    "en": "Pacifica"
+  },
+  "santo_domingo": {
+    "parent": null,
+    "fr": "Santo Domingo",
+    "en": "Santo Domingo"
+  },
+  "watson": {
+    "parent": null,
+    "fr": "Watson",
+    "en": "Watson"
+  },
+  "westbrook": {
+    "parent": null,
+    "fr": "Westbrook",
+    "en": "Westbrook"
+  },
+  "dogtown": {
+    "parent": null,
+    "fr": "Dogtown",
+    "en": "Dogtown"
+  },
+  "morro_rock": {
+    "parent": null,
+    "fr": "Morro Rock",
+    "en": "Morro Rock"
+  },
+  "corpo_plaza": {
+    "parent": "city_center",
+    "fr": "Corpo Plaza",
+    "en": "Corpo Plaza"
+  },
+  "downtown": {
+    "parent": "city_center",
+    "fr": "Centre",
+    "en": "Downtown"
+  },
+  "glen": {
+    "parent": "heywood",
+    "fr": "Glen",
+    "en": "The Glen"
+  },
+  "vista_del_rey": {
+    "parent": "heywood",
+    "fr": "Vista del Rey",
+    "en": "Vista Del Rey"
+  },
+  "wellspring": {
+    "parent": "heywood",
+    "fr": "Wellsprings",
+    "en": "Wellsprings"
+  },
+  "coastview": {
+    "parent": "pacifica",
+    "fr": "Coastview",
+    "en": "Coastview"
+  },
+  "west_wind_estate": {
+    "parent": "pacifica",
+    "fr": "West Wind Estate",
+    "en": "West Wind Estate"
+  },
+  "arroyo": {
+    "parent": "santo_domingo",
+    "fr": "Arroyo",
+    "en": "Arroyo"
+  },
+  "rancho_coronado": {
+    "parent": "santo_domingo",
+    "fr": "Rancho Coronado",
+    "en": "Rancho Coronado"
+  },
+  "arasaka_waterfront": {
+    "parent": "watson",
+    "fr": "Front de mer d'Arasaka",
+    "en": "Arasaka Waterfront"
+  },
+  "kabuki": {
+    "parent": "watson",
+    "fr": "Kabuki",
+    "en": "Kabuki"
+  },
+  "little_china": {
+    "parent": "watson",
+    "fr": "Little China",
+    "en": "Little China"
+  },
+  "northside": {
+    "parent": "watson",
+    "fr": "Northside",
+    "en": "Northside"
+  },
+  "charter_hill": {
+    "parent": "westbrook",
+    "fr": "Charter Hill",
+    "en": "Charter Hill"
+  },
+  "japan_town": {
+    "parent": "westbrook",
+    "fr": "Japantown",
+    "en": "Japantown"
+  },
+  "north_oak": {
+    "parent": "westbrook",
+    "fr": "North Oak",
+    "en": "North Oak"
+  }
+}

@@ -1,0 +1,2262 @@
+{
+  "workspot-715072c2": {
+    "alias": "sitchairlap",
+    "fr": "Assis, mains sur les genoux",
+    "en": "Seated, hands on lap"
+  },
+  "workspot-849fed7a": {
+    "alias": "sitnervous",
+    "fr": "Assis, nerveux",
+    "en": "Seated, nervous"
+  },
+  "workspot-a2fcf943": {
+    "alias": "sit",
+    "fr": "Assis",
+    "en": "Seated"
+  },
+  "workspot-ca82fed9": {
+    "alias": "inhaledrug",
+    "fr": "Inhaler une drogue",
+    "en": "Inhale drug"
+  },
+  "workspot-8bb7e979": {
+    "alias": "stand",
+    "fr": "Debout",
+    "en": "Standing"
+  },
+  "workspot-a9ab7226": {
+    "alias": "stand2",
+    "fr": "Debout (2)",
+    "en": "Standing (2)"
+  },
+  "workspot-2ed33ba7": {
+    "alias": "sit2",
+    "fr": "Assis (2)",
+    "en": "Seated (2)"
+  },
+  "workspot-262bbc69": {
+    "alias": "kneel",
+    "fr": "À genoux",
+    "en": "Kneeling"
+  },
+  "workspot-a1b97be0": {
+    "alias": "sleep",
+    "fr": "Endormi",
+    "en": "Sleeping"
+  },
+  "workspot-7ddc9153": {
+    "alias": "standwait",
+    "fr": "Debout, en attente",
+    "en": "Standing, waiting"
+  },
+  "workspot-56661119": {
+    "alias": "sittable",
+    "fr": "Assis à table, penché en avant",
+    "en": "Seated at table, leaning forward"
+  },
+  "workspot-311366a1": {
+    "alias": "standchair",
+    "fr": "Debout près d'une chaise",
+    "en": "Standing by a chair"
+  },
+  "workspot-63e9ca2a": {
+    "alias": "lean",
+    "fr": "Adossé",
+    "en": "Leaning"
+  },
+  "workspot-e6a26c9a": {
+    "alias": "sitbike",
+    "fr": "Assis sur une moto",
+    "en": "Sitting on a motorbike"
+  },
+  "workspot-1b111f58": {
+    "alias": "leanbar",
+    "fr": "Accoudé au bar",
+    "en": "Leaning on the bar"
+  },
+  "workspot-188a5831": {
+    "alias": "leanbar2",
+    "fr": "Accoudé au bar (2)",
+    "en": "Leaning on the bar (2)"
+  },
+  "workspot-f3bde332": {
+    "alias": "leanbar3",
+    "fr": "Accoudé au bar (3)",
+    "en": "Leaning on the bar (3)"
+  },
+  "workspot-1c7f880c": {
+    "alias": "leanbar4",
+    "fr": "Accoudé au bar (4)",
+    "en": "Leaning on the bar (4)"
+  },
+  "workspot-fea39375": {
+    "alias": "leanbar5",
+    "fr": "Accoudé au bar (5)",
+    "en": "Leaning on the bar (5)"
+  },
+  "workspot-1161f84b": {
+    "alias": "leanbar6",
+    "fr": "Accoudé au bar (6)",
+    "en": "Leaning on the bar (6)"
+  },
+  "workspot-3454fa1b": {
+    "alias": "sleepbed",
+    "fr": "Endormi dans un lit",
+    "en": "Sleeping in bed"
+  },
+  "workspot-3578232e": {
+    "alias": "sitbench",
+    "fr": "Assis sur un banc, bras sur le dossier",
+    "en": "On a bench, arm on backrest"
+  },
+  "workspot-505794b5": {
+    "alias": "sitchairplay",
+    "fr": "Assis, penché, en train de jouer",
+    "en": "Seated, leaning, playing"
+  },
+  "workspot-a44d7bf0": {
+    "alias": "sittablenerv",
+    "fr": "Assis à table, nerveux",
+    "en": "Seated at table, nervous"
+  },
+  "workspot-4b7ce60b": {
+    "alias": "sitnervous2",
+    "fr": "Assis, nerveux (2)",
+    "en": "Seated, nervous (2)"
+  },
+  "workspot-ad3ba151": {
+    "alias": "leanrail",
+    "fr": "Accoudé à une rambarde",
+    "en": "Leaning on a railing"
+  },
+  "workspot-460c1a52": {
+    "alias": "leanrail2",
+    "fr": "Accoudé à une rambarde (2)",
+    "en": "Leaning on a railing (2)"
+  },
+  "workspot-d75a7982": {
+    "alias": "leanrail3",
+    "fr": "Accoudé à une rambarde (3)",
+    "en": "Leaning on a railing (3)"
+  },
+  "workspot-bce1842d": {
+    "alias": "cheerrail",
+    "fr": "Encourager, accoudé à droite",
+    "en": "Cheering, leaning right on rail"
+  },
+  "workspot-a3e8f4cd": {
+    "alias": "cheer",
+    "fr": "Encourager à la rambarde",
+    "en": "Cheering at the railing"
+  },
+  "workspot-046cf6b8": {
+    "alias": "sittable2",
+    "fr": "Assis à table, penché en avant (2)",
+    "en": "Seated at table, leaning forward (2)"
+  },
+  "workspot-a7fb6dd0": {
+    "alias": "armscrossed",
+    "fr": "Penché en avant, bras croisés",
+    "en": "Leaning forward, arms crossed"
+  },
+  "workspot-6ea6e8f0": {
+    "alias": "liehydrant",
+    "fr": "Allongé contre une borne, observe",
+    "en": "Lying on a hydrant, watching"
+  },
+  "workspot-0af97254": {
+    "alias": "beaten",
+    "fr": "Au sol, passé à tabac",
+    "en": "On the ground, beaten"
+  },
+  "workspot-875cc49c": {
+    "alias": "smokecouch",
+    "fr": "Fumer sur un canapé",
+    "en": "Smoking on a couch"
+  },
+  "workspot-316ae6b8": {
+    "alias": "sitcouch",
+    "fr": "Assis sur un canapé, penché",
+    "en": "On a couch, leaning forward"
+  },
+  "workspot-fd787cad": {
+    "alias": "sitcouchleft",
+    "fr": "Assis sur un canapé, penché à gauche",
+    "en": "On a couch, leaning left"
+  },
+  "workspot-870197c0": {
+    "alias": "tablet",
+    "fr": "Regarder une tablette",
+    "en": "Watching a tablet"
+  },
+  "workspot-742cec2f": {
+    "alias": "leanwall",
+    "fr": "Adossé au mur, à gauche",
+    "en": "Leaning on a wall, left"
+  },
+  "workspot-42db19c4": {
+    "alias": "sitmetro",
+    "fr": "Assis dans le métro, regarde dehors",
+    "en": "Seated on metro, looking out"
+  },
+  "workspot-a9eca2c7": {
+    "alias": "sitmetro2",
+    "fr": "Assis dans le métro, regarde dehors (2)",
+    "en": "Seated on metro, looking out (2)"
+  },
+  "workspot-261ddd23": {
+    "alias": "metrorail",
+    "fr": "Debout dans le métro, à la barre",
+    "en": "Standing on metro, holding rail"
+  },
+  "workspot-cd2a6620": {
+    "alias": "metrorail2",
+    "fr": "Debout dans le métro, à la barre (2)",
+    "en": "Standing on metro, holding rail (2)"
+  },
+  "workspot-1caae41b": {
+    "alias": "holdav",
+    "fr": "Debout dans un AV, se tenir",
+    "en": "Standing in an AV, holding on"
+  },
+  "workspot-6bc3e9d2": {
+    "alias": "sitrail",
+    "fr": "Assis sur une rambarde",
+    "en": "Sitting on a railing"
+  },
+  "workspot-043619d9": {
+    "alias": "barlink",
+    "fr": "Au bar, lien personnel",
+    "en": "At the bar, personal link"
+  },
+  "workspot-baaf26a7": {
+    "alias": "sitbed",
+    "fr": "Assis sur un lit",
+    "en": "Sitting on a bed"
+  },
+  "workspot-2c44746f": {
+    "alias": "sitbedlean",
+    "fr": "Assis sur un lit, penché",
+    "en": "On a bed, leaning forward"
+  },
+  "workspot-929e9bbe": {
+    "alias": "sitcar",
+    "fr": "Assis en voiture, adossé",
+    "en": "In a car, leaning back"
+  },
+  "workspot-eacbcb6d": {
+    "alias": "detonator",
+    "fr": "En voiture, détonateur en main",
+    "en": "In a car, holding a detonator"
+  },
+  "workspot-d0d52197": {
+    "alias": "carlink",
+    "fr": "En voiture, lien branché",
+    "en": "In a car, link plugged in"
+  },
+  "workspot-f119f722": {
+    "alias": "passenger",
+    "fr": "Passager, regarde dehors",
+    "en": "Passenger, looking out the window"
+  },
+  "workspot-1a2e4c21": {
+    "alias": "passenger2",
+    "fr": "Passager, regarde dehors (2)",
+    "en": "Passenger, looking out the window (2)"
+  },
+  "workspot-f36601e3": {
+    "alias": "passenger3",
+    "fr": "Assis côté passager",
+    "en": "Sitting in passenger seat"
+  },
+  "workspot-fde62671": {
+    "alias": "passengerlook",
+    "fr": "Passager, penché à droite",
+    "en": "Passenger, leaning right"
+  },
+  "workspot-54b092bc": {
+    "alias": "leanvehicle",
+    "fr": "Appuyé contre un véhicule",
+    "en": "Leaning on a vehicle"
+  },
+  "workspot-96d86a9b": {
+    "alias": "sittable3",
+    "fr": "Assis à table, penché en avant (3)",
+    "en": "Seated at table, leaning forward (3)"
+  },
+  "workspot-afcd5cd8": {
+    "alias": "sitbeach",
+    "fr": "Assis sur la plage, penché",
+    "en": "On the beach, leaning forward"
+  },
+  "workspot-e8b91488": {
+    "alias": "sitcliff",
+    "fr": "Assis au bord d'une falaise",
+    "en": "Sitting on a cliff edge"
+  },
+  "dance": {
+    "alias": "dance",
+    "fr": "Danser",
+    "en": "Dancing"
+  },
+  "workspot-9b96a098": {
+    "alias": "smokebeach",
+    "fr": "Cigarette à la main, plage",
+    "en": "Holding a cigarette, beach"
+  },
+  "workspot-155988c1": {
+    "alias": "idle",
+    "fr": "Debout, au repos",
+    "en": "Standing idle"
+  },
+  "workspot-f14f57ad": {
+    "alias": "wait",
+    "fr": "Debout, en attente (2)",
+    "en": "Standing, waiting (2)"
+  },
+  "workspot-e79dbb91": {
+    "alias": "kneelhand",
+    "fr": "À genoux, main au sol",
+    "en": "Kneeling, hand on ground"
+  },
+  "workspot-5e43f604": {
+    "alias": "link",
+    "fr": "Debout, lien personnel",
+    "en": "Standing, personal link"
+  },
+  "workspot-ba031ad5": {
+    "alias": "icetub",
+    "fr": "Assis dans un bain de glace",
+    "en": "Sitting in an ice bath"
+  },
+  "workspot-5134a1d6": {
+    "alias": "icetub2",
+    "fr": "Assis dans un bain de glace (2)",
+    "en": "Sitting in an ice bath (2)"
+  },
+  "workspot-fbc49344": {
+    "alias": "icetub3",
+    "fr": "Assis dans un bain de glace (3)",
+    "en": "Sitting in an ice bath (3)"
+  },
+  "workspot-fd435de9": {
+    "alias": "ripperchair",
+    "fr": "Fauteuil de charcudoc, bras le long",
+    "en": "Ripperdoc chair, arms at sides"
+  },
+  "workspot-1674e6ea": {
+    "alias": "ripperchair2",
+    "fr": "Fauteuil de charcudoc, bras le long (2)",
+    "en": "Ripperdoc chair, arms at sides (2)"
+  },
+  "workspot-a9bff372": {
+    "alias": "sittable4",
+    "fr": "Assis à table, penché en avant (4)",
+    "en": "Seated at table, leaning forward (4)"
+  },
+  "workspot-49ffbe59": {
+    "alias": "leantable",
+    "fr": "Penché sur une table",
+    "en": "Leaning on a table"
+  },
+  "workspot-bda41bbe": {
+    "alias": "liebed",
+    "fr": "Allongé sur un lit",
+    "en": "Lying on a bed"
+  },
+  "workspot-0c7a3fb5": {
+    "alias": "sitmedbed",
+    "fr": "Assis sur un lit médical",
+    "en": "Sitting on a medical bed"
+  },
+  "workspot-e74d84b6": {
+    "alias": "sitmedbed2",
+    "fr": "Assis sur un lit médical (2)",
+    "en": "Sitting on a medical bed (2)"
+  },
+  "workspot-8f58bb6a": {
+    "alias": "ripperback",
+    "fr": "Fauteuil de charcudoc, adossé",
+    "en": "Ripperdoc chair, leaning back"
+  },
+  "workspot-9dcce106": {
+    "alias": "sitchair",
+    "fr": "Assis sur une chaise",
+    "en": "Seated on a chair"
+  },
+  "workspot-4fe7420b": {
+    "alias": "jog",
+    "fr": "Courir sur un tapis",
+    "en": "Jogging on a treadmill"
+  },
+  "workspot-659ddd6e": {
+    "alias": "sleepbed2",
+    "fr": "Endormi dans un lit (2)",
+    "en": "Sleeping in bed (2)"
+  },
+  "workspot-e9e4bedb": {
+    "alias": "bedlook",
+    "fr": "Au lit, regarde le médecin",
+    "en": "In bed, looking at the doc"
+  },
+  "workspot-002b96de": {
+    "alias": "liebedright",
+    "fr": "Allongé sur un lit, tourné à droite",
+    "en": "Lying in bed, turned right"
+  },
+  "workspot-13fcd00c": {
+    "alias": "lieground",
+    "fr": "Allongé au sol",
+    "en": "Lying on the ground"
+  },
+  "workspot-45e756d5": {
+    "alias": "liemedbed",
+    "fr": "Allongé sur un lit médical",
+    "en": "Lying on a medical bed"
+  },
+  "workspot-45403e7d": {
+    "alias": "sitbed2",
+    "fr": "Assis sur un lit (2)",
+    "en": "Sitting on a bed (2)"
+  },
+  "workspot-ae77857e": {
+    "alias": "sitbed3",
+    "fr": "Assis sur un lit (3)",
+    "en": "Sitting on a bed (3)"
+  },
+  "workspot-08150b71": {
+    "alias": "bedlink",
+    "fr": "Assis sur un lit, lien personnel",
+    "en": "On a bed, personal link"
+  },
+  "workspot-e322b072": {
+    "alias": "bedlink2",
+    "fr": "Assis sur un lit, lien personnel (2)",
+    "en": "On a bed, personal link (2)"
+  },
+  "workspot-41427050": {
+    "alias": "rubikcube",
+    "fr": "Assis sur un lit, Rubik's cube",
+    "en": "On a bed, Rubik's cube"
+  },
+  "workspot-8eff3c1b": {
+    "alias": "treadmill",
+    "fr": "Debout sur un tapis de course",
+    "en": "Standing on a treadmill"
+  },
+  "workspot-28ea3fde": {
+    "alias": "treadmilllink",
+    "fr": "Tapis de course, lien personnel",
+    "en": "Treadmill, personal link"
+  },
+  "workspot-5976b834": {
+    "alias": "treadwalk",
+    "fr": "Marcher sur un tapis de course",
+    "en": "Walking on a treadmill"
+  },
+  "workspot-d2e3a236": {
+    "alias": "sitchairlean",
+    "fr": "Assis, penché en avant",
+    "en": "Seated, leaning forward"
+  },
+  "workspot-744331f7": {
+    "alias": "liebed2",
+    "fr": "Allongé sur un lit (2)",
+    "en": "Lying on a bed (2)"
+  },
+  "workspot-298a39a9": {
+    "alias": "sitbedlean2",
+    "fr": "Assis sur un lit, penché (2)",
+    "en": "On a bed, leaning forward (2)"
+  },
+  "workspot-ee59eaf2": {
+    "alias": "bedtablet",
+    "fr": "Assis sur un lit, tablette",
+    "en": "On a bed, with a tablet"
+  },
+  "workspot-ad07d481": {
+    "alias": "standcar",
+    "fr": "Debout près d'une voiture",
+    "en": "Standing by a car"
+  },
+  "workspot-8417159e": {
+    "alias": "sitpickup",
+    "fr": "Assis dans un pick-up",
+    "en": "Sitting in a pickup"
+  },
+  "workspot-81874063": {
+    "alias": "leancar",
+    "fr": "Adossé à une voiture",
+    "en": "Leaning back on a car"
+  },
+  "workspot-6c3b7ecf": {
+    "alias": "liebedleft",
+    "fr": "Allongé sur un lit, tourné à gauche",
+    "en": "Lying in bed, turned left"
+  },
+  "workspot-e313a570": {
+    "alias": "liebedright2",
+    "fr": "Allongé sur un lit, tourné à droite (2)",
+    "en": "Lying in bed, turned right (2)"
+  },
+  "workspot-69b7c382": {
+    "alias": "leanrailright",
+    "fr": "Accoudé à une rambarde, à droite",
+    "en": "Leaning right on a railing"
+  },
+  "workspot-1a731829": {
+    "alias": "shower",
+    "fr": "Sous la douche, appuyé au mur",
+    "en": "In the shower, leaning on wall"
+  },
+  "workspot-77ddb54f": {
+    "alias": "showerblood",
+    "fr": "Douche, appuyé, avec du sang",
+    "en": "Shower, leaning, with blood"
+  },
+  "workspot-4bce477f": {
+    "alias": "showerhide",
+    "fr": "Douche, cacher le sang",
+    "en": "Shower, hiding blood"
+  },
+  "workspot-b2f30b01": {
+    "alias": "leaflet",
+    "fr": "Assis sur un banc, prospectus",
+    "en": "On a bench, with a leaflet"
+  },
+  "workspot-48250067": {
+    "alias": "netchair",
+    "fr": "Fauteuil de netrunner, adossé",
+    "en": "Netrunner chair, leaning back"
+  },
+  "workspot-54060ee1": {
+    "alias": "glasses",
+    "fr": "Assis sur un lit, regarde des lunettes",
+    "en": "On a bed, looking at glasses"
+  },
+  "workspot-62865c23": {
+    "alias": "guitar",
+    "fr": "Jouer de la guitare, assis",
+    "en": "Playing guitar, seated"
+  },
+  "workspot-8d0f228e": {
+    "alias": "lockergun",
+    "fr": "Regarder une arme dans un casier",
+    "en": "Looking at a gun in a locker"
+  },
+  "workspot-9e14fd0c": {
+    "alias": "lockernecklace",
+    "fr": "Regarder un collier dans un casier",
+    "en": "Looking at a necklace in a locker"
+  },
+  "workspot-701b8cf9": {
+    "alias": "liehandleft",
+    "fr": "Allongé, main gauche devant",
+    "en": "Lying, left hand forward"
+  },
+  "workspot-9b2c37fa": {
+    "alias": "liehandleft2",
+    "fr": "Allongé, main gauche devant (2)",
+    "en": "Lying, left hand forward (2)"
+  },
+  "workspot-74ee5cc4": {
+    "alias": "liehandleft3",
+    "fr": "Allongé, main gauche devant (3)",
+    "en": "Lying, left hand forward (3)"
+  },
+  "workspot-963247bd": {
+    "alias": "liehandleft4",
+    "fr": "Allongé, main gauche devant (4)",
+    "en": "Lying, left hand forward (4)"
+  },
+  "workspot-79f02c83": {
+    "alias": "liehandleft5",
+    "fr": "Allongé, main gauche devant (5)",
+    "en": "Lying, left hand forward (5)"
+  },
+  "workspot-92c79780": {
+    "alias": "liehandleft6",
+    "fr": "Allongé, main gauche devant (6)",
+    "en": "Lying, left hand forward (6)"
+  },
+  "workspot-7d05fcbe": {
+    "alias": "liehandleft7",
+    "fr": "Allongé, main gauche devant (7)",
+    "en": "Lying, left hand forward (7)"
+  },
+  "workspot-e83092a5": {
+    "alias": "liehandright",
+    "fr": "Allongé, main droite devant",
+    "en": "Lying, right hand forward"
+  },
+  "workspot-030729a6": {
+    "alias": "liehandright2",
+    "fr": "Allongé, main droite devant (2)",
+    "en": "Lying, right hand forward (2)"
+  },
+  "workspot-ecc54298": {
+    "alias": "liehandright3",
+    "fr": "Allongé, main droite devant (3)",
+    "en": "Lying, right hand forward (3)"
+  },
+  "workspot-0e1959e1": {
+    "alias": "liehandright4",
+    "fr": "Allongé, main droite devant (4)",
+    "en": "Lying, right hand forward (4)"
+  },
+  "workspot-e1db32df": {
+    "alias": "liehandright5",
+    "fr": "Allongé, main droite devant (5)",
+    "en": "Lying, right hand forward (5)"
+  },
+  "workspot-0aec89dc": {
+    "alias": "liehandright6",
+    "fr": "Allongé, main droite devant (6)",
+    "en": "Lying, right hand forward (6)"
+  },
+  "workspot-e52ee2e2": {
+    "alias": "liehandright7",
+    "fr": "Allongé, main droite devant (7)",
+    "en": "Lying, right hand forward (7)"
+  },
+  "workspot-2dd4cc40": {
+    "alias": "undertrash",
+    "fr": "Allongé sous des ordures",
+    "en": "Lying under trash"
+  },
+  "workspot-15335242": {
+    "alias": "sitcarlap",
+    "fr": "En voiture, mains sur les genoux",
+    "en": "In a car, hands on lap"
+  },
+  "workspot-ed033d9d": {
+    "alias": "sitgroundweak",
+    "fr": "Assis au sol, affaibli",
+    "en": "Sitting on the ground, weak"
+  },
+  "workspot-852978db": {
+    "alias": "kneelcar",
+    "fr": "À genoux dans une voiture, se tenir",
+    "en": "Kneeling in a car, holding on"
+  },
+  "workspot-f28a5a33": {
+    "alias": "liecar",
+    "fr": "Allongé dans une voiture",
+    "en": "Lying in a car"
+  },
+  "workspot-25f5882e": {
+    "alias": "caraim",
+    "fr": "En voiture, tourné, viser au pistolet",
+    "en": "In a car, turned, aiming a handgun"
+  },
+  "workspot-74a82a4c": {
+    "alias": "caraimfront",
+    "fr": "En voiture, viser devant",
+    "en": "In a car, aiming forward"
+  },
+  "workspot-7ac90fcb": {
+    "alias": "carbooster",
+    "fr": "En voiture, blessé, un booster",
+    "en": "In a car, wounded, with a booster"
+  },
+  "workspot-fd9cc524": {
+    "alias": "carturned",
+    "fr": "En voiture, tourné vers l'arrière",
+    "en": "In a car, turned around"
+  },
+  "workspot-97ff9e70": {
+    "alias": "carturnback",
+    "fr": "En voiture, tourné, adossé",
+    "en": "In a car, turned, leaning back"
+  },
+  "workspot-9948eeda": {
+    "alias": "carmantis",
+    "fr": "En voiture, lames de mante",
+    "en": "In a car, mantis blades"
+  },
+  "workspot-2251bed5": {
+    "alias": "carraise",
+    "fr": "En voiture, lever un booster",
+    "en": "In a car, raising a booster"
+  },
+  "workspot-42ed7269": {
+    "alias": "carout",
+    "fr": "Inconscient en voiture, tourné",
+    "en": "Unconscious in a car, turned"
+  },
+  "workspot-ea5ecf22": {
+    "alias": "carweakboost",
+    "fr": "En voiture, affaibli, un booster",
+    "en": "In a car, weak, with a booster"
+  },
+  "workspot-1304c7a4": {
+    "alias": "carawake",
+    "fr": "En voiture, adossé, conscient",
+    "en": "In a car, leaning back, conscious"
+  },
+  "workspot-dd7f2d67": {
+    "alias": "carout2",
+    "fr": "Inconscient en voiture, adossé",
+    "en": "Unconscious in a car, leaning back"
+  },
+  "workspot-e97f7657": {
+    "alias": "carweak",
+    "fr": "En voiture, affaibli",
+    "en": "In a car, weak"
+  },
+  "workspot-f1b5d384": {
+    "alias": "caraimback",
+    "fr": "En voiture, adossé, viser",
+    "en": "In a car, leaning back, aiming"
+  },
+  "workspot-d73845d8": {
+    "alias": "entercar",
+    "fr": "Monter en voiture",
+    "en": "Getting into a car"
+  },
+  "workspot-20315510": {
+    "alias": "wounded",
+    "fr": "Assis au sol, blessé",
+    "en": "Sitting on the ground, wounded"
+  },
+  "workspot-be3a59c0": {
+    "alias": "woundedgun",
+    "fr": "Assis au sol, blessé, pistolet",
+    "en": "On the ground, wounded, handgun"
+  },
+  "workspot-111dacea": {
+    "alias": "carwounded",
+    "fr": "Allongé en voiture, blessé",
+    "en": "Lying in a car, wounded"
+  },
+  "workspot-1f2175ff": {
+    "alias": "keepalive",
+    "fr": "En voiture, maintenir en vie",
+    "en": "In a car, keeping someone alive"
+  },
+  "workspot-fed535c7": {
+    "alias": "injured",
+    "fr": "Au sol, blessé",
+    "en": "On the ground, injured"
+  },
+  "workspot-05820e2a": {
+    "alias": "hacking",
+    "fr": "Pirater avec un cyberdeck",
+    "en": "Hacking with a cyberdeck"
+  },
+  "workspot-87d5cd8f": {
+    "alias": "standheli",
+    "fr": "Debout dans un hélico",
+    "en": "Standing in a helicopter"
+  },
+  "workspot-528fecdb": {
+    "alias": "supported",
+    "fr": "Debout, soutenu par quelqu'un",
+    "en": "Standing, held up by someone"
+  },
+  "workspot-428e12d4": {
+    "alias": "stretcher",
+    "fr": "Allongé sur une civière",
+    "en": "Lying on a stretcher"
+  },
+  "workspot-7eda4b20": {
+    "alias": "fallen",
+    "fr": "Au sol, blessé après une chute",
+    "en": "On the ground, hurt after a fall"
+  },
+  "workspot-ab58816f": {
+    "alias": "standheli2",
+    "fr": "Debout dans un hélico (2)",
+    "en": "Standing in a helicopter (2)"
+  },
+  "workspot-1d3e6748": {
+    "alias": "helilean",
+    "fr": "Hélico, appuyé à droite, regarde",
+    "en": "Helicopter, leaning right, looking"
+  },
+  "workspot-13dbe185": {
+    "alias": "helileanback",
+    "fr": "Hélico, adossé, regarde",
+    "en": "Helicopter, leaning back, looking"
+  },
+  "workspot-d5cd6dfe": {
+    "alias": "interrogated",
+    "fr": "Assis, interrogé",
+    "en": "Seated, being interrogated"
+  },
+  "workspot-64837e1b": {
+    "alias": "wheelchair",
+    "fr": "Pousser un fauteuil roulant",
+    "en": "Pushing a wheelchair"
+  },
+  "workspot-64244994": {
+    "alias": "liebed3",
+    "fr": "Allongé sur un lit (3)",
+    "en": "Lying on a bed (3)"
+  },
+  "workspot-45e0dfc5": {
+    "alias": "headache",
+    "fr": "Au lit, main sur le front",
+    "en": "In bed, hand on forehead"
+  },
+  "workspot-087c96a9": {
+    "alias": "injured2",
+    "fr": "Au sol, blessé (2)",
+    "en": "On the ground, injured (2)"
+  },
+  "workspot-9804bda4": {
+    "alias": "sitbedlap",
+    "fr": "Assis sur un lit, mains sur les genoux",
+    "en": "On a bed, hands on lap"
+  },
+  "workspot-fc1f6da2": {
+    "alias": "sitchairlap2",
+    "fr": "Assis, mains sur les genoux (2)",
+    "en": "Seated, hands on lap (2)"
+  },
+  "workspot-d6681be2": {
+    "alias": "sitbed4",
+    "fr": "Assis sur un lit (4)",
+    "en": "Sitting on a bed (4)"
+  },
+  "workspot-1f47d9fe": {
+    "alias": "sitwheelchair",
+    "fr": "Assis en fauteuil roulant",
+    "en": "Sitting in a wheelchair"
+  },
+  "workspot-7b6ed403": {
+    "alias": "crawl",
+    "fr": "Ramper, mains devant",
+    "en": "Crawling, both hands forward"
+  },
+  "workspot-705dd01c": {
+    "alias": "crawlleft",
+    "fr": "Ramper, main gauche devant",
+    "en": "Crawling, left hand forward"
+  },
+  "workspot-2628b1f7": {
+    "alias": "crawlright",
+    "fr": "Ramper, main droite devant",
+    "en": "Crawling, right hand forward"
+  },
+  "workspot-e8f53c57": {
+    "alias": "liebed4",
+    "fr": "Allongé sur un lit (4)",
+    "en": "Lying on a bed (4)"
+  },
+  "workspot-447a034f": {
+    "alias": "lieground2",
+    "fr": "Allongé au sol (2)",
+    "en": "Lying on the ground (2)"
+  },
+  "workspot-af4004b0": {
+    "alias": "kneel2",
+    "fr": "À genoux (2)",
+    "en": "Kneeling (2)"
+  },
+  "workspot-ae2caf46": {
+    "alias": "feetontable",
+    "fr": "Assis, pied sur la table",
+    "en": "Seated, foot on the table"
+  },
+  "workspot-380ab28c": {
+    "alias": "benchtable",
+    "fr": "Assis sur un banc, mains sur la table",
+    "en": "On a bench, hands on table"
+  },
+  "workspot-0537b39b": {
+    "alias": "sitcouchback",
+    "fr": "Assis sur un canapé, adossé",
+    "en": "On a couch, leaning back"
+  },
+  "workspot-8458b0c1": {
+    "alias": "sitbenchback",
+    "fr": "Assis sur un banc, adossé",
+    "en": "On a bench, leaning back"
+  },
+  "workspot-0946408e": {
+    "alias": "kneelhand2",
+    "fr": "À genoux, main au sol (2)",
+    "en": "Kneeling, hand on ground (2)"
+  },
+  "workspot-f16e4a5d": {
+    "alias": "fusebox",
+    "fr": "À genoux devant un boîtier électrique",
+    "en": "Kneeling at a fuse box"
+  },
+  "workspot-7a4234a9": {
+    "alias": "kneelwait",
+    "fr": "À genoux, en attente",
+    "en": "Kneeling, waiting"
+  },
+  "workspot-91758faa": {
+    "alias": "kneelwait2",
+    "fr": "À genoux, en attente (2)",
+    "en": "Kneeling, waiting (2)"
+  },
+  "workspot-72ff5a08": {
+    "alias": "leanvehicle2",
+    "fr": "Appuyé contre un véhicule (2)",
+    "en": "Leaning on a vehicle (2)"
+  },
+  "workspot-3a0ecf87": {
+    "alias": "carlookleft",
+    "fr": "En voiture, regarde à gauche",
+    "en": "In a car, looking left"
+  },
+  "workspot-fe9b15a3": {
+    "alias": "sleepleft",
+    "fr": "Endormi, tourné à gauche",
+    "en": "Sleeping, turned left"
+  },
+  "workspot-636c528c": {
+    "alias": "barstool",
+    "fr": "Assis sur un tabouret de bar",
+    "en": "Sitting on a bar stool"
+  },
+  "workspot-c66f3d03": {
+    "alias": "briefing",
+    "fr": "Debout à une table, briefing",
+    "en": "At a table, briefing"
+  },
+  "workspot-edd5f24f": {
+    "alias": "carlink2",
+    "fr": "En voiture, lien branché (2)",
+    "en": "In a car, link plugged in (2)"
+  },
+  "workspot-cdcfcc10": {
+    "alias": "crouch",
+    "fr": "Accroupi au sol",
+    "en": "Crouching on the ground"
+  },
+  "workspot-603c6654": {
+    "alias": "leanbike",
+    "fr": "Appuyé sur une moto",
+    "en": "Leaning on a motorbike"
+  },
+  "workspot-1507a8d9": {
+    "alias": "sitchair2",
+    "fr": "Assis sur une chaise (2)",
+    "en": "Seated on a chair (2)"
+  },
+  "workspot-fe3013da": {
+    "alias": "sitchair3",
+    "fr": "Assis sur une chaise (3)",
+    "en": "Seated on a chair (3)"
+  },
+  "workspot-0d3fdbf6": {
+    "alias": "standwall",
+    "fr": "Debout contre un mur",
+    "en": "Standing by a wall"
+  },
+  "workspot-0ee51964": {
+    "alias": "relaxbed",
+    "fr": "Détendu sur un lit",
+    "en": "Relaxing on a bed"
+  },
+  "workspot-7f01b96a": {
+    "alias": "holdhand",
+    "fr": "Au lit, tenir la main",
+    "en": "In bed, holding a hand"
+  },
+  "workspot-177addd9": {
+    "alias": "relaxbed2",
+    "fr": "Détendu sur un lit (2)",
+    "en": "Relaxing on a bed (2)"
+  },
+  "workspot-fb40305c": {
+    "alias": "relaxbedleft",
+    "fr": "Détendu au lit, tourné à gauche",
+    "en": "Relaxing in bed, turned left"
+  },
+  "workspot-d77eef24": {
+    "alias": "relaxsitbed",
+    "fr": "Assis sur un lit, détendu",
+    "en": "Sitting on a bed, relaxed"
+  },
+  "workspot-f18cfbc3": {
+    "alias": "relaxsitbed2",
+    "fr": "Assis sur un lit, penché à gauche",
+    "en": "Sitting on a bed, leaning left"
+  },
+  "workspot-efea93a4": {
+    "alias": "linked",
+    "fr": "Debout, lien connecté",
+    "en": "Standing, link connected"
+  },
+  "workspot-7bf8717f": {
+    "alias": "sitwait",
+    "fr": "Assis, en attente",
+    "en": "Seated, waiting"
+  },
+  "workspot-729a28ef": {
+    "alias": "sleepleft2",
+    "fr": "Endormi, tourné à gauche (2)",
+    "en": "Sleeping, turned left (2)"
+  },
+  "workspot-3b81d0cd": {
+    "alias": "sitbedcheck",
+    "fr": "Assis sur un lit, vérifier",
+    "en": "On a bed, checking"
+  },
+  "workspot-b3e7b104": {
+    "alias": "leanrailcase",
+    "fr": "Accoudé, tenir une mallette",
+    "en": "Leaning on rail, holding a case"
+  },
+  "workspot-c68588a6": {
+    "alias": "smokerail",
+    "fr": "Fumer, accoudé à une rambarde",
+    "en": "Smoking, leaning on a railing"
+  },
+  "workspot-e21f163e": {
+    "alias": "smokerail2",
+    "fr": "Fumer, accoudé à droite",
+    "en": "Smoking, leaning right on rail"
+  },
+  "workspot-0928ad3d": {
+    "alias": "smokerail3",
+    "fr": "Fumer, accoudé à droite (2)",
+    "en": "Smoking, leaning right on rail (2)"
+  },
+  "workspot-59ead137": {
+    "alias": "leantableback",
+    "fr": "Adossé à une table",
+    "en": "Leaning back on a table"
+  },
+  "workspot-c9e6330a": {
+    "alias": "leantable2",
+    "fr": "Penché sur une table (2)",
+    "en": "Leaning on a table (2)"
+  },
+  "workspot-324e058a": {
+    "alias": "tablepills",
+    "fr": "Penché sur une table, pilules",
+    "en": "Leaning on a table, pills"
+  },
+  "workspot-ce2e1440": {
+    "alias": "sitdoc",
+    "fr": "Assis chez le charcudoc",
+    "en": "Seated at the ripperdoc"
+  },
+  "workspot-8d170b7b": {
+    "alias": "sitdocside",
+    "fr": "Assis de côté chez le charcudoc",
+    "en": "Seated sideways at the ripperdoc"
+  },
+  "workspot-62f46da8": {
+    "alias": "unconscious",
+    "fr": "Allongé, inconscient",
+    "en": "Lying unconscious"
+  },
+  "workspot-636d2a48": {
+    "alias": "standdoor",
+    "fr": "Debout près d'une porte",
+    "en": "Standing by a door"
+  },
+  "workspot-885a914b": {
+    "alias": "standdoor2",
+    "fr": "Debout près d'une porte (2)",
+    "en": "Standing by a door (2)"
+  },
+  "workspot-cc904114": {
+    "alias": "kneel3",
+    "fr": "À genoux (3)",
+    "en": "Kneeling (3)"
+  },
+  "workspot-e745c133": {
+    "alias": "netchairhold",
+    "fr": "Penché sur un fauteuil, se tenir",
+    "en": "Leaning on a chair, holding on"
+  },
+  "workspot-236f66a2": {
+    "alias": "unconscious2",
+    "fr": "Allongé, inconscient (2)",
+    "en": "Lying unconscious (2)"
+  },
+  "workspot-20cd8fc1": {
+    "alias": "liehurt",
+    "fr": "Allongé au sol, blessé",
+    "en": "Lying on the ground, hurt"
+  },
+  "workspot-b7646813": {
+    "alias": "kneellink",
+    "fr": "À genoux, connexion en cours",
+    "en": "Kneeling, linking"
+  },
+  "workspot-1ae36ea9": {
+    "alias": "liebathtub",
+    "fr": "Allongé dans une baignoire",
+    "en": "Lying in a bathtub"
+  },
+  "workspot-8f6234c0": {
+    "alias": "sittub",
+    "fr": "Assis dans une baignoire",
+    "en": "Sitting in a bathtub"
+  },
+  "workspot-3c41c672": {
+    "alias": "leanchair",
+    "fr": "Penché sur une chaise",
+    "en": "Leaning on a chair"
+  },
+  "workspot-ba8b25ff": {
+    "alias": "sitbags",
+    "fr": "Assis sur des sacs",
+    "en": "Sitting on bags"
+  },
+  "workspot-efddae20": {
+    "alias": "link2",
+    "fr": "Debout, lien personnel (2)",
+    "en": "Standing, personal link (2)"
+  },
+  "workspot-29666c4c": {
+    "alias": "playdead",
+    "fr": "Étendu au sol, mort",
+    "en": "Lying on the ground, dead"
+  },
+  "workspot-1ab57353": {
+    "alias": "knockedout",
+    "fr": "Au sol, assommé",
+    "en": "On the ground, knocked out"
+  },
+  "workspot-3335f2d9": {
+    "alias": "sitchairlean2",
+    "fr": "Assis, penché en avant (2)",
+    "en": "Seated, leaning forward (2)"
+  },
+  "workspot-56795fbc": {
+    "alias": "leandoor",
+    "fr": "Appuyé à une porte, en attente",
+    "en": "Leaning on a door, waiting"
+  },
+  "workspot-17f4a49d": {
+    "alias": "shotgunaim",
+    "fr": "Assis, viser au fusil à pompe",
+    "en": "Seated, aiming a shotgun"
+  },
+  "workspot-226e0fd1": {
+    "alias": "shotgunwait",
+    "fr": "Assis, fusil à pompe, en attente",
+    "en": "Seated with shotgun, waiting"
+  },
+  "workspot-cd6e6fad": {
+    "alias": "sitchair4",
+    "fr": "Assis sur une chaise (4)",
+    "en": "Seated on a chair (4)"
+  },
+  "workspot-a1c2ccb1": {
+    "alias": "sitcar2",
+    "fr": "Assis en voiture, adossé (2)",
+    "en": "In a car, leaning back (2)"
+  },
+  "workspot-4af577b2": {
+    "alias": "sitcar3",
+    "fr": "Assis en voiture, adossé (3)",
+    "en": "In a car, leaning back (3)"
+  },
+  "workspot-596a1feb": {
+    "alias": "carsleep",
+    "fr": "Endormi en voiture",
+    "en": "Sleeping in a car"
+  },
+  "workspot-256c424c": {
+    "alias": "avnervous",
+    "fr": "Assis dans un AV, nerveux",
+    "en": "Seated in an AV, nervous"
+  },
+  "workspot-85857f72": {
+    "alias": "sitav",
+    "fr": "Assis dans un AV",
+    "en": "Seated in an AV"
+  },
+  "workspot-191677ee": {
+    "alias": "avchampagne",
+    "fr": "Assis dans un AV, champagne",
+    "en": "In an AV, with champagne"
+  },
+  "workspot-2b979e9e": {
+    "alias": "sitavlean",
+    "fr": "Assis dans un AV, penché",
+    "en": "In an AV, leaning forward"
+  },
+  "workspot-65b48866": {
+    "alias": "sitchair5",
+    "fr": "Assis sur une chaise (5)",
+    "en": "Seated on a chair (5)"
+  },
+  "workspot-d1be51d3": {
+    "alias": "collapsed",
+    "fr": "Debout, effondré",
+    "en": "Standing, collapsed"
+  },
+  "workspot-33213462": {
+    "alias": "sittable5",
+    "fr": "Assis à table, penché en avant (5)",
+    "en": "Seated at table, leaning forward (5)"
+  },
+  "workspot-aa1bb032": {
+    "alias": "combat",
+    "fr": "Debout, en position de combat",
+    "en": "Standing, combat stance"
+  },
+  "workspot-f2eca679": {
+    "alias": "sitgroundback",
+    "fr": "Assis au sol, adossé, regarde",
+    "en": "On the ground, leaning back, looking"
+  },
+  "workspot-19db1d7a": {
+    "alias": "sitgroundback2",
+    "fr": "Assis au sol, adossé, regarde (2)",
+    "en": "On the ground, leaning back, looking (2)"
+  },
+  "workspot-f88f9d37": {
+    "alias": "wallcollapse",
+    "fr": "Appuyé au mur, effondré",
+    "en": "Against a wall, collapsed"
+  },
+  "workspot-e2f87778": {
+    "alias": "sitcar4",
+    "fr": "Assis en voiture, adossé (4)",
+    "en": "In a car, leaning back (4)"
+  },
+  "workspot-c3716d46": {
+    "alias": "leantable3",
+    "fr": "Penché sur une table (3)",
+    "en": "Leaning on a table (3)"
+  },
+  "workspot-1f90af8e": {
+    "alias": "typing",
+    "fr": "Taper au clavier, penché",
+    "en": "Typing on a keyboard, leaning"
+  },
+  "workspot-d9426036": {
+    "alias": "sittub2",
+    "fr": "Assis dans une baignoire (2)",
+    "en": "Sitting in a bathtub (2)"
+  },
+  "workspot-d988e6f6": {
+    "alias": "standvehicle",
+    "fr": "Debout près d'un véhicule, en attente",
+    "en": "By a vehicle, waiting"
+  },
+  "workspot-e35d95ae": {
+    "alias": "lieground3",
+    "fr": "Allongé au sol (3)",
+    "en": "Lying on the ground (3)"
+  },
+  "workspot-02d5b3a1": {
+    "alias": "driller",
+    "fr": "Assis au sol, foreuse",
+    "en": "On the ground, with a driller"
+  },
+  "workspot-01a498e5": {
+    "alias": "drill",
+    "fr": "Debout, foreuse",
+    "en": "Standing, with a drill"
+  },
+  "workspot-c1d81507": {
+    "alias": "drill2",
+    "fr": "Debout, foreuse (2)",
+    "en": "Standing, with a drill (2)"
+  },
+  "workspot-f96f2bc7": {
+    "alias": "link3",
+    "fr": "Debout, lien personnel (3)",
+    "en": "Standing, personal link (3)"
+  },
+  "workspot-801793bf": {
+    "alias": "leanwallfront",
+    "fr": "Appuyé au mur, penché en avant",
+    "en": "Leaning forward on a wall"
+  },
+  "workspot-7b1e8cf1": {
+    "alias": "barstoolleft",
+    "fr": "Tabouret de bar, penché à gauche",
+    "en": "Bar stool, leaning left"
+  },
+  "workspot-0e232a4e": {
+    "alias": "holdseats",
+    "fr": "Debout, mains sur les sièges",
+    "en": "Standing, hands on seats"
+  },
+  "workspot-3c81d408": {
+    "alias": "liehurt2",
+    "fr": "Allongé au sol, blessé (2)",
+    "en": "Lying on the ground, hurt (2)"
+  },
+  "workspot-b1592258": {
+    "alias": "kneelhurt",
+    "fr": "À genoux, blessé",
+    "en": "Kneeling, hurt"
+  },
+  "workspot-8897562c": {
+    "alias": "kneelhands",
+    "fr": "À genoux, mains au sol",
+    "en": "Kneeling, hands on ground"
+  },
+  "workspot-b7528e45": {
+    "alias": "lieground4",
+    "fr": "Allongé au sol (4)",
+    "en": "Lying on the ground (4)"
+  },
+  "workspot-5c653546": {
+    "alias": "lieground5",
+    "fr": "Allongé au sol (5)",
+    "en": "Lying on the ground (5)"
+  },
+  "workspot-60c1ab4e": {
+    "alias": "liesarco",
+    "fr": "Allongé dans un sarcophage",
+    "en": "Lying in a sarcophagus"
+  },
+  "workspot-79a93902": {
+    "alias": "sitchair6",
+    "fr": "Assis sur une chaise (6)",
+    "en": "Seated on a chair (6)"
+  },
+  "workspot-929e8201": {
+    "alias": "sitchair7",
+    "fr": "Assis sur une chaise (7)",
+    "en": "Seated on a chair (7)"
+  },
+  "workspot-7d5ce93f": {
+    "alias": "sitchair8",
+    "fr": "Assis sur une chaise (8)",
+    "en": "Seated on a chair (8)"
+  },
+  "workspot-dd204488": {
+    "alias": "sittable6",
+    "fr": "Assis à table",
+    "en": "Seated at a table"
+  },
+  "workspot-8f1e1821": {
+    "alias": "sitsarco",
+    "fr": "Assis sur un sarcophage",
+    "en": "Sitting on a sarcophagus"
+  },
+  "workspot-6429a322": {
+    "alias": "sitsarco2",
+    "fr": "Assis sur un sarcophage (2)",
+    "en": "Sitting on a sarcophagus (2)"
+  },
+  "workspot-d6973249": {
+    "alias": "handshake",
+    "fr": "Serrer la main",
+    "en": "Shaking hands"
+  },
+  "workspot-a0eef644": {
+    "alias": "crawl2",
+    "fr": "Ramper au sol",
+    "en": "Crawling on the ground"
+  },
+  "workspot-57feb0f6": {
+    "alias": "leanpanel",
+    "fr": "Penché sur un panneau",
+    "en": "Leaning on a panel"
+  },
+  "workspot-c6cde050": {
+    "alias": "deskdrawer",
+    "fr": "Au bureau, ouvrir un tiroir",
+    "en": "At a desk, opening a drawer"
+  },
+  "workspot-0725c2ad": {
+    "alias": "desk",
+    "fr": "Assis au bureau, clavier",
+    "en": "Seated at a desk, keyboard"
+  },
+  "workspot-1b8a1340": {
+    "alias": "avchampagne2",
+    "fr": "Assis dans un AV, champagne (2)",
+    "en": "In an AV, with champagne (2)"
+  },
+  "workspot-d7d0cdfd": {
+    "alias": "sitrelaxed",
+    "fr": "Assis détendu, regarde à gauche",
+    "en": "Seated relaxed, looking left"
+  },
+  "workspot-2b7f1f43": {
+    "alias": "sitrelaxed2",
+    "fr": "Assis détendu, regarde à droite",
+    "en": "Seated relaxed, looking right"
+  },
+  "workspot-bf859942": {
+    "alias": "sittired",
+    "fr": "Assis fatigué, regarde à gauche",
+    "en": "Seated tired, looking left"
+  },
+  "workspot-54b22241": {
+    "alias": "sittired2",
+    "fr": "Assis fatigué, regarde à gauche (2)",
+    "en": "Seated tired, looking left (2)"
+  },
+  "workspot-39720d28": {
+    "alias": "barstoolelbow",
+    "fr": "Tabouret, coude gauche au bar",
+    "en": "Bar stool, left elbow on bar"
+  },
+  "workspot-61fb5e7b": {
+    "alias": "sitcar5",
+    "fr": "Assis en voiture",
+    "en": "Seated in a car"
+  },
+  "workspot-c484a130": {
+    "alias": "sitchairback",
+    "fr": "Assis, adossé",
+    "en": "Seated, leaning back"
+  },
+  "workspot-962c408e": {
+    "alias": "sitcar6",
+    "fr": "Assis en voiture (2)",
+    "en": "Seated in a car (2)"
+  },
+  "workspot-bbed251b": {
+    "alias": "surrender",
+    "fr": "Assis en voiture, se rendre",
+    "en": "Seated in a car, surrendering"
+  },
+  "workspot-50da9e18": {
+    "alias": "surrender2",
+    "fr": "Assis en voiture, se rendre (2)",
+    "en": "Seated in a car, surrendering (2)"
+  },
+  "workspot-bf18f526": {
+    "alias": "surrender3",
+    "fr": "Assis en voiture, se rendre (3)",
+    "en": "Seated in a car, surrendering (3)"
+  },
+  "workspot-7e742768": {
+    "alias": "sitcurb",
+    "fr": "Assis sur le trottoir, coudes sur genoux",
+    "en": "On the curb, elbows on knees"
+  },
+  "workspot-34eeddb7": {
+    "alias": "sitcurb2",
+    "fr": "Assis sur le trottoir, coudes sur genoux (2)",
+    "en": "On the curb, elbows on knees (2)"
+  },
+  "workspot-e5017d52": {
+    "alias": "engine",
+    "fr": "Penché sur un moteur",
+    "en": "Leaning over an engine"
+  },
+  "workspot-e13422ae": {
+    "alias": "carcheck",
+    "fr": "Assis, vérifier le moteur",
+    "en": "Seated, checking the engine"
+  },
+  "workspot-428e2d70": {
+    "alias": "radio",
+    "fr": "En voiture, régler la radio",
+    "en": "In a car, checking the radio"
+  },
+  "workspot-5ef09e9b": {
+    "alias": "mirror",
+    "fr": "Se regarder dans un miroir",
+    "en": "Looking in a mirror"
+  },
+  "workspot-2d6d4e1e": {
+    "alias": "engine2",
+    "fr": "Penché sur un moteur (2)",
+    "en": "Leaning over an engine (2)"
+  },
+  "workspot-5d834e61": {
+    "alias": "carwait",
+    "fr": "En voiture, penché à droite",
+    "en": "In a car, leaning right"
+  },
+  "workspot-d264abd2": {
+    "alias": "sitcar7",
+    "fr": "Assis en voiture (3)",
+    "en": "Seated in a car (3)"
+  },
+  "workspot-a1461129": {
+    "alias": "sitcar8",
+    "fr": "Assis en voiture (4)",
+    "en": "Seated in a car (4)"
+  },
+  "workspot-ec5bf3f2": {
+    "alias": "carpapers",
+    "fr": "En voiture, tenir des papiers",
+    "en": "In a car, holding papers"
+  },
+  "workspot-a37f0b05": {
+    "alias": "trunk",
+    "fr": "Assis dans le coffre, regarde",
+    "en": "Sitting in the trunk, looking"
+  },
+  "workspot-d56595f6": {
+    "alias": "mirror2",
+    "fr": "Se regarder dans un miroir (2)",
+    "en": "Looking in a mirror (2)"
+  },
+  "workspot-0f9709da": {
+    "alias": "liebed5",
+    "fr": "Allongé sur un lit (5)",
+    "en": "Lying on a bed (5)"
+  },
+  "workspot-eb46a9fa": {
+    "alias": "liebed6",
+    "fr": "Allongé sur un lit (6)",
+    "en": "Lying on a bed (6)"
+  },
+  "workspot-521677ce": {
+    "alias": "washhands",
+    "fr": "Se laver les mains",
+    "en": "Washing hands"
+  },
+  "workspot-fab83999": {
+    "alias": "smoke",
+    "fr": "Fumer",
+    "en": "Smoking"
+  },
+  "workspot-0733260d": {
+    "alias": "barstoolelbow2",
+    "fr": "Tabouret, coude gauche au bar (2)",
+    "en": "Bar stool, left elbow on bar (2)"
+  },
+  "workspot-a3526b9f": {
+    "alias": "barstool2",
+    "fr": "Assis sur un tabouret de bar (2)",
+    "en": "Sitting on a bar stool (2)"
+  },
+  "workspot-764e0c83": {
+    "alias": "sitchairlap3",
+    "fr": "Assis, mains sur les genoux (3)",
+    "en": "Seated, hands on lap (3)"
+  },
+  "workspot-308e1dcd": {
+    "alias": "ripperchair3",
+    "fr": "Fauteuil de charcudoc, bras le long (3)",
+    "en": "Ripperdoc chair, arms at sides (3)"
+  },
+  "workspot-adc82e43": {
+    "alias": "helddown",
+    "fr": "Allongé sur le dos, maintenu",
+    "en": "Lying on back, held down"
+  },
+  "workspot-5d001c04": {
+    "alias": "leansuv",
+    "fr": "Adossé à un SUV",
+    "en": "Leaning on an SUV"
+  },
+  "workspot-b136c700": {
+    "alias": "leansuv2",
+    "fr": "Appuyé de côté à un SUV",
+    "en": "Leaning sideways on an SUV"
+  },
+  "workspot-c827cd46": {
+    "alias": "radio2",
+    "fr": "Assis, radio",
+    "en": "Seated, radio"
+  },
+  "workspot-ca4390ec": {
+    "alias": "ripperchair4",
+    "fr": "Fauteuil de charcudoc, bras le long (4)",
+    "en": "Ripperdoc chair, arms at sides (4)"
+  },
+  "workspot-c631ae98": {
+    "alias": "hide",
+    "fr": "Debout, caché",
+    "en": "Standing, hidden"
+  },
+  "workspot-3582aa9c": {
+    "alias": "hidehand",
+    "fr": "Caché, main baissée",
+    "en": "Hidden, hand down"
+  },
+  "workspot-f37631f3": {
+    "alias": "liedown",
+    "fr": "Allongé",
+    "en": "Lying down"
+  },
+  "workspot-b7cf97e0": {
+    "alias": "sit3",
+    "fr": "Assis (3)",
+    "en": "Seated (3)"
+  },
+  "workspot-8fac61df": {
+    "alias": "excited",
+    "fr": "En voiture, excité",
+    "en": "In a car, excited"
+  },
+  "workspot-33da393e": {
+    "alias": "carhold",
+    "fr": "En voiture, soutenir quelqu'un",
+    "en": "In a car, holding someone"
+  },
+  "workspot-2cd50403": {
+    "alias": "carlook",
+    "fr": "En voiture, regarde devant",
+    "en": "In a car, looking forward"
+  },
+  "workspot-ff4a7214": {
+    "alias": "woundedsit",
+    "fr": "Assis, adossé, blessé",
+    "en": "Seated, leaning back, wounded"
+  },
+  "workspot-b4c6f1ef": {
+    "alias": "lieground6",
+    "fr": "Allongé au sol (6)",
+    "en": "Lying on the ground (6)"
+  },
+  "workspot-66051e9e": {
+    "alias": "phonebooth",
+    "fr": "Cabine, au téléphone, appuyé",
+    "en": "Phone booth, leaning, on the phone"
+  },
+  "workspot-714febf3": {
+    "alias": "phonebooth2",
+    "fr": "Cabine, au téléphone",
+    "en": "Phone booth, on the phone"
+  },
+  "workspot-34836312": {
+    "alias": "rollercoaster",
+    "fr": "Montagnes russes, excité",
+    "en": "Roller coaster, excited"
+  },
+  "workspot-e37c3337": {
+    "alias": "rollercoaster2",
+    "fr": "Montagnes russes, assis",
+    "en": "Roller coaster, seated"
+  },
+  "workspot-4bf44f96": {
+    "alias": "rollercoaster3",
+    "fr": "Montagnes russes, excité (2)",
+    "en": "Roller coaster, excited (2)"
+  },
+  "workspot-f2100f25": {
+    "alias": "rollercoaster4",
+    "fr": "Montagnes russes, assis (2)",
+    "en": "Roller coaster, seated (2)"
+  },
+  "workspot-1927b426": {
+    "alias": "rollercoaster5",
+    "fr": "Montagnes russes, assis (3)",
+    "en": "Roller coaster, seated (3)"
+  },
+  "workspot-51cff405": {
+    "alias": "talkgun",
+    "fr": "Parler, arme en main",
+    "en": "Talking, gun in hand"
+  },
+  "workspot-270d8122": {
+    "alias": "monksit",
+    "fr": "Assis façon moine",
+    "en": "Monk-style sitting"
+  },
+  "workspot-64e04ec3": {
+    "alias": "sitcliff2",
+    "fr": "Assis au bord d'une falaise (2)",
+    "en": "Sitting on a cliff edge (2)"
+  },
+  "workspot-04bf713e": {
+    "alias": "feetdash",
+    "fr": "En voiture, pieds sur le tableau de bord",
+    "en": "In a car, feet on dashboard"
+  },
+  "workspot-14e1091b": {
+    "alias": "dance2",
+    "fr": "Danser (2)",
+    "en": "Dancing (2)"
+  },
+  "workspot-4d185d35": {
+    "alias": "carlink3",
+    "fr": "En voiture, lien branché (3)",
+    "en": "In a car, link plugged in (3)"
+  },
+  "workspot-dc210692": {
+    "alias": "lie",
+    "fr": "Allongé (2)",
+    "en": "Lying down (2)"
+  },
+  "workspot-af598398": {
+    "alias": "lie2",
+    "fr": "Allongé (3)",
+    "en": "Lying down (3)"
+  },
+  "workspot-fd05719c": {
+    "alias": "sitcar9",
+    "fr": "Assis en voiture (5)",
+    "en": "Seated in a car (5)"
+  },
+  "workspot-07c2144b": {
+    "alias": "sitcar10",
+    "fr": "Assis en voiture (6)",
+    "en": "Seated in a car (6)"
+  },
+  "workspot-ecf5af48": {
+    "alias": "sitcar11",
+    "fr": "Assis en voiture (7)",
+    "en": "Seated in a car (7)"
+  },
+  "workspot-ffc263f0": {
+    "alias": "sitcouch2",
+    "fr": "Assis sur un canapé",
+    "en": "Seated on a couch"
+  },
+  "workspot-7072d3ad": {
+    "alias": "sitcouchright",
+    "fr": "Assis sur un canapé, penché à droite",
+    "en": "On a couch, leaning right"
+  },
+  "workspot-b2018ea8": {
+    "alias": "armchair",
+    "fr": "Assis dans un fauteuil",
+    "en": "Seated in an armchair"
+  },
+  "workspot-c164afce": {
+    "alias": "leanbike2",
+    "fr": "Appuyé sur une moto (2)",
+    "en": "Leaning on a motorbike (2)"
+  },
+  "workspot-ad25830d": {
+    "alias": "sitchair9",
+    "fr": "Assis sur une chaise (9)",
+    "en": "Seated on a chair (9)"
+  },
+  "workspot-8c1356fc": {
+    "alias": "sitchair10",
+    "fr": "Assis sur une chaise (10)",
+    "en": "Seated on a chair (10)"
+  },
+  "workspot-a95f806e": {
+    "alias": "linkplug",
+    "fr": "Brancher le lien personnel",
+    "en": "Plugging in personal link"
+  },
+  "workspot-0f76bc1a": {
+    "alias": "touchscreen",
+    "fr": "Toucher un écran",
+    "en": "Touching a screen"
+  },
+  "workspot-2915d16e": {
+    "alias": "barstoolright",
+    "fr": "Tabouret de bar, penché à droite",
+    "en": "Bar stool, leaning right"
+  },
+  "workspot-3d2eb8a0": {
+    "alias": "sitchairback2",
+    "fr": "Assis, adossé (2)",
+    "en": "Seated, leaning back (2)"
+  },
+  "workspot-e000c811": {
+    "alias": "sitchairlean3",
+    "fr": "Assis, penché en avant (3)",
+    "en": "Seated, leaning forward (3)"
+  },
+  "workspot-656feb8c": {
+    "alias": "holdgun",
+    "fr": "Debout, arme à la main",
+    "en": "Standing, gun in hand"
+  },
+  "workspot-20285ebe": {
+    "alias": "concert",
+    "fr": "Concert",
+    "en": "Concert"
+  },
+  "workspot-4d12d07a": {
+    "alias": "concertbackup",
+    "fr": "Concert, accompagnement",
+    "en": "Concert, backup"
+  },
+  "workspot-49e07013": {
+    "alias": "concertsolo",
+    "fr": "Concert, solo",
+    "en": "Concert, solo"
+  },
+  "workspot-7f82dc1b": {
+    "alias": "sitcarleft",
+    "fr": "En voiture, penché à gauche",
+    "en": "In a car, leaning left"
+  },
+  "workspot-37f35e59": {
+    "alias": "pose",
+    "fr": "Prendre la pose",
+    "en": "Posing"
+  },
+  "workspot-04e07a51": {
+    "alias": "aimgun",
+    "fr": "Viser avec une arme",
+    "en": "Aiming a gun"
+  },
+  "workspot-bb2bffbc": {
+    "alias": "barstoolright2",
+    "fr": "Tabouret de bar, penché à droite (2)",
+    "en": "Bar stool, leaning right (2)"
+  },
+  "workspot-6396c756": {
+    "alias": "pooltable",
+    "fr": "Penché sur un billard",
+    "en": "Leaning over a pool table"
+  },
+  "workspot-b1659eab": {
+    "alias": "leantable4",
+    "fr": "Penché sur une table (4)",
+    "en": "Leaning on a table (4)"
+  },
+  "workspot-e81c3c67": {
+    "alias": "toast",
+    "fr": "Porter un toast",
+    "en": "Making a toast"
+  },
+  "workspot-adcf720b": {
+    "alias": "shotglass",
+    "fr": "Debout, verre à shot en main",
+    "en": "Standing, holding a shot glass"
+  },
+  "workspot-6848ce2a": {
+    "alias": "sittable7",
+    "fr": "Assis à table (2)",
+    "en": "Seated at a table (2)"
+  },
+  "workspot-018aca9e": {
+    "alias": "sitcardoor",
+    "fr": "En voiture, penché à la portière",
+    "en": "In a car, leaning on the door"
+  },
+  "workspot-10acd7d2": {
+    "alias": "pray",
+    "fr": "Assis, prier",
+    "en": "Seated, praying"
+  },
+  "workspot-cbc694fa": {
+    "alias": "crossnail",
+    "fr": "Penché sur une croix, marteau et clou",
+    "en": "At a cross, hammer and nail"
+  },
+  "workspot-20f12ff9": {
+    "alias": "crossnail2",
+    "fr": "Penché sur une croix, marteau et clou (2)",
+    "en": "At a cross, hammer and nail (2)"
+  },
+  "workspot-c304f793": {
+    "alias": "barstoolright3",
+    "fr": "Tabouret de bar, penché à droite (3)",
+    "en": "Bar stool, leaning right (3)"
+  },
+  "workspot-eedae56c": {
+    "alias": "sitchairlean4",
+    "fr": "Assis, penché en avant (4)",
+    "en": "Seated, leaning forward (4)"
+  },
+  "workspot-43a95e89": {
+    "alias": "leanrailright2",
+    "fr": "Accoudé à une rambarde, à droite (2)",
+    "en": "Leaning right on a railing (2)"
+  },
+  "workspot-f59fe0f5": {
+    "alias": "leanwindow",
+    "fr": "Appuyé à une fenêtre",
+    "en": "Leaning on a window"
+  },
+  "workspot-8158b072": {
+    "alias": "sitcurb3",
+    "fr": "Assis sur le trottoir",
+    "en": "Sitting on the curb"
+  },
+  "workspot-a118059c": {
+    "alias": "sitcurb4",
+    "fr": "Assis sur le trottoir (2)",
+    "en": "Sitting on the curb (2)"
+  },
+  "workspot-2ac581ce": {
+    "alias": "sitcurb5",
+    "fr": "Assis sur le trottoir (3)",
+    "en": "Sitting on the curb (3)"
+  },
+  "workspot-8b0d52c8": {
+    "alias": "drivetank",
+    "fr": "Conduire un char",
+    "en": "Driving a tank"
+  },
+  "workspot-603ae9cb": {
+    "alias": "drivetank2",
+    "fr": "Conduire un char (2)",
+    "en": "Driving a tank (2)"
+  },
+  "workspot-8ff882f5": {
+    "alias": "drivetank3",
+    "fr": "Conduire un char (3)",
+    "en": "Driving a tank (3)"
+  },
+  "workspot-2149ea95": {
+    "alias": "sitchairback3",
+    "fr": "Assis, adossé (3)",
+    "en": "Seated, leaning back (3)"
+  },
+  "workspot-b6af6b60": {
+    "alias": "sitchairlean5",
+    "fr": "Assis, penché en avant (5)",
+    "en": "Seated, leaning forward (5)"
+  },
+  "workspot-241d52d9": {
+    "alias": "sleepbed3",
+    "fr": "Endormi dans un lit (3)",
+    "en": "Sleeping in bed (3)"
+  },
+  "workspot-b9d7d6af": {
+    "alias": "sitbedlean3",
+    "fr": "Assis sur un lit, penché (3)",
+    "en": "On a bed, leaning forward (3)"
+  },
+  "workspot-87f4a401": {
+    "alias": "sitcouch3",
+    "fr": "Assis sur un canapé (2)",
+    "en": "Seated on a couch (2)"
+  },
+  "workspot-842a42c6": {
+    "alias": "breakflag",
+    "fr": "Casser un drapeau",
+    "en": "Breaking a flag"
+  },
+  "workspot-66af2320": {
+    "alias": "stir",
+    "fr": "Remuer une marmite",
+    "en": "Stirring a pot"
+  },
+  "workspot-5814637f": {
+    "alias": "stir2",
+    "fr": "Remuer une marmite (2)",
+    "en": "Stirring a pot (2)"
+  },
+  "workspot-21c5581f": {
+    "alias": "spoon",
+    "fr": "Assis, cuillère à la main",
+    "en": "Seated, holding a spoon"
+  },
+  "workspot-8ed20195": {
+    "alias": "sitground",
+    "fr": "Assis au sol",
+    "en": "Sitting on the ground"
+  },
+  "workspot-65b7cec5": {
+    "alias": "leanbarback",
+    "fr": "Adossé au bar",
+    "en": "Leaning back on the bar"
+  },
+  "workspot-cb76958c": {
+    "alias": "drinkcoffee",
+    "fr": "Boire un café",
+    "en": "Drinking coffee"
+  },
+  "workspot-e52ebcd7": {
+    "alias": "carhood",
+    "fr": "Assis sur le capot, attendre",
+    "en": "Sitting on the hood, waiting"
+  },
+  "workspot-19f72741": {
+    "alias": "liewait",
+    "fr": "Allongé, attendre",
+    "en": "Lying down, waiting"
+  },
+  "workspot-a5a29a98": {
+    "alias": "sittub3",
+    "fr": "Assis dans une baignoire, attendre",
+    "en": "In a bathtub, waiting"
+  },
+  "workspot-8d8d7e00": {
+    "alias": "sitback",
+    "fr": "Assis, adossé, attendre",
+    "en": "Seated, leaning back, waiting"
+  },
+  "workspot-efcd171f": {
+    "alias": "sitpier",
+    "fr": "Assis sur un ponton, détendu",
+    "en": "Sitting on a pier, relaxed"
+  },
+  "workspot-fade7c43": {
+    "alias": "barstool3",
+    "fr": "Tabouret, accoudé au bar",
+    "en": "Bar stool, leaning on the bar"
+  },
+  "workspot-2c724d0a": {
+    "alias": "pills",
+    "fr": "Debout, pilules en main",
+    "en": "Standing, holding pills"
+  },
+  "workspot-4aa12f97": {
+    "alias": "tattoochair",
+    "fr": "Allongé sur un fauteuil de tatouage",
+    "en": "Lying in a tattoo chair"
+  },
+  "workspot-a1969494": {
+    "alias": "tattoochair2",
+    "fr": "Allongé sur un fauteuil de tatouage (2)",
+    "en": "Lying in a tattoo chair (2)"
+  },
+  "workspot-cf1df1cd": {
+    "alias": "tattoosmoke",
+    "fr": "Fauteuil de tatouage, cigarette",
+    "en": "Tattoo chair, cigarette"
+  },
+  "workspot-05a2d758": {
+    "alias": "sitglass",
+    "fr": "Assis, adossé, un verre",
+    "en": "Seated, leaning back, a glass"
+  },
+  "workspot-752de194": {
+    "alias": "scared",
+    "fr": "Assis sur le trottoir, effrayé",
+    "en": "On the curb, scared"
+  },
+  "workspot-9d8bf892": {
+    "alias": "faint",
+    "fr": "Évanoui au sol",
+    "en": "Fainted on the ground"
+  },
+  "workspot-b3256c10": {
+    "alias": "sitcar12",
+    "fr": "Assis en voiture (8)",
+    "en": "Seated in a car (8)"
+  },
+  "workspot-e796a52c": {
+    "alias": "sitcar13",
+    "fr": "Assis en voiture, adossé (5)",
+    "en": "In a car, leaning back (5)"
+  },
+  "workspot-7e1581de": {
+    "alias": "carsmoke",
+    "fr": "Fumer en voiture",
+    "en": "Smoking in a car"
+  },
+  "workspot-a386dc5a": {
+    "alias": "clubcouch",
+    "fr": "Assis sur un canapé de club",
+    "en": "Seated on a club couch"
+  },
+  "workspot-d78c65ff": {
+    "alias": "sitcouchback2",
+    "fr": "Assis sur un canapé, adossé (2)",
+    "en": "On a couch, leaning back (2)"
+  },
+  "workspot-3cbbdefc": {
+    "alias": "sitcouchback3",
+    "fr": "Assis sur un canapé, adossé (3)",
+    "en": "On a couch, leaning back (3)"
+  },
+  "workspot-1b3e26a9": {
+    "alias": "sitcouch4",
+    "fr": "Assis sur un canapé, penché (2)",
+    "en": "On a couch, leaning forward (2)"
+  },
+  "workspot-f0099daa": {
+    "alias": "sitcouch5",
+    "fr": "Assis sur un canapé, penché (3)",
+    "en": "On a couch, leaning forward (3)"
+  },
+  "workspot-4435aaa1": {
+    "alias": "sitcurb6",
+    "fr": "Assis sur le trottoir, penché",
+    "en": "On the curb, leaning forward"
+  },
+  "workspot-ffbcd895": {
+    "alias": "curbpack",
+    "fr": "Trottoir, paquet en main",
+    "en": "On the curb, holding a pack"
+  },
+  "workspot-bf82806b": {
+    "alias": "smokecar",
+    "fr": "Fumer, adossé à une voiture",
+    "en": "Smoking, leaning on a car"
+  },
+  "workspot-ede6da30": {
+    "alias": "leanrailleft",
+    "fr": "Accoudé à une rambarde, à gauche",
+    "en": "Leaning left on a railing"
+  },
+  "workspot-95efee89": {
+    "alias": "leansink",
+    "fr": "Penché sur un lavabo",
+    "en": "Leaning over a sink"
+  },
+  "workspot-e6ea48b2": {
+    "alias": "leanwallfront2",
+    "fr": "Appuyé au mur, penché en avant (2)",
+    "en": "Leaning forward on a wall (2)"
+  },
+  "workspot-5ad43823": {
+    "alias": "liebed7",
+    "fr": "Allongé sur un lit (7)",
+    "en": "Lying on a bed (7)"
+  },
+  "workspot-b1e38320": {
+    "alias": "liebed8",
+    "fr": "Allongé sur un lit (8)",
+    "en": "Lying on a bed (8)"
+  },
+  "workspot-5e21e81e": {
+    "alias": "liebed9",
+    "fr": "Allongé sur un lit (9)",
+    "en": "Lying on a bed (9)"
+  },
+  "workspot-bcfdf367": {
+    "alias": "liebed10",
+    "fr": "Allongé sur un lit (10)",
+    "en": "Lying on a bed (10)"
+  },
+  "workspot-f58e134a": {
+    "alias": "sitbedlean4",
+    "fr": "Assis sur un lit, penché (4)",
+    "en": "On a bed, leaning forward (4)"
+  },
+  "workspot-2003b220": {
+    "alias": "sitcar14",
+    "fr": "Assis en voiture, attendre",
+    "en": "In a car, waiting"
+  },
+  "workspot-1a8808f4": {
+    "alias": "drive",
+    "fr": "Conduire",
+    "en": "Driving"
+  },
+  "workspot-ae22f525": {
+    "alias": "sitchair11",
+    "fr": "Assis sur une chaise (11)",
+    "en": "Seated on a chair (11)"
+  },
+  "workspot-45154e26": {
+    "alias": "sitchair12",
+    "fr": "Assis sur une chaise (12)",
+    "en": "Seated on a chair (12)"
+  },
+  "workspot-c86b6755": {
+    "alias": "trunk2",
+    "fr": "Assis dans le coffre, regarde",
+    "en": "Sitting in the trunk, watching"
+  },
+  "workspot-25a4bbd2": {
+    "alias": "carhood2",
+    "fr": "Assis sur le capot",
+    "en": "Sitting on the hood"
+  },
+  "workspot-ce9300d1": {
+    "alias": "carhood3",
+    "fr": "Assis sur le capot (2)",
+    "en": "Sitting on the hood (2)"
+  },
+  "workspot-f343ddd8": {
+    "alias": "sitchairlean6",
+    "fr": "Assis, penché en avant (6)",
+    "en": "Seated, leaning forward (6)"
+  },
+  "workspot-187466db": {
+    "alias": "sitchairlean7",
+    "fr": "Assis, penché en avant (7)",
+    "en": "Seated, leaning forward (7)"
+  },
+  "workspot-75d8cc0d": {
+    "alias": "liefront",
+    "fr": "Allongé au sol, mains devant",
+    "en": "Lying on the ground, hands forward"
+  },
+  "workspot-27b9e8f7": {
+    "alias": "sitchairlean8",
+    "fr": "Assis, penché en avant (8)",
+    "en": "Seated, leaning forward (8)"
+  },
+  "workspot-c38c4846": {
+    "alias": "leanrail4",
+    "fr": "Accoudé à une rambarde (4)",
+    "en": "Leaning on a railing (4)"
+  },
+  "workspot-a69543e5": {
+    "alias": "kneellean",
+    "fr": "À genoux, penché en avant",
+    "en": "Kneeling, leaning forward"
+  },
+  "workspot-6c21c9e7": {
+    "alias": "sitchairback4",
+    "fr": "Assis, adossé (4)",
+    "en": "Seated, leaning back (4)"
+  },
+  "workspot-f908dc8d": {
+    "alias": "smokechair",
+    "fr": "Fumer, assis sur une chaise",
+    "en": "Smoking, seated on a chair"
+  },
+  "workspot-61874842": {
+    "alias": "lighter",
+    "fr": "Assis, briquet en main",
+    "en": "Seated, holding a lighter"
+  },
+  "workspot-be928386": {
+    "alias": "sittableback",
+    "fr": "Assis à table, adossé",
+    "en": "Seated at table, leaning back"
+  },
+  "workspot-03834271": {
+    "alias": "smoketable",
+    "fr": "Fumer à table",
+    "en": "Smoking at a table"
+  },
+  "workspot-8f0bd711": {
+    "alias": "sittableright",
+    "fr": "Assis à table, penché à droite",
+    "en": "Seated at table, leaning right"
+  },
+  "workspot-3191c0a7": {
+    "alias": "smoketable2",
+    "fr": "Fumer à table, penché à droite",
+    "en": "Smoking at table, leaning right"
+  },
+  "workspot-e2cc80f2": {
+    "alias": "kneelrail",
+    "fr": "À genoux contre une rambarde",
+    "en": "Kneeling at a railing"
+  },
+  "workspot-44a3e61b": {
+    "alias": "lieright",
+    "fr": "Allongé au sol, sur le côté droit",
+    "en": "Lying on the ground, right side"
+  },
+  "workspot-c47c5b2b": {
+    "alias": "sitground2",
+    "fr": "Assis au sol (2)",
+    "en": "Sitting on the ground (2)"
+  },
+  "workspot-c1d72e91": {
+    "alias": "dogtag",
+    "fr": "Assis au sol, plaque militaire",
+    "en": "On the ground, holding a dog tag"
+  },
+  "workspot-2ae09592": {
+    "alias": "dogtag2",
+    "fr": "Assis au sol, plaque militaire (2)",
+    "en": "On the ground, holding a dog tag (2)"
+  },
+  "workspot-9fad53fa": {
+    "alias": "leanrail5",
+    "fr": "Accoudé à une rambarde (5)",
+    "en": "Leaning on a railing (5)"
+  },
+  "workspot-94cd7738": {
+    "alias": "filecabinet",
+    "fr": "Debout près d'un classeur",
+    "en": "Standing by a file cabinet"
+  },
+  "workspot-c2b5147e": {
+    "alias": "tablehands",
+    "fr": "Assis à table, mains sur la table",
+    "en": "At a table, hands on table"
+  },
+  "workspot-cabd21ff": {
+    "alias": "sleepbed4",
+    "fr": "Endormi dans un lit (4)",
+    "en": "Sleeping in bed (4)"
+  },
+  "workspot-e3333ad4": {
+    "alias": "shard",
+    "fr": "Assis sur un lit, un éclat en main",
+    "en": "On a bed, holding a shard"
+  },
+  "workspot-03ee9002": {
+    "alias": "stand3",
+    "fr": "Debout (3)",
+    "en": "Standing (3)"
+  },
+  "workspot-9eab27f6": {
+    "alias": "phonecall",
+    "fr": "Assis, au téléphone",
+    "en": "Seated, on the phone"
+  }
+}

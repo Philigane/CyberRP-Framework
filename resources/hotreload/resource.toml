@@ -1,0 +1,6 @@
+author = "terminaate"
+description = "cybermp-ts-resource-template"
+version = "1.0.0"
+
+server_script = ["./server/dist/index.js"]
+

@@ -1,0 +1,61 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*storybook.log
+
+mp/win/*
+mp/linux/*
+!mp/win/.gitkeep
+!mp/linux/.gitkeep
+crashdumps
+cache
+/.local-data/
+./resources/freeroam/browser/.tanstack
+
+**/tsconfig.tsbuildinfo
+.env
+# Third-person mod files, installed by tools/setup-itp.mjs
+/resources/hotreload/assets/itp/
+
+# Item icon extraction (tools/item-icons): intermediate output and build folders
+/tools/item-icons/.out/
+/tools/item-icons/extractor/bin/
+/tools/item-icons/extractor/obj/
+/tools/item-icons/extractor/holster-output/
+# Garment catalog (tools/garment-catalog): report and build folders
+/tools/garment-catalog/.out/
+/tools/garment-catalog/extractor/bin/
+/tools/garment-catalog/extractor/obj/
+# Holo map extraction (tools/holo-map): raw game output and build folders
+/tools/holo-map/.out/
+/tools/holo-map/extractor/bin/
+/tools/holo-map/extractor/obj/
+# Fast travel terminals (tools/fast-travel): build folders
+/tools/fast-travel/extractor/bin/
+/tools/fast-travel/extractor/obj/
+
+# World map points (tools/world-map-points): extractor output and build folders
+/tools/world-map-points/.out/
+/tools/world-map-points/extractor/bin/
+/tools/world-map-points/extractor/obj/

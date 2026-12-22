@@ -1,0 +1,34 @@
+{
+  "needs": {
+    "enabled": true, "hud": true, "tickSeconds": 10,
+    "hungerHours": 3, "thirstHours": 2,
+    "eatRestore": 30, "drinkRestore": 30,
+    "starveDamage": 0.01, "wakeValue": 50,
+    "showBelow": 30, "psychosisShowFrom": 25, "items": {}
+  },
+  "health": { "regeneration": false },
+  "death": { "timeoutSeconds": 300, "abandonKey": "IK_E", "abandonHoldSeconds": 3, "wakeHealth": 0.25 },
+  "fallRescue": { "enabled": true, "minZ": -150, "fallSeconds": 10, "minDropPerSecond": 5 },
+  "doors": { "toggleKey": "IK_L", "range": 2.5, "refreshSeconds": 2, "refreshRadius": 60 },
+  "interactions": { "places": true, "cigarette": true, "consumables": true, "cigaretteSeconds": 180, "reach": 1.35 },
+  "eyeGlow": {
+    "intensity": 0.1,
+    "colors": { "cyberrp:map": "cyan" },
+    "defaultColor": "cyan"
+  },
+  "identityProvider": "local",
+  "maxCharacters": 1,
+  "autosaveMinutes": 5,
+  "creationDraftSaveSeconds": 15,
+  "creationDraftTtlDays": 30,
+  "allowCharacterDeletion": true,
+  "allowThirdPerson": true,
+  "hud": { "minimap": true },
+  "holoMap": { "keepVehicleCamera": false },
+  "defaultLocale": "fr",
+  "voiceRangeMeters": { "whisper": 3, "normal": 10, "shout": 25, "yell": 40 },
+  "defaultSpawn": { "x": -1430.9176, "y": 1262.3413, "z": 23.0705, "yaw": -165.2 },
+  "unstuckSpawn": null,
+  "unstuckByOrigin": {},
+  "inventory": {}
+}

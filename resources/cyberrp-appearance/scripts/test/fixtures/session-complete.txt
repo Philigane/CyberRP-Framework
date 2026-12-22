@@ -1,0 +1,24 @@
+[18:52:10] [INFO] [cyberrp-appearance] CyberRP appearance: garment catalog checked, all 74 records are known to the game
+[18:52:54] [INFO] [cyberrp-appearance] CyberRP appearance: wardrobe camera active at (-4227.47, -6960.70, 81.95) rotation (0.00, 0.00, 0.00)
+[18:53:48] [INFO] [cyberrp-appearance] CyberRP appearance: restore started, loading screen state: mainmenu
+[18:53:53] [INFO] [cyberrp-appearance] CyberRP appearance: wardrobe camera active at (-4227.47, -6960.70, 81.95) rotation (0.00, 0.00, 0.00)
+[18:54:01] [INFO] [cyberrp-appearance] CyberRP appearance: equipment watch armed on 74 records, worn now [Items.Q000_StreetKid_Pants, Items.Q000_StreetKid_Shoes]
+[18:55:02] [appearance] ui click on Items.Q000_StreetKid_TShirt in area outer_chest
+[18:55:02] [appearance] click choose Items.Q000_StreetKid_TShirt in area outer_chest
+[18:55:02] [INFO] [cyberrp-appearance] CyberRP appearance: rpc ui.choose received, record Items.Q000_StreetKid_TShirt in area outer_chest
+[18:55:02] [INFO] [cyberrp-appearance] CyberRP appearance: choose kept [Items.Q000_StreetKid_TShirt]
+[18:55:02] [INFO] [cyberrp-appearance] CyberRP appearance: dressing V: taking off everything first
+[18:55:02] [INFO] [cyberrp-appearance] CyberRP appearance: dressing V: try on Items.Q000_StreetKid_TShirt replaces the area outer_chest
+[18:55:02] [INFO] [cyberrp-appearance] CyberRP appearance: wearing Items.Q000_StreetKid_TShirt: a new copy is given first
+[18:55:02] [INFO] [wardrobe] give Items.Q000_StreetKid_TShirt: added to the inventory
+[18:55:02] [INFO] [wardrobe] equip Items.Q000_StreetKid_TShirt: equip request queued on the owned copy
+[18:55:03] [INFO] [equip] Items.Q000_StreetKid_TShirt: try 1/3, equip asked=true, worn after the wait=true
+[18:55:03] [INFO] [cyberrp-appearance] CyberRP appearance: wearing Items.Q000_StreetKid_TShirt: the garment is on V
+[18:55:03] [INFO] [wardrobe] worn state of Items.Q000_StreetKid_TShirt: area holds [Items.Q000_StreetKid_TShirt], game name "Items.Q000_StreetKid_TShirt" -> true
+[18:55:03] [INFO] [cyberrp-appearance] CyberRP appearance: wardrobe state sent, 74 garments, selected [Items.Q000_StreetKid_TShirt], equipped [Items.Q000_StreetKid_Pants, Items.Q000_StreetKid_Shoes, Items.Q000_StreetKid_TShirt]
+[18:55:04] [appearance] wardrobe state received: 74 garments, selected [Items.Q000_StreetKid_TShirt], equipped [Items.Q000_StreetKid_Pants, Items.Q000_StreetKid_Shoes, Items.Q000_StreetKid_TShirt]
+[18:55:06] [INFO] [cyberrp-appearance] CyberRP appearance: equipment changed, worn now [Items.Q000_StreetKid_Pants, Items.Q000_StreetKid_Shoes, Items.Q000_StreetKid_TShirt], the server is told
+[18:58:00] [INFO] [cyberrp-appearance] CyberRP appearance: garment catalog checked, all 74 records are known to the game
+[18:58:12] [INFO] [cyberrp-appearance] CyberRP appearance: restore started, loading screen state: mainmenu
+[18:58:20] [INFO] [cyberrp-appearance] CyberRP appearance: equipment watch armed on 74 records, worn now [Items.Q000_StreetKid_Pants, Items.Q000_StreetKid_Shoes, Items.Q000_StreetKid_TShirt]
+[18:58:24] [INFO] [cyberrp-appearance] CyberRP appearance: wardrobe state sent, 74 garments, selected [Items.Q000_StreetKid_TShirt], equipped [Items.Q000_StreetKid_Pants, Items.Q000_StreetKid_Shoes, Items.Q000_StreetKid_TShirt]

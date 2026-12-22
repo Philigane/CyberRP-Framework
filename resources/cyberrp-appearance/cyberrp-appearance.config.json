@@ -1,0 +1,1599 @@
+{
+  "_comment": "Female defaults reuse the shared male slots at the male dump values; the female dump was never captured (see unverified). Garment records are real game codes from the CP77 item hash list, grouped by style (corpo, nomad, street) until the wardrobes are keyed by origin; the client logs at startup any record the game does not know. allGarments adds every obtainable garment of cyberrp/shared/admin-catalog.json (see cyberrp/shared/wardrobe-garments.ts) after the curated choices; the client offers those with a puppet fitting recipe (tools/garment-catalog).",
+  "allGarments": true,
+  "options": [
+    {
+      "category": "head",
+      "slot": 1,
+      "name": "skin_color",
+      "group": "skin",
+      "label": {
+        "fr": "Teint",
+        "en": "Skin tone"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 2,
+      "name": "skin_type",
+      "group": "skin",
+      "label": {
+        "fr": "Type de peau",
+        "en": "Skin type"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 3,
+      "name": "skin_type_01",
+      "group": "skin",
+      "label": {
+        "fr": "Variante de peau",
+        "en": "Skin variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 39,
+      "name": "hairstyle",
+      "group": "hair",
+      "label": {
+        "fr": "Coiffure",
+        "en": "Hairstyle"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 61,
+      "name": "hair_color22",
+      "group": "hair",
+      "label": {
+        "fr": "Couleur des cheveux",
+        "en": "Hair color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 160,
+      "name": "eyes",
+      "group": "eyes",
+      "label": {
+        "fr": "Yeux",
+        "en": "Eyes"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 161,
+      "name": "eyes_color",
+      "group": "eyes",
+      "label": {
+        "fr": "Couleur des yeux",
+        "en": "Eye color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 177,
+      "name": "eyelash_color",
+      "group": "eyes",
+      "label": {
+        "fr": "Couleur des cils",
+        "en": "Eyelash color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 162,
+      "name": "eyebrows",
+      "group": "eyebrows",
+      "label": {
+        "fr": "Sourcils",
+        "en": "Eyebrows"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 166,
+      "name": "eyebrows_color4",
+      "group": "eyebrows",
+      "label": {
+        "fr": "Couleur des sourcils",
+        "en": "Eyebrow color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 178,
+      "name": "nose",
+      "group": "face",
+      "label": {
+        "fr": "Nez",
+        "en": "Nose"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 179,
+      "name": "mouth",
+      "group": "face",
+      "label": {
+        "fr": "Bouche",
+        "en": "Mouth"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 180,
+      "name": "jaw",
+      "group": "face",
+      "label": {
+        "fr": "Mâchoire",
+        "en": "Jaw"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 181,
+      "name": "ear",
+      "group": "face",
+      "label": {
+        "fr": "Oreilles",
+        "en": "Ears"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 290,
+      "name": "piercings",
+      "group": "face",
+      "label": {
+        "fr": "Piercings",
+        "en": "Piercings"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 298,
+      "name": "piercings_07",
+      "group": "face",
+      "label": {
+        "fr": "Couleur des piercings",
+        "en": "Piercing variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 308,
+      "name": "teeth",
+      "group": "face",
+      "label": {
+        "fr": "Dents",
+        "en": "Teeth"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 182,
+      "name": "beard",
+      "group": "facial_hair",
+      "label": {
+        "fr": "Barbe",
+        "en": "Beard"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 207,
+      "name": "beard6",
+      "group": "facial_hair",
+      "label": {
+        "fr": "Style de barbe",
+        "en": "Beard style"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 209,
+      "name": "beard_color6_1",
+      "group": "facial_hair",
+      "label": {
+        "fr": "Couleur de barbe",
+        "en": "Beard color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 309,
+      "name": "makeupEyes",
+      "group": "makeup",
+      "label": {
+        "fr": "Maquillage des yeux",
+        "en": "Eye makeup"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 317,
+      "name": "makeupEyes_07",
+      "group": "makeup",
+      "label": {
+        "fr": "Couleur du maquillage des yeux",
+        "en": "Eye makeup color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 347,
+      "name": "makeupLips_type",
+      "group": "makeup",
+      "label": {
+        "fr": "Type de rouge à lèvres",
+        "en": "Lipstick type"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 350,
+      "name": "makeupLips",
+      "group": "makeup",
+      "label": {
+        "fr": "Rouge à lèvres",
+        "en": "Lipstick"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 353,
+      "name": "makeupLips_03",
+      "group": "makeup",
+      "label": {
+        "fr": "Couleur du rouge à lèvres",
+        "en": "Lipstick color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 467,
+      "name": "makeupCheeks",
+      "group": "makeup",
+      "label": {
+        "fr": "Maquillage des joues",
+        "en": "Cheek makeup"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 472,
+      "name": "makeupCheeks_04",
+      "group": "makeup",
+      "label": {
+        "fr": "Couleur du maquillage des joues",
+        "en": "Cheek makeup color"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 493,
+      "name": "makeupPimples",
+      "group": "makeup",
+      "label": {
+        "fr": "Imperfections",
+        "en": "Blemishes"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 496,
+      "name": "makeupPimples_02",
+      "group": "makeup",
+      "label": {
+        "fr": "Variante des imperfections",
+        "en": "Blemish variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 271,
+      "name": "scars",
+      "group": "scars",
+      "label": {
+        "fr": "Cicatrices du visage",
+        "en": "Face scars"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 14,
+      "name": "body_scars",
+      "group": "scars",
+      "label": {
+        "fr": "Cicatrices du corps",
+        "en": "Body scars"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 17,
+      "name": "body_scars_02",
+      "group": "scars",
+      "label": {
+        "fr": "Variante des cicatrices",
+        "en": "Scar variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 273,
+      "name": "facial_tattoo",
+      "group": "tattoos",
+      "label": {
+        "fr": "Tatouage du visage",
+        "en": "Face tattoo"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 274,
+      "name": "facial_tattoo_00",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du visage",
+        "en": "Face tattoo variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 5,
+      "name": "body_tattoo",
+      "group": "tattoos",
+      "label": {
+        "fr": "Tatouage du corps",
+        "en": "Body tattoo"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 9,
+      "name": "body_tattoo_03",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du corps",
+        "en": "Body tattoo variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 253,
+      "name": "cyberware",
+      "group": "implants",
+      "label": {
+        "fr": "Implant facial",
+        "en": "Facial implant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 262,
+      "name": "cyberware_08",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l'implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "arms",
+      "slot": 0,
+      "name": "nails_l",
+      "group": "nails",
+      "label": {
+        "fr": "Ongles (gauche)",
+        "en": "Nails (left)"
+      }
+    },
+    {
+      "category": "arms",
+      "slot": 1,
+      "name": "nails_r",
+      "group": "nails",
+      "label": {
+        "fr": "Ongles (droite)",
+        "en": "Nails (right)"
+      }
+    },
+    {
+      "category": "arms",
+      "slot": 2,
+      "name": "nails_color",
+      "group": "nails",
+      "label": {
+        "fr": "Couleur des ongles",
+        "en": "Nail color"
+      }
+    },
+    {
+      "category": "arms",
+      "slot": 3,
+      "name": "h_default_arms_colors",
+      "group": "skin",
+      "label": {
+        "fr": "Teint des bras",
+        "en": "Arm skin tone"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 0,
+      "name": "body_color",
+      "group": "body",
+      "label": {
+        "fr": "Teint du corps",
+        "en": "Body skin tone"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 2,
+      "name": "nipples",
+      "group": "body",
+      "label": {
+        "fr": "Mamelons",
+        "en": "Nipples"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 3,
+      "name": "nipples_01",
+      "group": "body",
+      "label": {
+        "fr": "Variante des mamelons",
+        "en": "Nipple variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 20,
+      "name": "genitals",
+      "group": "body",
+      "label": {
+        "fr": "Parties génitales",
+        "en": "Genitals"
+      },
+      "sex": "male"
+    },
+    {
+      "category": "body",
+      "slot": 23,
+      "name": "genitals_02",
+      "group": "body",
+      "label": {
+        "fr": "Variante des parties génitales",
+        "en": "Genitals variant"
+      },
+      "sex": "male"
+    },
+    {
+      "category": "body",
+      "slot": 27,
+      "name": "penis_circumcised",
+      "group": "body",
+      "label": {
+        "fr": "Pilosité intime",
+        "en": "Pubic style"
+      },
+      "sex": "male"
+    },
+    {
+      "category": "body",
+      "slot": 37,
+      "name": "penis_circumcised_hairstyle",
+      "group": "body",
+      "label": {
+        "fr": "Coiffure intime",
+        "en": "Pubic hairstyle"
+      },
+      "sex": "male"
+    },
+    {
+      "category": "body",
+      "slot": 39,
+      "name": "penis_circumcised_hairstyle_01",
+      "group": "body",
+      "label": {
+        "fr": "Couleur de la pilosité intime",
+        "en": "Pubic hair color"
+      },
+      "sex": "male"
+    },
+    {
+      "category": "body",
+      "slot": 51,
+      "name": "underpants",
+      "group": "body",
+      "label": {
+        "fr": "Sous-vêtements",
+        "en": "Underwear"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 255,
+      "name": "cyberware_01",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 256,
+      "name": "cyberware_02",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 257,
+      "name": "cyberware_03",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 258,
+      "name": "cyberware_04",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 259,
+      "name": "cyberware_05",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 260,
+      "name": "cyberware_06",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 261,
+      "name": "cyberware_07",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 263,
+      "name": "cyberware_09",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 264,
+      "name": "cyberware_10",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 265,
+      "name": "cyberware_11",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 266,
+      "name": "cyberware_12",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 267,
+      "name": "cyberware_13",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 268,
+      "name": "cyberware_14",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 269,
+      "name": "cyberware_15",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "head",
+      "slot": 270,
+      "name": "cyberware_16",
+      "group": "implants",
+      "label": {
+        "fr": "Variante de l’implant facial",
+        "en": "Facial implant variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 7,
+      "name": "body_tattoo_01",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du corps",
+        "en": "Body tattoo variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 8,
+      "name": "body_tattoo_02",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du corps",
+        "en": "Body tattoo variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 10,
+      "name": "body_tattoo_04",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du corps",
+        "en": "Body tattoo variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 11,
+      "name": "body_tattoo_05",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du corps",
+        "en": "Body tattoo variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 12,
+      "name": "body_tattoo_06",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du corps",
+        "en": "Body tattoo variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 13,
+      "name": "body_tattoo_07",
+      "group": "tattoos",
+      "label": {
+        "fr": "Variante du tatouage du corps",
+        "en": "Body tattoo variant"
+      }
+    },
+    {
+      "category": "body",
+      "slot": 16,
+      "name": "body_scars_01",
+      "group": "scars",
+      "label": {
+        "fr": "Variante des cicatrices",
+        "en": "Scar variant"
+      }
+    }
+  ],
+  "rules": [],
+  "outfitLocation": null,
+  "defaults": {
+    "male": [
+      {
+        "category": "head",
+        "slot": 1,
+        "index": 10
+      },
+      {
+        "category": "head",
+        "slot": 2,
+        "index": 0
+      },
+      {
+        "category": "head",
+        "slot": 3,
+        "index": 10
+      },
+      {
+        "category": "head",
+        "slot": 39,
+        "index": 21
+      },
+      {
+        "category": "head",
+        "slot": 61,
+        "index": 14
+      },
+      {
+        "category": "head",
+        "slot": 160,
+        "index": 9
+      },
+      {
+        "category": "head",
+        "slot": 161,
+        "index": 1
+      },
+      {
+        "category": "head",
+        "slot": 177,
+        "index": 5
+      },
+      {
+        "category": "head",
+        "slot": 162,
+        "index": 3
+      },
+      {
+        "category": "head",
+        "slot": 166,
+        "index": 11
+      },
+      {
+        "category": "head",
+        "slot": 178,
+        "index": 10
+      },
+      {
+        "category": "head",
+        "slot": 179,
+        "index": 17
+      },
+      {
+        "category": "head",
+        "slot": 180,
+        "index": 5
+      },
+      {
+        "category": "head",
+        "slot": 181,
+        "index": 19
+      },
+      {
+        "category": "head",
+        "slot": 290,
+        "index": 7
+      },
+      {
+        "category": "head",
+        "slot": 298,
+        "index": 1
+      },
+      {
+        "category": "head",
+        "slot": 308,
+        "index": 0
+      },
+      {
+        "category": "head",
+        "slot": 182,
+        "index": 6
+      },
+      {
+        "category": "head",
+        "slot": 207,
+        "index": 1
+      },
+      {
+        "category": "head",
+        "slot": 209,
+        "index": 9
+      },
+      {
+        "category": "head",
+        "slot": 309,
+        "index": 7
+      },
+      {
+        "category": "head",
+        "slot": 317,
+        "index": 7
+      },
+      {
+        "category": "head",
+        "slot": 347,
+        "index": 1
+      },
+      {
+        "category": "head",
+        "slot": 350,
+        "index": 2
+      },
+      {
+        "category": "head",
+        "slot": 353,
+        "index": 2
+      },
+      {
+        "category": "head",
+        "slot": 467,
+        "index": 4
+      },
+      {
+        "category": "head",
+        "slot": 472,
+        "index": 3
+      },
+      {
+        "category": "head",
+        "slot": 493,
+        "index": 3
+      },
+      {
+        "category": "head",
+        "slot": 496,
+        "index": 0
+      },
+      {
+        "category": "head",
+        "slot": 271,
+        "index": 1
+      },
+      {
+        "category": "body",
+        "slot": 14,
+        "index": 2
+      },
+      {
+        "category": "body",
+        "slot": 17,
+        "index": 10
+      },
+      {
+        "category": "head",
+        "slot": 273,
+        "index": 0
+      },
+      {
+        "category": "head",
+        "slot": 274,
+        "index": 0
+      },
+      {
+        "category": "body",
+        "slot": 5,
+        "index": 3
+      },
+      {
+        "category": "body",
+        "slot": 9,
+        "index": 10
+      },
+      {
+        "category": "head",
+        "slot": 253,
+        "index": 8
+      },
+      {
+        "category": "head",
+        "slot": 262,
+        "index": 10
+      },
+      {
+        "category": "arms",
+        "slot": 0,
+        "index": 1
+      },
+      {
+        "category": "arms",
+        "slot": 1,
+        "index": 1
+      },
+      {
+        "category": "arms",
+        "slot": 2,
+        "index": 34
+      },
+      {
+        "category": "arms",
+        "slot": 3,
+        "index": 10
+      },
+      {
+        "category": "body",
+        "slot": 0,
+        "index": 10
+      },
+      {
+        "category": "body",
+        "slot": 2,
+        "index": 0
+      },
+      {
+        "category": "body",
+        "slot": 3,
+        "index": 0
+      },
+      {
+        "category": "body",
+        "slot": 20,
+        "index": 2
+      },
+      {
+        "category": "body",
+        "slot": 23,
+        "index": 10
+      },
+      {
+        "category": "body",
+        "slot": 27,
+        "index": 2
+      },
+      {
+        "category": "body",
+        "slot": 37,
+        "index": 1
+      },
+      {
+        "category": "body",
+        "slot": 39,
+        "index": 4
+      },
+      {
+        "category": "body",
+        "slot": 51,
+        "index": 0
+      }
+    ],
+    "female": [
+      {
+        "category": "head",
+        "slot": 1,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 2,
+        "index": 0,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 3,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 39,
+        "index": 21,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 61,
+        "index": 14,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 160,
+        "index": 9,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 161,
+        "index": 1,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 177,
+        "index": 5,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 162,
+        "index": 3,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 166,
+        "index": 11,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 178,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 179,
+        "index": 17,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 180,
+        "index": 5,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 181,
+        "index": 19,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 290,
+        "index": 7,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 298,
+        "index": 1,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 308,
+        "index": 0,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 182,
+        "index": 6,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 207,
+        "index": 1,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 209,
+        "index": 9,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 309,
+        "index": 7,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 317,
+        "index": 7,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 347,
+        "index": 1,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 350,
+        "index": 2,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 353,
+        "index": 2,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 467,
+        "index": 4,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 472,
+        "index": 3,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 493,
+        "index": 3,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 496,
+        "index": 0,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 271,
+        "index": 1,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 14,
+        "index": 2,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 17,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 273,
+        "index": 0,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 274,
+        "index": 0,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 5,
+        "index": 3,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 9,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 253,
+        "index": 8,
+        "unverified": true
+      },
+      {
+        "category": "head",
+        "slot": 262,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "arms",
+        "slot": 0,
+        "index": 1,
+        "unverified": true
+      },
+      {
+        "category": "arms",
+        "slot": 1,
+        "index": 1,
+        "unverified": true
+      },
+      {
+        "category": "arms",
+        "slot": 2,
+        "index": 34,
+        "unverified": true
+      },
+      {
+        "category": "arms",
+        "slot": 3,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 0,
+        "index": 10,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 2,
+        "index": 0,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 3,
+        "index": 0,
+        "unverified": true
+      },
+      {
+        "category": "body",
+        "slot": 51,
+        "index": 0,
+        "unverified": true
+      }
+    ]
+  },
+  "outfits": {
+    "default": [
+      {
+        "record": "Items.Q000_Corpo_FormalJacket",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.FormalShirt_01_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Q000_Corpo_FormalPants",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Q000_Corpo_FormalShoes",
+        "area": "feet"
+      },
+      {
+        "record": "Items.FormalJacket_01_rich_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.FormalShirt_01_rich_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.FormalPants_02_rich_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.FormalShoes_01_rich_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.FormalJacket_02_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.FormalShirt_02_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.FormalPants_02_basic_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.FormalShoes_02_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.FormalJacket_03_rich_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.FormalPants_03_rich_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.FormalShoes_03_rich_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.FormalJacket_04_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.FormalShirt_02_rich_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.FormalPants_01_basic_02",
+        "area": "legs"
+      },
+      {
+        "record": "Items.FormalShoes_02_rich_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.FormalJacket_05_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.FormalShirt_01_old_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.FormalPants_01_old_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.FormalShoes_01_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Hat_01_rich_01",
+        "area": "head"
+      },
+      {
+        "record": "Items.Q000_StreetKid_TShirt",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Q000_StreetKid_Pants",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Q000_StreetKid_Shoes",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Jacket_13_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_06_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_09_basic_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.CasualShoes_01_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Vest_07_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_07_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_12_basic_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.CasualShoes_05_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Cap_02_basic_01",
+        "area": "head"
+      },
+      {
+        "record": "Items.Jacket_17_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_08_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_10_basic_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.CasualShoes_06_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Jacket_05_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_10_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_13_basic_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.CasualShoes_07_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Jacket_16_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_09_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_14_basic_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Boots_10_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Q000_Nomad_Vest",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.Q000_Nomad_TShirt",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Q000_Nomad_Pants",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Q000_Nomad_Boots",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Q000_Nomad_noPatch_Vest",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.Jacket_03_old_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_02_old_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_04_old_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Boots_02_old_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Jacket_01_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_01_basic_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_02_basic_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Boots_01_basic_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Vest_17_basic_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.Shirt_02_old_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_08_old_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Boots_05_old_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Cap_01_old_01",
+        "area": "head"
+      },
+      {
+        "record": "Items.Coat_02_old_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.TShirt_03_old_01",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_06_old_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Boots_04_old_01",
+        "area": "feet"
+      },
+      {
+        "record": "Items.Jacket_09_old_01",
+        "area": "outer_chest"
+      },
+      {
+        "record": "Items.Undershirt_03_basic_02",
+        "area": "inner_chest"
+      },
+      {
+        "record": "Items.Pants_11_old_01",
+        "area": "legs"
+      },
+      {
+        "record": "Items.Boots_07_old_01",
+        "area": "feet"
+      }
+    ]
+  },
+  "defaultOutfit": {
+    "corpo": [
+      "Items.Q000_Corpo_FormalJacket",
+      "Items.FormalShirt_01_basic_01",
+      "Items.Q000_Corpo_FormalPants",
+      "Items.Q000_Corpo_FormalShoes"
+    ],
+    "streetkid": [
+      "Items.Q000_StreetKid_TShirt",
+      "Items.Q000_StreetKid_Pants",
+      "Items.Q000_StreetKid_Shoes"
+    ],
+    "nomad": [
+      "Items.Q000_Nomad_Vest",
+      "Items.Q000_Nomad_TShirt",
+      "Items.Q000_Nomad_Pants",
+      "Items.Q000_Nomad_Boots"
+    ]
+  }
+}

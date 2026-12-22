@@ -1,0 +1,127 @@
+{
+  "origins": [
+    {
+      "id": "corpo",
+      "name": {
+        "fr": "Corpo",
+        "en": "Corpo"
+      },
+      "description": {
+        "fr": "Vous avez grandi dans le monde des corporations de Night City.",
+        "en": "You grew up in Night City's corporate world."
+      },
+      "spawn": {
+        "name": {
+          "fr": "Corpo Plaza, centre-ville",
+          "en": "Corpo Plaza, City Center"
+        },
+        "x": -1342.449,
+        "y": -111.659,
+        "z": 24.18,
+        "yaw": 0
+      },
+      "starter": {
+        "money": 5000,
+        "vehicles": [
+          {
+            "record": "v_sport1_rayfield_caliburn_player",
+            "name": {
+              "fr": "Rayfield Caliburn",
+              "en": "Rayfield Caliburn"
+            },
+            "appearance": "rayfield_caliburn__basic_player_01"
+          }
+        ],
+        "items": []
+      }
+    },
+    {
+      "id": "streetkid",
+      "name": {
+        "fr": "Gosse des rues",
+        "en": "Street Kid"
+      },
+      "description": {
+        "fr": "Vous connaissez les rues de Night City et les gens qui y vivent.",
+        "en": "You know the streets of Night City and the people who live there."
+      },
+      "spawn": {
+        "name": {
+          "fr": "Kabuki, Watson",
+          "en": "Kabuki, Watson"
+        },
+        "x": -1249.988,
+        "y": 1026.482,
+        "z": 16.318,
+        "yaw": -165
+      },
+      "starter": {
+        "money": 1000,
+        "vehicles": [
+          {
+            "record": "v_sportbike3_brennan_apollo_player",
+            "name": {
+              "fr": "Brennan Apollo",
+              "en": "Brennan Apollo"
+            },
+            "appearance": "brennan_apollo_basic_player_01"
+          }
+        ],
+        "items": [
+          {
+            "record": "Items.Preset_Unity_Default",
+            "name": {
+              "fr": "Pistolet Unity",
+              "en": "Unity pistol"
+            },
+            "quantity": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "nomad",
+      "name": {
+        "fr": "Nomade",
+        "en": "Nomad"
+      },
+      "description": {
+        "fr": "Vous avez vécu sur les routes des Badlands avec votre clan.",
+        "en": "You lived on the roads of the Badlands with your clan."
+      },
+      "spawn": {
+        "name": {
+          "fr": "Camp des Aldecaldos, Badlands",
+          "en": "Aldecaldos Camp, Badlands"
+        },
+        "x": 3444.628174,
+        "y": -365.63327,
+        "z": 133.852707,
+        "yaw": 0
+      },
+      "starter": {
+        "money": 500,
+        "vehicles": [
+          {
+            "record": "v_standard25_thorton_colby_nomad_player",
+            "name": {
+              "fr": "Thorton Colby Little Mule",
+              "en": "Thorton Colby Little Mule"
+            },
+            "appearance": "thorton_colby_pickup_nomad_player_01"
+          }
+        ],
+        "items": [
+          {
+            "record": "Items.Preset_Copperhead_Default",
+            "name": {
+              "fr": "Fusil Copperhead",
+              "en": "Copperhead rifle"
+            },
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+#:schema https://schemas.cyber.mp/resource/schema.json
+# Immersive Third Person 2.0.1 by CybrDrake (Nexus 32203), Lua run through a CET shim (see client/build-itp-bundle.mjs).
+# Its own resource so that the cyberrp server can restart it (mp.resources.restart) to reload the players' ITP
+# with new settings, without re-hashing the ITP archive served by hotreload.
+client_script = ["./client/itp-bundle.lua"]
+use_game_natives = "true"
+
+version = "1.0.0"
