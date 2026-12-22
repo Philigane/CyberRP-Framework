@@ -25,7 +25,7 @@ export function createCloseViewWatch(d: {
     tick(): void {
       const player = d.player(), camera = d.camera();
       const near = player ? d.terminals().filter(t => dist(t, player) <= NEAR_M) : [];
-      if (!camera || !near.length) { logged = undefined; return set(false); }
+      if (!camera || !near.length) { logged = undefined; set(false); return; }
       const closest = Math.min(...near.map(t => dist(t, camera)));
       if (logged === undefined || Math.abs(closest - logged) >= LOG_STEP_M) {
         logged = closest;

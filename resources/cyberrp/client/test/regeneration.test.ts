@@ -109,7 +109,7 @@ it('installs before the pool request and removes only our exact references befor
     .mockReturnValueOnce(2);
   expect(game.regeneration(true)).toBe(true);
   expect(native.RemoveModifier).toHaveBeenCalledTimes(4);
-  refs.forEach((ref) => expect(native.RemoveModifier.mock.calls.some((args) => args[1] === ref)).toBe(true));
+  refs.forEach((ref) => { expect(native.RemoveModifier.mock.calls.some((args) => args[1] === ref)).toBe(true); });
   expect(native.RemoveModifier.mock.invocationCallOrder.at(-1)).toBeLessThan(
     native.RequestResetingModifier.mock.invocationCallOrder[0]!,
   );

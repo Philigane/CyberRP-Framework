@@ -4,7 +4,7 @@ import type { HolsterTransform } from './holster-placement';
 
 const identity: HolsterTransform = [0, 0, 0, 0, 0, 0, 1];
 const near = (a: readonly number[], b: readonly number[], digits = 10) =>
-  a.forEach((value, i) => expect(value).toBeCloseTo(b[i]!, digits));
+  a.forEach((value, i) => { expect(value).toBeCloseTo(b[i]!, digits); });
 describe('holster frame math', () => {
   it('uses Hamilton order and normalizes rotations without normalizing vectors', () => {
     const s = Math.SQRT1_2;

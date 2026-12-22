@@ -1,4 +1,4 @@
-import { type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import clsx from 'clsx';
 import { label, type Locale, translate } from '../i18n';
 import { isServerRefusal, retryKind } from '../lib/errors';

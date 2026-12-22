@@ -259,7 +259,7 @@ function accounts(c: Canvas, view: Extract<MachineView, { screen: 'accounts' }>,
     text(money(r.balance, locale), amountX, y, 210, h, 31, { align: 'right' });
     if (counter) {
       const icons = [['withdraw', g.withdraw], ['deposit', g.deposit], ['transfer', g.transfer], ['history', g.history]] as const;
-      icons.forEach(([a, label], k) => button(label, `row:${i}:${a}`, 628 + k * 66, y + 11, 58, 52, 31));
+      icons.forEach(([a, label], k) => { button(label, `row:${i}:${a}`, 628 + k * 66, y + 11, 58, 52, 31); });
       if (r.canClose) button(g.close, `row:${i}:close`, 892, y + 11, 58, 52, 31, { tone: 'error' });
       else { frame(892, y + 11, 58, 52); text(g.close, 892, y + 11, 58, 52, 31, { tone: 'dim' }); }
     } else {

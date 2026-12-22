@@ -18,7 +18,7 @@
  * in-game test leaves a trace in the client log.
  */
 
-import { applyBodySex, gameBodySexIo, requestBodySex, type BodySex, type BodySexResult } from './body-sex';
+import type { BodySex, BodySexResult } from './body-sex';
 import { mp } from './mp';
 
 /** What the command asked for, read without touching the game. */

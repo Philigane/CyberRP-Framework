@@ -286,7 +286,8 @@ export function createInk(mp: MpClient, log: Log, d: {
       return true;
     },
   };
-  const state = session.__cyberrpMoney ??= { hooked: false };
+  session.__cyberrpMoney ??= { hooked: false };
+  const state = session.__cyberrpMoney;
   state.handlers = handlers;
 
   /** Installs the overrides once per JS realm; they call the handlers of the latest install. */

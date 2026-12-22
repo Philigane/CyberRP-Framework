@@ -398,7 +398,7 @@ it('accumulates local nudges, logs pasteable arrays, rebuilds and resets without
   const q = rotateLocal([base[3], base[4], base[5], base[6]], [90, 45, -30]);
   const tuned = h.meshes().find(c => c.visible && c.parentTransform.slotName === 'hips')!;
   const expected = [base[0] + 0.1 + 0.2, base[1] - 0.2 + 0.1, base[2] + 0.3 - 0.1, ...q];
-  meshTransform(tuned).forEach((n, i) => expect(n).toBeCloseTo(expected[i]!, 10));
+  meshTransform(tuned).forEach((n, i) => { expect(n).toBeCloseTo(expected[i]!, 10); });
   const line = 'HOLSTER tune pistol.hipRight = [' + expected.map(n => n.toFixed(4)).join(', ') + ']';
   expect(h.log).toHaveBeenCalledWith(line);
   h.log.mockClear(); h.command('nudge show');

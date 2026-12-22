@@ -13,7 +13,7 @@ export interface CoreStepsView {
   bodySexOf?(mpPlayerId: number): 'male' | 'female' | undefined;
 }
 
-const NAME = /^[\p{L}][\p{L} '\-]{1,23}$/u;
+const NAME = /^[\p{L}][\p{L} '-]{1,23}$/u;
 const MIN_BIRTH = '1990-01-01';
 const MAX_BIRTH = '2059-12-31';
 

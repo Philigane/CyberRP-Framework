@@ -10,7 +10,7 @@ import {
   type RpcClientContext,
 } from '@cybermp/rpc-client';
 import { type InferRouterInputs, RpcRouter } from '@cybermp/rpc-router/server';
-import type { ClientPlayerInfo, Locale } from '@cyberrp/sdk/types';
+import type { ClientPlayerInfo } from '@cyberrp/sdk/types';
 import { z } from 'zod';
 import { LOCALE_CODE } from '@cyberrp/sdk/i18n';
 import type { LocaleState } from '../../../shared/locale';

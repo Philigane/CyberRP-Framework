@@ -39,7 +39,7 @@ function setup(opts: { weapon?: { item: unknown }; holsterAfter?: number; allowe
     calls,
     pending,
     hold: () => { manual = true; },
-    release: () => { manual = false; pending.splice(0).forEach((r) => r()); },
+    release: () => { manual = false; pending.splice(0).forEach((r) => { r(); }); },
     polls: () => polls,
     setAllowed: (value: boolean) => { allowed = value; },
     setScreen: (value: boolean) => { screen = value; },

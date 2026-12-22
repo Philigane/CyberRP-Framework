@@ -27,7 +27,7 @@ const MARKER = 'body sex';
 
 function newestLog(dir) {
   const files = readdirSync(dir).filter((f) => /^client_.*\.log$/.test(f));
-  let best = undefined;
+  let best;
   for (const file of files) {
     const full = join(dir, file);
     const when = statSync(full).mtimeMs;

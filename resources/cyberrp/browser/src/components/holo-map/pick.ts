@@ -1,4 +1,4 @@
-import * as THREE from 'three';
+import type * as THREE from 'three';
 
 /** The visible ground surfaces a click can land on; buildings are left out on purpose. */
 export const GROUND_LAYERS = ['terrain', 'roads', 'metro', 'cliffs', 'water'] as const;

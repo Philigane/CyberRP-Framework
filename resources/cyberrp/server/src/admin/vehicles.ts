@@ -195,7 +195,7 @@ export function createAdminVehicles(d: AdminVehiclesDeps) {
         const spawn = a.spawnHere || !old ? pose : old.spawn;
         if (!spawn) return fail(admin, 'noPlace');
         if (a.kind === 'private' && a.owner?.kind === 'organization' && !d.jobs.org(a.owner.id)) return fail(admin, 'notFound');
-        let g;
+        let g: Awaited<ReturnType<typeof d.vehicles.saveGarage>>;
         try {
           g = await d.vehicles.saveGarage({ ...(old ? { id: old.id } : {}), name: a.name.trim(), kind: a.kind, owner: a.kind === 'private' ? a.owner : null,
             capacity: a.capacity, machineId: old?.machineId ?? null, spawn });

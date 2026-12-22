@@ -33,7 +33,7 @@ describe('default use of a consumable', () => {
     const t = setup();
     t.use.use('Items.FoodBurger');
     t.held.set('Items.FoodBurger', 0); // the game ate it
-    t.timers.forEach(run => run());
+    t.timers.forEach(run => { run(); });
     expect(t.deps.take).not.toHaveBeenCalled();
     expect(t.deps.forgive).not.toHaveBeenCalled();
   });
@@ -41,7 +41,7 @@ describe('default use of a consumable', () => {
   it('removes the copy itself, forgiving the announced removal first, when the game kept it', () => {
     const t = setup();
     t.use.use('Items.FoodBurger');
-    t.timers.forEach(run => run());
+    t.timers.forEach(run => { run(); });
     expect(t.calls).toEqual(['give', 'consume', 'forgive', 'take']);
     expect(t.held.get('Items.FoodBurger')).toBe(0);
   });
@@ -52,7 +52,7 @@ describe('default use of a consumable', () => {
     t.use.use('Items.FoodBurger');
     expect(t.calls).toEqual(['give', 'forgive', 'take']);
     expect(t.deps.log).toHaveBeenCalledWith('CyberRP: [inventory] use failed Items.FoodBurger', expect.any(Error));
-    t.timers.forEach(run => run());
+    t.timers.forEach(run => { run(); });
     expect(t.deps.take).toHaveBeenCalledTimes(1);
   });
 

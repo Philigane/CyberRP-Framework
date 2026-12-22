@@ -94,7 +94,7 @@ export function createVehicleService(d: Deps) {
     // Revalidate after the database await: another inventory operation may have added a chip.
     const current = d.inventory.inventoryInternal.snapshot(p);
     const replaced = current.entries.filter(e => e.item === CHIP_ITEM && e.metadata?.plate === v.plate);
-    let result;
+    let result: ReturnType<typeof d.inventory.inventoryInternal.add>;
     if (!replace) result = d.inventory.inventoryInternal.add(p, CHIP_ITEM, 1, { metadata }, 'api:vehicles');
     else {
       const addition = planAdd(current.entries.filter(e => !replaced.includes(e)), current.catalog.get(CHIP_ITEM), 1,

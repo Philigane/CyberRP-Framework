@@ -52,22 +52,22 @@ export function createNativeLanguage(d: {
     const original = d.saved.load();
     if (original === undefined) return;
     const now = d.game.read();
-    if (!now) return d.log('game language unreadable: the original is kept for later');
+    if (!now) { d.log('game language unreadable: the original is kept for later'); return; }
     if (playerChoseSince(now.value)) return;
     if (now.value !== original && now.values.includes(original)) {
-      if (!d.game.set(original)) return d.log(`the game refused language ${original}: kept for later`);
+      if (!d.game.set(original)) { d.log(`the game refused language ${original}: kept for later`); return; }
       d.log(`game language back to ${original}`);
     }
     forget();
   }
   return {
     apply(code: string, options: NativeLanguage = { enabled: true, map: {} }): void {
-      if (!options.enabled) return restore();
+      if (!options.enabled) { restore(); return; }
       const now = d.game.read();
-      if (!now) return d.log('game language setting not found');
+      if (!now) { d.log('game language setting not found'); return; }
       playerChoseSince(now.value);
       const target = gameLanguage(code, now.values, options.map);
-      if (!target) return d.log(`no game language for "${code}"`);
+      if (!target) { d.log(`no game language for "${code}"`); return; }
       if (target === now.value) return;
       // Only the first change remembers: after a crash the stored one is still the player's own.
       if (d.saved.load() === undefined) d.saved.save(now.value);

@@ -40,7 +40,7 @@ describe.skipIf(!url)('bank migration (integration)', () => {
   it('applies migrations 1 to 9', async () => {
     expect(await runMigrations(db, 'cyberrp', coreMigrations)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
     const rows = await db.query<{ n: number }>(
-      "SELECT COUNT(*) AS n FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name LIKE 'bank\_%'",
+      "SELECT COUNT(*) AS n FROM information_schema.tables WHERE table_schema = DATABASE() AND table_name LIKE 'bank_%'",
     );
     expect(Number(rows[0]?.n)).toBe(4);
   });

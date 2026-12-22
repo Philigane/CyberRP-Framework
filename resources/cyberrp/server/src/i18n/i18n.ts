@@ -40,7 +40,7 @@ export class I18n {
       texts?.[locale ?? this.defaultLocale] ?? texts?.[this.defaultLocale] ?? texts?.en ?? key;
     if (!vars) return raw;
     return raw.replace(/\{(\w+)\}/g, (m, name: string) =>
-      Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : m,
+      Object.hasOwn(vars, name) ? String(vars[name]) : m,
     );
   }
 

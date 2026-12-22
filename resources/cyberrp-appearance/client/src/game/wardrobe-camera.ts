@@ -162,7 +162,7 @@ export function createWardrobeCamera(
   mp: MpClient,
   log: Log = () => {},
   subject = () => mp.game.GetPlayer(),
-  turn = (player: ReturnType<typeof mp.game.GetPlayer>, yaw: number) => {
+  turn = (player: ReturnType<MpClient['game']['GetPlayer']>, yaw: number) => {
     mp.game.ScriptGameInstance.GetTeleportationFacility().Teleport(
       mp.game.GetPlayerObject(),
       player.GetWorldPosition(),

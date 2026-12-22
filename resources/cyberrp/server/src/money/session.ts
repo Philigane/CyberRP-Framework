@@ -120,7 +120,7 @@ export function createSessions(d: SessionDeps) {
     showResult(s, false, t(s, 'money.result.failed'), t(s, 'money.result.failedDetail'));
   }
   function showOutcome(s: Session, op: HookOp, r: OpResult & { number?: string }, sum: number | null, number: string): void {
-    if (!r.ok) return showRefusal(s, r);
+    if (!r.ok) { showRefusal(s, r); return; }
     const detail = op === 'open' ? t(s, 'money.result.account', { number: r.number ?? '' })
       : op === 'close' ? t(s, 'money.result.account', { number })
         : t(s, 'money.result.amountBalance', { amount: amount(s, sum ?? 0), balance: amount(s, r.balance) });
@@ -140,7 +140,7 @@ export function createSessions(d: SessionDeps) {
   }
   function attempt(s: Session, op: HookOp, run: () => OpResult, sum: number | null, number: string): void {
     let r: OpResult;
-    try { r = run(); } catch (error) { return showFailure(s, op, error); }
+    try { r = run(); } catch (error) { showFailure(s, op, error); return; }
     showOutcome(s, op, r, sum, number);
   }
   /** Runs `work` with the session busy; the result is dropped if the session ended meanwhile. */
@@ -148,7 +148,7 @@ export function createSessions(d: SessionDeps) {
     s.busy = true;
     const current = () => sessions.get(s.machineId) === s;
     let promise: Promise<T>;
-    try { promise = work(); } catch (error) { s.busy = false; return showFailure(s, what, error); }
+    try { promise = work(); } catch (error) { s.busy = false; showFailure(s, what, error); return; }
     promise.then(
       value => { if (current()) { s.busy = false; s.lastActive = d.now(); done(value); } },
       (error: unknown) => {
@@ -173,7 +173,8 @@ export function createSessions(d: SessionDeps) {
     const acc = d.money.byNumber(sc.number);
     if (!machine || !info || info.characterId !== sc.presser.characterId || !inRange(info, machine)
       || !acc || !acc.holders.includes(sc.presser.characterId)) {
-      return showRefusal(s, { ok: false, reason: 'biometric' });
+      showRefusal(s, { ok: false, reason: 'biometric' });
+      return;
     }
     withdrawFor(s, sc.number, sc.amount, sc.fee, sc.presser.characterId);
   }
@@ -195,7 +196,7 @@ export function createSessions(d: SessionDeps) {
 
   function onBills(s: Session, screen: Extract<Screen, { kind: 'bills' }>, b: Button): void {
     const list = dueBills(s);
-    if (b === 'back') return toAccounts(s);
+    if (b === 'back') { toAccounts(s); return; }
     if (b === 'up') { screen.first = Math.max(0, screen.first - ROWS_PER_PAGE); return; }
     if (b === 'down') { if (screen.first + ROWS_PER_PAGE < list.length) screen.first += ROWS_PER_PAGE; return; }
     const m = /^bill:(\d+):pay$/.exec(b);
@@ -207,7 +208,7 @@ export function createSessions(d: SessionDeps) {
     const m = /^billfrom:(\d+)$/.exec(b);
     const acc = m ? payAccounts(s)[Number(m[1])] : undefined;
     if (!acc) return;
-    if (!dueBill(s, screen.billId)) return showRefusal(s, { ok: false, reason: 'notFound' });
+    if (!dueBill(s, screen.billId)) { showRefusal(s, { ok: false, reason: 'notFound' }); return; }
     s.screen = { kind: 'confirm', op: 'bill', billId: screen.billId, from: acc.number };
   }
 
@@ -291,24 +292,24 @@ export function createSessions(d: SessionDeps) {
 
   function onRecipient(s: Session, screen: Extract<Screen, { kind: 'recipient' }>, b: Button): void {
     if (typeKey(screen, b, RECIPIENT_DIGITS)) return;
-    if (b === 'back') return toAccounts(s);
+    if (b === 'back') { toAccounts(s); return; }
     if (b !== 'validate' || screen.digits.length !== RECIPIENT_DIGITS) return;
     const to = `MB-${screen.digits.slice(0, 4)}-${screen.digits.slice(4)}`;
     const target = d.money.byNumber(to);
-    if (!target || target.closed) return showRefusal(s, { ok: false, reason: 'notFound' });
-    if (to === screen.from) return showRefusal(s, { ok: false, reason: 'sameAccount' });
+    if (!target || target.closed) { showRefusal(s, { ok: false, reason: 'notFound' }); return; }
+    if (to === screen.from) { showRefusal(s, { ok: false, reason: 'sameAccount' }); return; }
     s.screen = { kind: 'amount', op: 'transfer', number: screen.from, to, digits: '' };
   }
 
   function onConfirm(s: Session, screen: Extract<Screen, { kind: 'confirm' }>, b: Button): void {
-    if (b === 'cancel' || b === 'back') return toAccounts(s);
+    if (b === 'cancel' || b === 'back') { toAccounts(s); return; }
     if (b !== 'confirm') return;
     if (screen.op === 'transfer') {
       const { from, to, amount: sum, fee } = screen;
       attempt(s, 'transfer', () => d.money.transfer(s.characterId, from, to, sum, ctx(s, fee)), sum, from);
     } else if (screen.op === 'bill') {
       const bill = dueBill(s, screen.billId);
-      if (!bill || !d.bills) return showRefusal(s, { ok: false, reason: 'notFound' });
+      if (!bill || !d.bills) { showRefusal(s, { ok: false, reason: 'notFound' }); return; }
       const org = d.bills.orgName(bill.orgId);
       const from = screen.from;
       background(s, 'bill', () => d.bills!.pay(bill.id, s.characterId, from), r => {
@@ -331,7 +332,7 @@ export function createSessions(d: SessionDeps) {
   }
 
   function onHistory(s: Session, screen: Extract<Screen, { kind: 'history' }>, b: Button): void {
-    if (b === 'back') return toAccounts(s);
+    if (b === 'back') { toAccounts(s); return; }
     if (b === 'up' && screen.first > 0) loadHistory(s, screen.number, Math.max(0, screen.first - HISTORY_PER_PAGE));
     else if (b === 'down' && screen.more) loadHistory(s, screen.number, screen.first + HISTORY_PER_PAGE);
   }
@@ -428,16 +429,16 @@ export function createSessions(d: SessionDeps) {
         return;
       }
       s.lastActive = now;
-      if (button === 'quit') return end(machineId);
+      if (button === 'quit') { end(machineId); return; }
       if (s.busy) return;
       switch (sc.kind) {
-        case 'accounts': return onAccounts(s, machine.role, button);
+        case 'accounts': onAccounts(s, machine.role, button); return;
         case 'amount': onAmount(s, sc, button, { playerId, characterId: info.characterId, name: info.name }); return;
-        case 'recipient': return onRecipient(s, sc, button);
-        case 'confirm': return onConfirm(s, sc, button);
-        case 'history': return onHistory(s, sc, button);
-        case 'bills': return onBills(s, sc, button);
-        case 'billPay': return onBillPay(s, sc, button);
+        case 'recipient': onRecipient(s, sc, button); return;
+        case 'confirm': onConfirm(s, sc, button); return;
+        case 'history': onHistory(s, sc, button); return;
+        case 'bills': onBills(s, sc, button); return;
+        case 'billPay': onBillPay(s, sc, button); return;
         case 'scan': case 'verify': case 'result': return;
       }
     },

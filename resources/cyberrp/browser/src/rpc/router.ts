@@ -18,7 +18,6 @@ import type { ScreenTag } from '../../../shared/player-tags';
 import type { Announcement } from '../../../shared/admin-tools';
 import type { ResolvedNotification, ShownHelp } from '../../../shared/ui';
 import type { VoiceRange } from '../../../shared/voice-range';
-import type { Locale } from '../i18n';
 import { resolveRoute } from '../lib/views';
 import { navigateTo } from '../navigation';
 import { keybinds } from '../store/keybinds';

@@ -32,7 +32,7 @@ function setup() {
     setChain: (next: string[]) => {
       chain = next;
     },
-    tick: () => timers.forEach((t) => t()),
+    tick: () => timers.forEach((t) => { t(); }),
   };
 }
 

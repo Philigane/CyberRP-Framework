@@ -77,7 +77,7 @@ export function installHolster(mp: MpClient, log: (message: string) => void, act
   // Unequipped weapons are not in the game inventory: their type comes from the generated table.
   const tableTypes: Readonly<Record<string, string>> = generatedTypes;
   const tableType = (record: string): number | undefined => {
-    const name = Object.prototype.hasOwnProperty.call(tableTypes, record) ? tableTypes[record] : undefined;
+    const name = Object.hasOwn(tableTypes, record) ? tableTypes[record] : undefined;
     const value = name === undefined ? undefined : (gamedataItemType as unknown as Record<string, number>)[name];
     return typeof value === 'number' ? value : undefined;
   };
@@ -96,7 +96,7 @@ export function installHolster(mp: MpClient, log: (message: string) => void, act
   const table: Readonly<Record<string, readonly Mesh[]>> = generatedMeshes;
   const cache = new Map<string, Mesh[]>();
   const meshesFor = (record: string): readonly Mesh[] | undefined => cache.get(record) ??
-    (Object.prototype.hasOwnProperty.call(table, record) ? table[record] : undefined);
+    (Object.hasOwn(table, record) ? table[record] : undefined);
   say('loaded ' + Object.keys(table).length + ' records from generated table');
   safe('load cache', () => {
     let saved: unknown = JSON.parse(mp.localStorage.get(STORAGE_KEY) || '{}');
@@ -428,7 +428,7 @@ export function installHolster(mp: MpClient, log: (message: string) => void, act
         const family = kind ? HOLSTER_KIND_FAMILIES[kind] : target as HolsterFamily;
         const slot = args[2] as HolsterSlot;
         if ((args.length !== 6 && args.length !== 9) ||
-            !Object.prototype.hasOwnProperty.call(HOLSTER_CHOICES, family) || !HOLSTER_CHOICES[family].includes(slot)) {
+            !Object.hasOwn(HOLSTER_CHOICES, family) || !HOLSTER_CHOICES[family].includes(slot)) {
           usage(); break;
         }
         const numbers = args.slice(3).map(value => value.trim() === '' ? NaN : Number(value));

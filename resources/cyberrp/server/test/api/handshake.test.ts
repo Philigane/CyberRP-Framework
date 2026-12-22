@@ -225,7 +225,7 @@ describe('installHandshake', () => {
         on: (e: string, h: (...a: any[]) => void) =>
           void handlers.set(e, [...(handlers.get(e) ?? []), h]),
         emit: (e: string, ...a: any[]) =>
-          (handlers.get(e) ?? []).forEach((h) => h(...a)),
+          (handlers.get(e) ?? []).forEach((h) => { h(...a); }),
       },
     };
   }
@@ -251,7 +251,7 @@ describe('installHandshake', () => {
         off: (e: string, h: (...a: any[]) => void) =>
           void handlers.set(e, (handlers.get(e) ?? []).filter((x) => x !== h)),
         emit: (e: string, ...a: any[]) =>
-          (handlers.get(e) ?? []).forEach((h) => h(...a)),
+          (handlers.get(e) ?? []).forEach((h) => { h(...a); }),
       },
     };
     const hs = installHandshake(mp, setup().handle);

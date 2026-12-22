@@ -164,7 +164,7 @@ function fakeMp(position = { x: 10, y: 20, z: 5 }) {
     overrides.get('DeviceInkGameControllerBase.OnButtonRelease')!(controller, {
       GetTarget: () => target, GetCurrentTarget: () => target, IsAction: (a: string) => click && a === 'click',
     }, vi.fn(() => false));
-  return { mp, root, native, attach, release, overrides, observers, commands, stop: () => stop.forEach(cb => cb()) };
+  return { mp, root, native, attach, release, overrides, observers, commands, stop: () => stop.forEach(cb => { cb(); }) };
 }
 
 const item = (view: MachineView, mine = true): MachineFeedItem => ({

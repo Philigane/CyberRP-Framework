@@ -10,7 +10,7 @@ import { config, makeView } from './fixtures';
  * an object reached twice (shared, not only cyclic) for a circular reference.
  * Returns the path of the first object reached twice, if any.
  */
-export function findSharedObject(root: unknown): string | null {
+function findSharedObject(root: unknown): string | null {
   const seen = new Map<object, string>();
   const walk = (value: unknown, path: string): string | null => {
     if (value === null || typeof value !== 'object') return null;

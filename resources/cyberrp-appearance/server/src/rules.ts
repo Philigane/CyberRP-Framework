@@ -41,7 +41,7 @@ export function restriction(
       : (rule.forbidden?.includes(originId) ?? false);
     if (!applies) continue;
     if (!rule.values) return { removed: true, blocked: [] };
-    rule.values.forEach((v) => blocked.add(v));
+    rule.values.forEach((v) => { blocked.add(v); });
   }
   return { removed: false, blocked: [...blocked].sort((a, b) => a - b) };
 }

@@ -19,7 +19,7 @@ export function createDoorService(deps: {
 }) {
   const doors = new Map<string, Door>();
   const listeners = new Set<(event?: Change) => void>();
-  const notify = (event?: Change) => listeners.forEach((fn) => fn(event));
+  const notify = (event?: Change) => listeners.forEach((fn) => { fn(event); });
   // Order reads and writes across simultaneous admin, SDK and player requests.
   let pending = Promise.resolve();
   function write<T>(fn: () => Promise<T>) {

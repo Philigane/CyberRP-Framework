@@ -10,7 +10,7 @@ import {
   btn,
   btnPrimary,
 } from './components/feedback';
-import { label, type Locale, optionLabel, translate } from './i18n';
+import { label, optionLabel, translate } from './i18n';
 import { groupedOptions } from './lib/groups';
 import { filterGarments, outfitView, sortGarments, visibleRows } from './lib/outfit';
 import { stepCounter } from './lib/steps';

@@ -342,9 +342,9 @@ export function createTerminalSessions(d: TerminalDeps) {
       const sc = s.screen;
       switch (sc.kind) {
         case 'duty': return void onDuty(s, m, button);
-        case 'list': return onList(s, m, button);
-        case 'amount': return onAmount(s, m, sc, button);
-        case 'confirm': return onConfirm(s, m, sc, button);
+        case 'list': onList(s, m, button); return;
+        case 'amount': onAmount(s, m, sc, button); return;
+        case 'confirm': onConfirm(s, m, sc, button); return;
         case 'scan': case 'result': return;
       }
     },

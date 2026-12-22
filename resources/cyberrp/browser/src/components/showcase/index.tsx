@@ -50,18 +50,18 @@ export function UiShowcase({ onClose, shortcut = 123 }: { onClose(): void; short
   }, [shortcut, onClose]);
 
   const examples = [
-    <Palette />,
-    <Typography />,
-    <Buttons />,
-    <Tabs />,
-    <Controls />,
-    <Fields />,
-    <People />,
-    <Feedback />,
-    <DataSamples />,
-    <Tags />,
-    <Hud />,
-    <Panels />,
+    <Palette key="palette" />,
+    <Typography key="typography" />,
+    <Buttons key="buttons" />,
+    <Tabs key="tabs" />,
+    <Controls key="controls" />,
+    <Fields key="fields" />,
+    <People key="people" />,
+    <Feedback key="feedback" />,
+    <DataSamples key="datasamples" />,
+    <Tags key="tags" />,
+    <Hud key="hud" />,
+    <Panels key="panels" />,
   ];
   return (
     <div className="sc">

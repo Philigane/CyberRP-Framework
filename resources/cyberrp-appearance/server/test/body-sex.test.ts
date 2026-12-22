@@ -1,4 +1,4 @@
-import { describe, expect, it, vi } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { persistAppearance } from '../src/appearance-extension';
 import { createAppearanceHandlers } from '../src/rpc/handlers';
 import { CreationSessions } from '../src/sessions';

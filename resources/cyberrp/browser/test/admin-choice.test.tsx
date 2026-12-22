@@ -24,7 +24,11 @@ async function harness(start: string, end: string, name: string, from = source) 
       if (!(slot in states)) states[slot] = initial;
       return [states[slot], (value: unknown) => { states[slot] = value; }];
     },
-    useRef: (initial: unknown) => refs[refCursor++] ?? (refs[refCursor - 1] = { current: initial }),
+    useRef: (initial: unknown) => {
+      const at = refCursor++;
+      refs[at] ??= { current: initial };
+      return refs[at];
+    },
     useEffect: (effect: () => void | (() => void)) => effects.push(effect),
     useMemo: (compute: () => unknown) => compute(),
   };
@@ -36,14 +40,14 @@ async function harness(start: string, end: string, name: string, from = source) 
   return {
     refs,
     render: (...args: unknown[]) => {
-      cleanups.splice(0).forEach((cleanup) => cleanup());
+      cleanups.splice(0).forEach((cleanup) => { cleanup(); });
       cursor = 0;
       refCursor = 0;
       const result = component(...args);
       effects.splice(0).forEach((effect) => { const cleanup = effect(); if (cleanup) cleanups.push(cleanup); });
       return result;
     },
-    unmount: () => cleanups.splice(0).forEach((cleanup) => cleanup()),
+    unmount: () => cleanups.splice(0).forEach((cleanup) => { cleanup(); }),
   };
 }
 
@@ -77,10 +81,10 @@ describe('AdminChoice', () => {
     expect(css).toMatch(/\.admin-choice\s*\{[^}]*position: relative/);
     const overlay = css.match(/\.admin-choice-options\s*\{([^}]*)\}/)![1]!;
     for (const rule of ['position: absolute', 'top: 100%', 'width: 100%', 'z-index: 100', 'max-height:', 'overflow: auto', 'background: var(--color-void)']) expect(overlay).toContain(rule);
-    listeners.forEach((listener) => listener({ target: inside }));
+    listeners.forEach((listener) => { listener({ target: inside }); });
     tree = view.render(props);
     expect(tree.props.children[2].props.hidden).toBe(false);
-    listeners.forEach((listener) => listener({ target: new TestNode() }));
+    listeners.forEach((listener) => { listener({ target: new TestNode() }); });
     tree = view.render(props);
     expect(tree.props.children[2].props.hidden).toBe(true);
     expect(focus).not.toHaveBeenCalled();

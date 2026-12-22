@@ -23,7 +23,7 @@ export function coreText(key: string, locale: string, vars?: Record<string, stri
   const raw = layers.get(locale)?.[key] ?? layers.get(fallback)?.[key] ?? layers.get('en')?.[key] ?? key;
   if (!vars) return raw;
   return raw.replace(/\{(\w+)\}/g, (whole, name: string) =>
-    Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : whole,
+    Object.hasOwn(vars, name) ? String(vars[name]) : whole,
   );
 }
 

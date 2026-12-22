@@ -7,6 +7,7 @@ vi.mock('react', async (orig) => {
   const actual = await orig<typeof import('react')>();
   return {
     ...actual,
+    // biome-ignore lint/correctness/useHookAtTopLevel: this mock stands in for the hook itself.
     useState: (init: unknown) => (state.set ? [state.failed, state.set] : actual.useState(init)),
   };
 });

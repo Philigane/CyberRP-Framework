@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSnapshot } from 'valtio';
 import catalog from '../../../shared/admin-catalog.json';
 import fastTravelData from '../../../shared/fast-travel-points.json';

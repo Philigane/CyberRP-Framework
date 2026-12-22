@@ -44,7 +44,7 @@ export function createJobsKeys(d: JobsKeysDeps) {
   return {
     interact,
     panel(): void {
-      if (d.current() === 'panel') return d.close();
+      if (d.current() === 'panel') { d.close(); return; }
       if (d.current() === undefined && d.free()) d.show({ mode: 'panel' });
     },
     proposal(view: ProposalView | null): void {
