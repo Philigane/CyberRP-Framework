@@ -6,7 +6,6 @@
   "exports": {
     "./server": "./src/server/index.ts",
     "./client": "./src/client/index.ts",
-    "./holophone": "./src/holophone.ts",
     "./loading-events": "./src/loading-events.ts",
     "./types": "./src/types.ts",
     "./i18n": "./src/i18n.ts",

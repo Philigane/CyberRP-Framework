@@ -1102,7 +1102,7 @@ const inventoryScreen = {
 // it closes the inventory, and third person (ITP or the vehicle camera) closes it.
 // A restarted client must not inherit a map flag the previous instance left on (meta outlives the JS realm).
 setClientGlobal(mp.meta, 'cyberrp:holoMap', false);
-// Same lock for the screens of other resources (SDK `firstPerson`, the Holophone).
+// Same lock for the screens of other resources (SDK `firstPerson`).
 const setFirstPerson = (on: boolean) => setClientGlobal(mp.meta, 'cyberrp:firstPerson', on);
 setFirstPerson(false);
 clientApi.provideFirstPerson(setFirstPerson);

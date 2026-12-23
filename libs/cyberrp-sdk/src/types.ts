@@ -249,11 +249,6 @@ export interface ActionDecl {
   permission?: Permission; toggles?: string;
 }
 export type ClientActionDef = Omit<ActionDecl, 'permission'> & { onPress(): void; onRelease?(): void };
-export type * from './holophone';
-/** What getCyberRP() returns on the server: the core API, plus the Holophone resource when it runs. */
-export interface CyberRPSdk extends CyberRPServerApi {
-  readonly holophone: import('./holophone').HolophoneApi;
-}
 export interface CyberRPServerApi {
   needs: {
     get(characterId: number): Needs | undefined;

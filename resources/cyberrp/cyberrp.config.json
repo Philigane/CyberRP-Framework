@@ -13,7 +13,7 @@
   "interactions": { "places": true, "cigarette": true, "consumables": true, "cigaretteSeconds": 180, "reach": 1.35 },
   "eyeGlow": {
     "intensity": 0.1,
-    "colors": { "cyberrp:map": "cyan", "cyberrp-holophone": "green", "cyberrp-holophone:call": "yellow" },
+    "colors": { "cyberrp:map": "cyan" },
     "defaultColor": "cyan"
   },
   "identityProvider": "local",

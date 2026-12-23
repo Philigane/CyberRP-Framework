@@ -406,15 +406,15 @@ local function invViewMeta()
   return ok and (value == true or value == 'true')
 end
 -- The holo map (cyberrp:holoMap, set by the cyberrp client while the map is open) and the screens of other resources
--- (cyberrp:firstPerson, the Holophone) are first person screens: they lock third person even when the server allows it.
+-- (cyberrp:firstPerson) are first person screens: they lock third person even when the server allows it.
 local function screenMeta(name)
   local meta = rawget(_G, 'mp') and mp.meta
   if type(meta) ~= 'table' or type(meta.getGlobal) ~= 'function' then return false end
   local ok, value = pcall(meta.getGlobal, name)
   return ok and (value == true or value == 'true')
 end
-local function phoneScreen() return screenMeta('cyberrp:firstPerson') end
-local function firstPersonScreen() return screenMeta('cyberrp:holoMap') or phoneScreen() end
+local function addonScreen() return screenMeta('cyberrp:firstPerson') end
+local function firstPersonScreen() return screenMeta('cyberrp:holoMap') or addonScreen() end
 local function lockTick(now)
   if now - lock.lastCheck < 0.5 then return end
   lock.lastCheck = now
@@ -429,7 +429,7 @@ local function lockTick(now)
       .. tostring(shim.appliedServerSettings) .. '); they apply when the resource restarts')
   end
   local locked = (not allowed and not invViewMeta()) or firstPersonScreen()
-  if locked then shim.forceFirstPerson(now, allowed and phoneScreen()) else shim.restoreThirdPerson() end
+  if locked then shim.forceFirstPerson(now, allowed and addonScreen()) else shim.restoreThirdPerson() end
   if not allowed then shim.dropRestore() end
   local api = shim.api
   if type(api) ~= 'table' or type(api.perspective) ~= 'table' then
@@ -472,7 +472,7 @@ end
 
 -- Third person turned off by the server: ITP's keep/first person API needs its .reds, so the player's TPP wish
 -- is turned off through ITP's own F4 handler (same path as a key press), at most once a second.
--- `restore`: a phone screen took third person away, V gets it back when the screen closes (F4 is off meanwhile).
+-- `restore`: a first person screen took third person away, V gets it back when the screen closes (F4 is off meanwhile).
 local forced = { at = -1, restore = false }
 shim.dropRestore = function() forced.restore = false end
 shim.restoreThirdPerson = function()
@@ -513,7 +513,7 @@ local function toggle(isDown, source)
     if now - key.lastPress < 0.3 then return end
     key.lastPress = now
     if not shim.isAllowed() then log('F4 ignored: third person not allowed') return end
-    if phoneScreen() then log('F4 ignored: a first person screen is open') return end
+    if addonScreen() then log('F4 ignored: a first person screen is open') return end
     shim.dropRestore()
     log('F4 toggle (' .. source .. ')')
   end
@@ -573,7 +573,7 @@ local function invViewRestoreOffset(mod)
   end
   invView.saved = nil
 end
--- A first person screen (holo map, Holophone) makes the lock react at once, at the open and at the close.
+-- A first person screen (holo map, or of another resource) makes the lock react at once, at the open and at the close.
 local screen = { lastCheck = -1, open = false }
 local function screenTick(now)
   if now - screen.lastCheck < 0.1 then return end

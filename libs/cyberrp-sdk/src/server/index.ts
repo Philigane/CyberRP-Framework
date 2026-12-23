@@ -1,13 +1,11 @@
 import { CyberRPStaleHandle, CyberRPUnavailable } from '../errors';
 import { fromTimer } from '../from-timer';
-import { createHolophoneFacade } from '../holophone';
 import { type MpLike, requestHandle } from '../transport';
 import type {
   ActionDecl,
   CreationStepDef,
   CyberRPCoreHandle,
   CyberRPEvents,
-  CyberRPSdk,
   CyberRPServerApi,
   ExtensionDef,
   IdentityProvider,
@@ -99,7 +97,7 @@ function bridgeStep(def: CreationStepDef): CreationStepDef {
  * registration so it can replay them when the core restarts, and guards the
  * players handed out so they fail loudly after a core restart.
  */
-export function createCyberRP(mp: MpLike): CyberRPSdk {
+export function createCyberRP(mp: MpLike): CyberRPServerApi {
   const owner = mp.resources.getCurrentName();
   let handle: CyberRPCoreHandle | undefined;
   let scoped: CyberRPServerApi | undefined;
@@ -264,12 +262,6 @@ export function createCyberRP(mp: MpLike): CyberRPSdk {
 
   if (!connect()) throw new CyberRPUnavailable();
 
-  const holophone = createHolophoneFacade({
-    mp, owner, logError,
-    player: id => wrap(current().players.get(id)),
-    callback: name => memo.callbacks.find(entry => entry.name === name)?.handler,
-  });
-
   mp.events.on('cyberrp:stopping', () => drop());
   mp.events.on('cyberrp:started', () => {
     // Still connected (no cyberrp:stopping since): a duplicate, e.g. our own
@@ -282,11 +274,6 @@ export function createCyberRP(mp: MpLike): CyberRPSdk {
     }
   });
   mp.events.on('resourceStop', () => {
-    try {
-      holophone.release();
-    } catch (e) {
-      logError('Holophone release failed', e);
-    }
     const h = handle;
     drop();
     h?.releaseOwner(owner).catch((e) => logError('releaseOwner failed', e));
@@ -303,7 +290,6 @@ export function createCyberRP(mp: MpLike): CyberRPSdk {
   };
 
   return {
-    holophone,
     get apiMajor() {
       return current().apiMajor;
     },
@@ -532,10 +518,10 @@ export function createCyberRP(mp: MpLike): CyberRPSdk {
   };
 }
 
-let cached: CyberRPSdk | undefined;
+let cached: CyberRPServerApi | undefined;
 
 /** The CyberRP server API for the calling resource. Throws CyberRPUnavailable / CyberRPVersionMismatch. */
-export function getCyberRP(): CyberRPSdk {
+export function getCyberRP(): CyberRPServerApi {
   cached ??= createCyberRP((globalThis as unknown as { mp: MpLike }).mp);
   return cached;
 }

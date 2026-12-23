@@ -101,7 +101,6 @@ Comparer `err.name` et non `instanceof` : le moteur de CyberMP reconstruit les e
 | `map` | `setPoint`, `removePoint` | Points de carte de la ressource |
 | `eyeGlow` | `set`, `isOn` | Lueur des yeux |
 | `ui` | `notify`, `menu.open`, `menu.close`, `input`, `confirm` | Notifications, menus et dialogues |
-| `holophone` | `available`, `apps.register`, `numberOf`, `characterOf`, `notify`, `sendMessage`, `on` | Apps, notifications et messages du Holophone, une ressource à part, facultative. Sans elle, `available` vaut `false` |
 | `keys` | `register` | Actions associées à une touche modifiable par le joueur |
 | `callbacks` | `register`, `call` | Questions et réponses entre serveur et client |
 | `extensions` | `register` | Données propres à une ressource, chargées et sauvegardées avec le personnage |
@@ -327,7 +326,6 @@ Compare `err.name`, not `instanceof`: the CyberMP runtime rebuilds errors. Regis
 | `map` | `setPoint`, `removePoint` | Map points of the resource |
 | `eyeGlow` | `set`, `isOn` | Eye glow |
 | `ui` | `notify`, `menu.open`, `menu.close`, `input`, `confirm` | Notifications, menus and dialogs |
-| `holophone` | `available`, `apps.register`, `numberOf`, `characterOf`, `notify`, `sendMessage`, `on` | Apps, notifications and messages of the Holophone, a separate, optional resource. Without it, `available` is `false` |
 | `keys` | `register` | Actions on a key the player can change |
 | `callbacks` | `register`, `call` | Questions and answers between server and client |
 | `extensions` | `register` | Data of a resource, loaded and saved with the character |
