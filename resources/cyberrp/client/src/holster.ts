@@ -44,6 +44,7 @@ export function installHolster(mp: MpClient, log: (message: string) => void, act
   let ownedRecords: Mirror['owned'] = [];
   const unsubscribe = inventoryMirror.subscribe(mirror => { mirrorWeapons = mirror.weapons; ownedRecords = mirror.owned ?? []; receivedMirror = true; });
   const seenFamilies: Record<string, HolsterFamily> = {};
+  let sentFamilies = json(seenFamilies);
   const g = mp.game;
   const reported = new Set<string>();
   const say = (message: string) => { try { log('HOLSTER ' + message); } catch { /* logger must not break polling */ } };
@@ -363,7 +364,6 @@ export function installHolster(mp: MpClient, log: (message: string) => void, act
     const wheel: Weapon[] = [];
     const claimed = new Set<Mirror['weapons'][number]>();
     const raw: string[] = [];
-    const previousFamilies = json(seenFamilies);
     for (let slot = 0; slot < 3; slot++) {
       const item = equipment.GetItemInEquipSlot(player, gamedataEquipmentArea.Weapon, slot);
       if (!g.gameItemID.IsValid(item)) { raw.push(slot + ': record=none type=none family=none kind=none cached=false'); continue; }
@@ -383,7 +383,8 @@ export function installHolster(mp: MpClient, log: (message: string) => void, act
         wheel.push({ key: itemKey(item), record, family, kind, preferred: mirrored?.holster ?? undefined });
       }
     }
-    if (json(seenFamilies) !== previousFamilies) familiesChanged?.({ ...seenFamilies });
+    const families = json(seenFamilies);
+    if (families !== sentFamilies) { sentFamilies = families; familiesChanged?.({ ...seenFamilies }); }
     const read = raw.join('; ');
     if (read !== wheelRead) { wheelRead = read; say('raw wheel ' + read); }
     placements = placeHolsterWeapons(wheel);
