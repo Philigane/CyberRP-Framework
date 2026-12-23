@@ -1,10 +1,13 @@
 import { CyberRPStaleHandle, CyberRPUnavailable } from '../errors';
+import { fromTimer } from '../from-timer';
+import { createHolophoneFacade } from '../holophone';
 import { type MpLike, requestHandle } from '../transport';
 import type {
   ActionDecl,
   CreationStepDef,
   CyberRPCoreHandle,
   CyberRPEvents,
+  CyberRPSdk,
   CyberRPServerApi,
   ExtensionDef,
   IdentityProvider,
@@ -96,7 +99,7 @@ function bridgeStep(def: CreationStepDef): CreationStepDef {
  * registration so it can replay them when the core restarts, and guards the
  * players handed out so they fail loudly after a core restart.
  */
-export function createCyberRP(mp: MpLike): CyberRPServerApi {
+export function createCyberRP(mp: MpLike): CyberRPSdk {
   const owner = mp.resources.getCurrentName();
   let handle: CyberRPCoreHandle | undefined;
   let scoped: CyberRPServerApi | undefined;
@@ -210,7 +213,7 @@ export function createCyberRP(mp: MpLike): CyberRPServerApi {
   function attachCallback(entry: (typeof memo.callbacks)[number], api: CyberRPServerApi) {
     const g = gen;
     entry.off = api.callbacks.register(entry.name, (player, data) =>
-      entry.handler(guard(player, g, 'player'), data));
+      fromTimer(() => entry.handler(guard(player, g, 'player'), data)));
   }
 
   const current = (): CyberRPServerApi => {
@@ -261,6 +264,12 @@ export function createCyberRP(mp: MpLike): CyberRPServerApi {
 
   if (!connect()) throw new CyberRPUnavailable();
 
+  const holophone = createHolophoneFacade({
+    mp, owner, logError,
+    player: id => wrap(current().players.get(id)),
+    callback: name => memo.callbacks.find(entry => entry.name === name)?.handler,
+  });
+
   mp.events.on('cyberrp:stopping', () => drop());
   mp.events.on('cyberrp:started', () => {
     // Still connected (no cyberrp:stopping since): a duplicate, e.g. our own
@@ -273,6 +282,11 @@ export function createCyberRP(mp: MpLike): CyberRPServerApi {
     }
   });
   mp.events.on('resourceStop', () => {
+    try {
+      holophone.release();
+    } catch (e) {
+      logError('Holophone release failed', e);
+    }
     const h = handle;
     drop();
     h?.releaseOwner(owner).catch((e) => logError('releaseOwner failed', e));
@@ -289,6 +303,7 @@ export function createCyberRP(mp: MpLike): CyberRPServerApi {
   };
 
   return {
+    holophone,
     get apiMajor() {
       return current().apiMajor;
     },
@@ -517,10 +532,10 @@ export function createCyberRP(mp: MpLike): CyberRPServerApi {
   };
 }
 
-let cached: CyberRPServerApi | undefined;
+let cached: CyberRPSdk | undefined;
 
 /** The CyberRP server API for the calling resource. Throws CyberRPUnavailable / CyberRPVersionMismatch. */
-export function getCyberRP(): CyberRPServerApi {
+export function getCyberRP(): CyberRPSdk {
   cached ??= createCyberRP((globalThis as unknown as { mp: MpLike }).mp);
   return cached;
 }

@@ -6,9 +6,11 @@
   "exports": {
     "./server": "./src/server/index.ts",
     "./client": "./src/client/index.ts",
+    "./holophone": "./src/holophone.ts",
     "./loading-events": "./src/loading-events.ts",
     "./types": "./src/types.ts",
     "./i18n": "./src/i18n.ts",
+    "./from-timer": "./src/from-timer.ts",
     "./errors": "./src/errors.ts",
     "./describe-error": "./src/describe-error.ts"
   },

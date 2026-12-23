@@ -101,6 +101,7 @@ Comparer `err.name` et non `instanceof` : le moteur de CyberMP reconstruit les e
 | `map` | `setPoint`, `removePoint` | Points de carte de la ressource |
 | `eyeGlow` | `set`, `isOn` | Lueur des yeux |
 | `ui` | `notify`, `menu.open`, `menu.close`, `input`, `confirm` | Notifications, menus et dialogues |
+| `holophone` | `available`, `apps.register`, `numberOf`, `characterOf`, `notify`, `sendMessage`, `on` | Apps, notifications et messages du Holophone, une ressource à part, facultative. Sans elle, `available` vaut `false` |
 | `keys` | `register` | Actions associées à une touche modifiable par le joueur |
 | `callbacks` | `register`, `call` | Questions et réponses entre serveur et client |
 | `extensions` | `register` | Données propres à une ressource, chargées et sauvegardées avec le personnage |
@@ -208,8 +209,10 @@ Appeler `getCyberRP()` au chargement du script, pas dans un rappel tardif.
 | `keys.register`, `keys.keyOf` | Action sur une touche modifiable dans l’écran Raccourcis |
 | `callbacks.register`, `callbacks.call` | Questions et réponses avec le serveur |
 | `loading.begin` | Écran de chargement, renvoie `update` et `end` |
-| `eyeGlow.set`, `eyeGlow.isOn` | Lueur des yeux du joueur local |
-| `on` | `playerLoaded`, `playerDropped`, `holoMap`, `interaction`, `eyeGlow` |
+| `eyeGlow.set`, `eyeGlow.isOn` | Lueur des yeux du joueur local. `set(on, sub)` demande la couleur `<ressource>:<sub>` de `eyeGlow.colors` |
+| `firstPerson.set` | Première personne tant qu’un écran est devant les yeux de V, F4 est bloquée ; la troisième personne revient ensuite |
+| `crouchBlock.set` | V ne s’accroupit pas tant qu’un écran laisse les commandes au jeu avec CTRL |
+| `on` | `playerLoaded`, `playerDropped`, `holoMap`, `interaction`, `eyeGlow`, `down` (V à terre ou relevé) |
 
 ```ts
 import { getCyberRP } from '@cyberrp/sdk/client';
@@ -324,6 +327,7 @@ Compare `err.name`, not `instanceof`: the CyberMP runtime rebuilds errors. Regis
 | `map` | `setPoint`, `removePoint` | Map points of the resource |
 | `eyeGlow` | `set`, `isOn` | Eye glow |
 | `ui` | `notify`, `menu.open`, `menu.close`, `input`, `confirm` | Notifications, menus and dialogs |
+| `holophone` | `available`, `apps.register`, `numberOf`, `characterOf`, `notify`, `sendMessage`, `on` | Apps, notifications and messages of the Holophone, a separate, optional resource. Without it, `available` is `false` |
 | `keys` | `register` | Actions on a key the player can change |
 | `callbacks` | `register`, `call` | Questions and answers between server and client |
 | `extensions` | `register` | Data of a resource, loaded and saved with the character |
@@ -431,8 +435,10 @@ Call `getCyberRP()` when the script loads, not in a later callback.
 | `keys.register`, `keys.keyOf` | Action on a key the player can change in the Shortcuts screen |
 | `callbacks.register`, `callbacks.call` | Questions and answers with the server |
 | `loading.begin` | Loading screen, returns `update` and `end` |
-| `eyeGlow.set`, `eyeGlow.isOn` | Eye glow of the local player |
-| `on` | `playerLoaded`, `playerDropped`, `holoMap`, `interaction`, `eyeGlow` |
+| `eyeGlow.set`, `eyeGlow.isOn` | Eye glow of the local player. `set(on, sub)` asks for the colour `<resource>:<sub>` of `eyeGlow.colors` |
+| `firstPerson.set` | First person while a screen is in front of V’s eyes, F4 is blocked; third person comes back after |
+| `crouchBlock.set` | V does not crouch while a screen hands the input to the game with CTRL |
+| `on` | `playerLoaded`, `playerDropped`, `holoMap`, `interaction`, `eyeGlow`, `down` (V down or back up) |
 
 ```ts
 import { getCyberRP } from '@cyberrp/sdk/client';
