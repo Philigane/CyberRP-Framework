@@ -542,3 +542,13 @@ it('builds nothing when neither runtime cache nor table has a record', () => {
   h.stop();
 });
 
+
+it('publishes the family of a weapon prewarmed from the bag before it reaches the wheel', () => {
+  const h = harness({ itp: false, drawn: false, types: [gamedataItemType.Wea_Katana], tweak: { 'Items.Seeded': gamedataItemType.Wea_Katana } });
+  const katana = { entryId: 3, item: 'Items.Seeded', quality: null, parts: [], slot: null, holster: null };
+  h.wheel(0); h.mirror([katana] as never); h.advance(2100);
+  expect(h.log).toHaveBeenCalledWith('HOLSTER prewarm owned: 1 records ready, 0 skipped');
+  h.record(0, 'Items.Seeded'); h.mirror([{ ...katana, slot: '1' }] as never); h.wheel(1); h.advance(1400);
+  expect(h.families).toHaveBeenLastCalledWith(expect.objectContaining({ 'Items.Seeded': 'blade' }));
+  h.stop();
+});
