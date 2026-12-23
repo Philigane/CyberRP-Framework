@@ -1,4 +1,5 @@
 import { CyberRPStaleHandle, CyberRPUnavailable } from '../errors';
+import { fromTimer } from '../from-timer';
 import { type MpLike, requestHandle } from '../transport';
 import type {
   ActionDecl,
@@ -210,7 +211,7 @@ export function createCyberRP(mp: MpLike): CyberRPServerApi {
   function attachCallback(entry: (typeof memo.callbacks)[number], api: CyberRPServerApi) {
     const g = gen;
     entry.off = api.callbacks.register(entry.name, (player, data) =>
-      entry.handler(guard(player, g, 'player'), data));
+      fromTimer(() => entry.handler(guard(player, g, 'player'), data)));
   }
 
   const current = (): CyberRPServerApi => {

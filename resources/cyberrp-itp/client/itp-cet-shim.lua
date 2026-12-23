@@ -399,14 +399,16 @@ local function invViewMeta()
   local ok, value = pcall(meta.getGlobal, 'cyberrp:invView')
   return ok and (value == true or value == 'true')
 end
--- The holo map (cyberrp:holoMap, set by the cyberrp client while the map is open) is a first person screen:
--- it locks third person even when the server allows it.
-local function holoMapMeta()
+-- The holo map (cyberrp:holoMap, set by the cyberrp client while the map is open) and the screens of other resources
+-- (cyberrp:firstPerson) are first person screens: they lock third person even when the server allows it.
+local function screenMeta(name)
   local meta = rawget(_G, 'mp') and mp.meta
   if type(meta) ~= 'table' or type(meta.getGlobal) ~= 'function' then return false end
-  local ok, value = pcall(meta.getGlobal, 'cyberrp:holoMap')
+  local ok, value = pcall(meta.getGlobal, name)
   return ok and (value == true or value == 'true')
 end
+local function addonScreen() return screenMeta('cyberrp:firstPerson') end
+local function firstPersonScreen() return screenMeta('cyberrp:holoMap') or addonScreen() end
 local function lockTick(now)
   if now - lock.lastCheck < 0.5 then return end
   lock.lastCheck = now
@@ -420,8 +422,9 @@ local function lockTick(now)
     once('server-settings-late:' .. serverText, 'server settings differ from the ones applied at load ('
       .. tostring(shim.appliedServerSettings) .. '); they apply when the resource restarts')
   end
-  local locked = (not allowed and not invViewMeta()) or holoMapMeta()
-  if locked then shim.forceFirstPerson(now) end
+  local locked = (not allowed and not invViewMeta()) or firstPersonScreen()
+  if locked then shim.forceFirstPerson(now, allowed and addonScreen()) else shim.restoreThirdPerson() end
+  if not allowed then shim.dropRestore() end
   local api = shim.api
   if type(api) ~= 'table' or type(api.perspective) ~= 'table' then
     once('lock:noapi', 'lock: ITP API unavailable')
@@ -463,8 +466,23 @@ end
 
 -- Third person turned off by the server: ITP's keep/first person API needs its .reds, so the player's TPP wish
 -- is turned off through ITP's own F4 handler (same path as a key press), at most once a second.
-local forced = { at = -1 }
-shim.forceFirstPerson = function(now)
+-- `restore`: a first person screen took third person away, V gets it back when the screen closes (F4 is off meanwhile).
+local forced = { at = -1, restore = false }
+shim.dropRestore = function() forced.restore = false end
+shim.restoreThirdPerson = function()
+  if not forced.restore then return end
+  local s = itp.state
+  local a = type(s) == 'table' and s.autoPerspective
+  local fn = shim.inputs['tpp_camera_toggle']
+  if type(a) ~= 'table' or a.userWantsTpp or not fn then forced.restore = false return end
+  -- ITP refuses a toggle right after another one: a few tries, one per lock check
+  forced.tries = (forced.tries or 0) + 1
+  local ok, err = pcall(fn, true)
+  if a.userWantsTpp or forced.tries >= 6 then forced.restore = false end
+  if not ok then report('tpp_camera_toggle', err) end
+  shim.logItpState('third person back')
+end
+shim.forceFirstPerson = function(now, restore)
   local s = itp.state
   local a = type(s) == 'table' and s.autoPerspective
   if type(a) ~= 'table' or not a.userWantsTpp then return end
@@ -472,6 +490,7 @@ shim.forceFirstPerson = function(now)
   forced.at = now
   local fn = shim.inputs['tpp_camera_toggle']
   if not fn then return end
+  if restore then forced.restore, forced.tries = true, 0 end
   log('third person not allowed: back to first person')
   local ok, err = pcall(fn, true)
   if not ok then report('tpp_camera_toggle', err) end
@@ -488,6 +507,8 @@ local function toggle(isDown, source)
     if now - key.lastPress < 0.3 then return end
     key.lastPress = now
     if not shim.isAllowed() then log('F4 ignored: third person not allowed') return end
+    if addonScreen() then log('F4 ignored: a first person screen is open') return end
+    shim.dropRestore()
     log('F4 toggle (' .. source .. ')')
   end
   local ok, err = pcall(fn, isDown)
@@ -546,15 +567,15 @@ local function invViewRestoreOffset(mod)
   end
   invView.saved = nil
 end
--- Holo map: a change of cyberrp:holoMap makes the lock react at once (first person at the open, released at the close).
-local holoMap = { lastCheck = -1, open = false }
-local function holoMapTick(now)
-  if now - holoMap.lastCheck < 0.1 then return end
-  holoMap.lastCheck = now
-  local open = holoMapMeta()
-  if open == holoMap.open then return end
-  holoMap.open = open
-  log('holo map open=' .. tostring(open))
+-- A first person screen (holo map, or of another resource) makes the lock react at once, at the open and at the close.
+local screen = { lastCheck = -1, open = false }
+local function screenTick(now)
+  if now - screen.lastCheck < 0.1 then return end
+  screen.lastCheck = now
+  local open = firstPersonScreen()
+  if open == screen.open then return end
+  screen.open = open
+  log('first person screen open=' .. tostring(open))
   lock.lastCheck = -1
   forced.at = -1
 end
@@ -648,7 +669,7 @@ local function update(dt)
   last = now
   if delta < 0 or delta > 1 then delta = 0 end
   guardGame()
-  holoMapTick(now)
+  screenTick(now)
   lockTick(now)
   invViewTick(now)
   fire('onUpdate', delta)

@@ -451,6 +451,8 @@ export interface CyberRPClientEvents {
   playerDropped(): void;
   /** the holo map opened (true) or closed (false); also mirrored by the client global meta `cyberrp:holoMap` */
   holoMap(open: boolean): void;
+  /** the local player went down (true) or got back up (false); emitted only on change */
+  down(down: boolean): void;
 }
 export interface LoadingScreenOptions {
   title: string;
@@ -469,8 +471,15 @@ export interface LoadingTicket {
 /** What `getCyberRP()` returns on the client. */
 export interface CyberRPClientApi {
   /** Requests local glow under this resource's name; colour is configured on the server.
-   * isOn reflects the last server state for any module, not a pending request. */
-  eyeGlow: { set(on: boolean): void; isOn(): boolean };
+   * isOn reflects the last server state for any module, not a pending request.
+   * `sub` ([a-z0-9_-]+) requests under `<resource>:<sub>`, a second colour key. */
+  eyeGlow: { set(on: boolean, sub?: string): void; isOn(): boolean };
+  /** While on, V's crouch actions are swallowed: a screen handing the input to the game with CTRL
+   * (like the map and the inventory) must not crouch V. Released when this resource stops. */
+  crouchBlock: { set(on: boolean): void };
+  /** While on, third person (Immersive Third Person) gives way to first person, F4 does nothing, and it comes back after.
+   * For a screen drawn in front of V's eyes, like the map. Released when this resource stops. */
+  firstPerson: { set(on: boolean): void };
   loading: { begin(options: LoadingScreenOptions): LoadingTicket };
   /** Lot 9: notifications, help prompts and menus drawn by the core page. */
   ui: {
@@ -500,6 +509,10 @@ export interface CyberRPClientApi {
 export interface CyberRPClientHandle {
   /** Absent on older cores. Requests are scoped to the calling resource. */
   eyeGlow?: { set(owner: string, on: boolean): void; isOn(): boolean; releaseOwner(owner: string): void };
+  /** Absent on older cores. `owner` is the calling resource. */
+  crouchBlock?: { set(owner: string, on: boolean): void; releaseOwner(owner: string): void };
+  /** Absent on older cores. `owner` is the calling resource. */
+  firstPerson?: { set(owner: string, on: boolean): void; releaseOwner(owner: string): void };
   callbacks: {
     register(owner: string, name: string, handler: ClientCallback): () => void;
     call(owner: string, name: string, data?: JsonValue): Promise<JsonValue>;

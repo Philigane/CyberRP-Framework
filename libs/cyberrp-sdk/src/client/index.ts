@@ -100,6 +100,8 @@ function createFacade(mp: MpClientLike): { api: CyberRPClientApi; reattach(): vo
       try {
         const handle = fetchHandle(mp);
         handle.eyeGlow?.releaseOwner(owner);
+        handle.crouchBlock?.releaseOwner(owner);
+        handle.firstPerson?.releaseOwner(owner);
         handle.keys?.releaseOwner(owner);
         handle.ui?.releaseOwner(owner);
       } catch { /* core already stopped */ }
@@ -122,8 +124,27 @@ function createFacade(mp: MpClientLike): { api: CyberRPClientApi; reattach(): vo
 
   const api: CyberRPClientApi = {
     eyeGlow: {
-      set: on => eyeGlowOf(fetchHandle(mp)).set(ownerName(), on),
+      set: (on, sub) => {
+        if (sub !== undefined && (typeof sub !== 'string' || !/^[a-z0-9_-]+$/.test(sub))) {
+          throw new TypeError(`CyberRP: eye glow sub must match [a-z0-9_-]+, got ${JSON.stringify(sub)}`);
+        }
+        eyeGlowOf(fetchHandle(mp)).set(sub === undefined ? ownerName() : `${ownerName()}:${sub}`, on);
+      },
       isOn: () => eyeGlowOf(fetchHandle(mp)).isOn(),
+    },
+    crouchBlock: {
+      set: (on) => {
+        const block = fetchHandle(mp).crouchBlock;
+        if (!block) throw new CyberRPUnavailable('CyberRP: crouch block needs a newer cyberrp core');
+        block.set(ownerName(), on);
+      },
+    },
+    firstPerson: {
+      set: (on) => {
+        const firstPerson = fetchHandle(mp).firstPerson;
+        if (!firstPerson) throw new CyberRPUnavailable('CyberRP: first person needs a newer cyberrp core');
+        firstPerson.set(ownerName(), on);
+      },
     },
     loading: {
       begin(options) {

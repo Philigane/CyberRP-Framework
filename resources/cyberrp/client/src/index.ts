@@ -1036,7 +1036,7 @@ const screenMode = createScreenMode({
 // One override for both screens: CTRL must not crouch V while either hands the input to the game.
 installCrouchBlock(
   mp,
-  () => screenMode.blocksCrouch() || holoScreen.blocksCrouch(),
+  () => screenMode.blocksCrouch() || holoScreen.blocksCrouch() || clientApi.blocksCrouch(),
   log,
 );
 const openInventory = () => {
@@ -1102,6 +1102,11 @@ const inventoryScreen = {
 // it closes the inventory, and third person (ITP or the vehicle camera) closes it.
 // A restarted client must not inherit a map flag the previous instance left on (meta outlives the JS realm).
 setClientGlobal(mp.meta, 'cyberrp:holoMap', false);
+// Same lock for the screens of other resources (SDK `firstPerson`).
+const setFirstPerson = (on: boolean) => setClientGlobal(mp.meta, 'cyberrp:firstPerson', on);
+setFirstPerson(false);
+clientApi.provideFirstPerson(setFirstPerson);
+mp.events.on('resourceStop', () => setFirstPerson(false));
 const every = (ms: number, fn: () => void) => {
   const timer = setInterval(fn, ms);
   return () => clearInterval(timer);
@@ -1812,6 +1817,7 @@ const death = createDeathClient({
   noclip: adminNoclip.active,
   changed(down) {
     unconscious = down;
+    clientApi.down(down);
     needs.refreshHud();
     if (!down) return;
     keys.releaseAll();

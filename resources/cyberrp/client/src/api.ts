@@ -70,14 +70,20 @@ export function createClientApi(
     glowOn = on; emit('eyeGlow', on);
   }
   const callbacks = createCallbacks<[]>();
+  /** resources holding the crouch block (a screen in game mode) */
+  const crouchOwners = new Set<string>();
+  /** resources whose screen wants first person */
+  const firstPersonOwners = new Set<string>();
   const fromServer = limitCallbacks<ClientPlayerInfo>();
   const toServer = limitCallbacks<ClientPlayerInfo>();
   let player: ClientPlayerInfo | undefined;
+  let isDown = false;
   const activeInteractions = new Set<InteractionKind>();
   const listeners: { [K in keyof CyberRPClientEvents]: Set<Handler> } = {
     playerLoaded: new Set(),
     playerDropped: new Set(),
     holoMap: new Set(),
+    down: new Set(),
     eyeGlow: new Set(),
     interaction: new Set(),
   };
@@ -102,9 +108,19 @@ export function createClientApi(
         return toServer(current, async () => {
           const reply = await sendCallback(callbackRequest(owner, name, data));
           if (current !== player) throw new Error('CyberRP: player session changed');
-          return decodeCallback(reply);
+          const answer = decodeCallback(reply);
+          // rarely meant: most often the server lost the answer between two resources
+          if (answer === null) log(`CyberRP: server callback "${owner}:${name}" answered null`);
+          return answer;
         });
       },
+    },
+    crouchBlock: {
+      set(owner, on) {
+        if (on) crouchOwners.add(owner);
+        else crouchOwners.delete(owner);
+      },
+      releaseOwner(owner) { crouchOwners.delete(owner); },
     },
     getPlayer: () => (player ? { ...player } : undefined),
     on(event, handler) {
@@ -117,17 +133,32 @@ export function createClientApi(
 
   return {
     handle, eyeGlow, releaseEyeGlow,
+    /** a satellite screen is in game mode: CTRL must not crouch V */
+    blocksCrouch: (): boolean => crouchOwners.size > 0,
     interaction(kind: InteractionKind, started: boolean) {
       if (activeInteractions.has(kind) === started) return;
       if (started) activeInteractions.add(kind);
       else activeInteractions.delete(kind);
       emit('interaction', { kind, started });
     },
+    /** `change` hears when the first resource asks for first person, and when the last one lets go. */
+    provideFirstPerson(change: (on: boolean) => void) {
+      const set = (owner: string, on: boolean): void => {
+        const before = firstPersonOwners.size > 0;
+        if (on) firstPersonOwners.add(owner);
+        else firstPersonOwners.delete(owner);
+        if (before !== firstPersonOwners.size > 0) change(!before);
+      };
+      handle.firstPerson = { set, releaseOwner: (owner) => set(owner, false) };
+    },
     provideEyeGlow(parts: NonNullable<typeof glowParts>) {
       glowParts = parts;
       handle.eyeGlow = {
         set: relayGlow, isOn: parts.isOn,
-        releaseOwner(owner) { if (glowOwners.has(owner)) relayGlow(owner, false); },
+        // A resource's sub-owners (`owner:call`) go with it.
+        releaseOwner(owner) {
+          for (const held of [...glowOwners]) if (held === owner || held.startsWith(`${owner}:`)) relayGlow(held, false);
+        },
       };
     },
     async invokeCallback(input: CallbackRequest) {
@@ -153,6 +184,12 @@ export function createClientApi(
     /** the holo map opened or closed */
     holoMap(open: boolean): void {
       emit('holoMap', open);
+    },
+    /** the local player went down or got back up */
+    down(down: boolean): void {
+      if (down === isDown) return;
+      isDown = down;
+      emit('down', down);
     },
     /** Lot 9: hands `ui` and `keys` to other resources once the core built them. */
     provideUi(parts: ClientUiParts): void {

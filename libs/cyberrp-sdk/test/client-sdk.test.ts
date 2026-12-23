@@ -302,10 +302,49 @@ it('eye glow scopes requests and releases the client resource on stop', () => {
   expect(eyeGlow.set).toHaveBeenCalledWith('police', true); expect(api.eyeGlow.isOn()).toBe(true);
   fire('resourceStop'); expect(eyeGlow.releaseOwner).toHaveBeenCalledWith('police');
 });
+it('set(true, \'call\') relays owner "res:call"; an invalid sub throws', () => {
+  const res = fakeResource();
+  const eyeGlow = { set: vi.fn(), isOn: vi.fn(() => true), releaseOwner: vi.fn() };
+  res.handle.eyeGlow = eyeGlow;
+  const { mp } = fakeMp({ cyberrp: { getApi: () => res.handle } });
+  mp.resources = { getCurrentName: () => 'police' };
+  const api = createCyberRP(mp);
+  api.eyeGlow.set(true, 'call');
+  expect(eyeGlow.set).toHaveBeenCalledWith('police:call', true);
+  for (const bad of ['', 'Call', 'a:b', 'x y']) expect(() => api.eyeGlow.set(true, bad)).toThrow(TypeError);
+  expect(eyeGlow.set).toHaveBeenCalledTimes(1);
+});
 it('eye glow rejects an older core', () => {
   const res = fakeResource(); const { mp } = fakeMp({ cyberrp: { getApi: () => res.handle } });
   mp.resources = { getCurrentName: () => 'police' };
   const api = createCyberRP(mp);
   expect(() => api.eyeGlow.set(true)).toThrow(CyberRPUnavailable);
   expect(() => api.eyeGlow.isOn()).toThrow(CyberRPUnavailable);
+});
+it('first person scopes to the resource, releases on stop, rejects an older core', () => {
+  const res = fakeResource();
+  const firstPerson = { set: vi.fn(), releaseOwner: vi.fn() };
+  res.handle.firstPerson = firstPerson;
+  const { mp, fire } = fakeMp({ cyberrp: { getApi: () => res.handle } });
+  mp.resources = { getCurrentName: () => 'phone' };
+  createCyberRP(mp).firstPerson.set(true);
+  expect(firstPerson.set).toHaveBeenCalledWith('phone', true);
+  fire('resourceStop'); expect(firstPerson.releaseOwner).toHaveBeenCalledWith('phone');
+  const old = fakeResource(); const o = fakeMp({ cyberrp: { getApi: () => old.handle } });
+  o.mp.resources = { getCurrentName: () => 'phone' };
+  expect(() => createCyberRP(o.mp).firstPerson.set(true)).toThrow(CyberRPUnavailable);
+});
+it('crouch block scopes to the resource, releases on stop, rejects an older core', () => {
+  const res = fakeResource();
+  const crouchBlock = { set: vi.fn(), releaseOwner: vi.fn() };
+  res.handle.crouchBlock = crouchBlock;
+  const { mp, fire } = fakeMp({ cyberrp: { getApi: () => res.handle } });
+  mp.resources = { getCurrentName: () => 'phone' };
+  const api = createCyberRP(mp);
+  api.crouchBlock.set(true);
+  expect(crouchBlock.set).toHaveBeenCalledWith('phone', true);
+  fire('resourceStop'); expect(crouchBlock.releaseOwner).toHaveBeenCalledWith('phone');
+  const old = fakeResource(); const o = fakeMp({ cyberrp: { getApi: () => old.handle } });
+  o.mp.resources = { getCurrentName: () => 'phone' };
+  expect(() => createCyberRP(o.mp).crouchBlock.set(true)).toThrow(CyberRPUnavailable);
 });
