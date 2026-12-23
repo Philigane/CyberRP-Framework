@@ -164,7 +164,9 @@ export function createJobsService(d: Deps) {
         await d.money.drain();
         if (!d.money.byNumber(org.accountNumber)?.closed) throw new Error('Account closure write refused');
       }
-      await persist([sql('UPDATE organizations SET closed_at = NOW() WHERE id = ?', orgId)]);
+      // Its account is gone: nobody can pay what it issued, and it can no longer pay what it owes.
+      await persist([sql('UPDATE organizations SET closed_at = NOW() WHERE id = ?', orgId),
+        sql("UPDATE bills SET state = 'cancelled', settled_at = NOW() WHERE (organization_id = ? OR debtor_org_id = ?) AND state = 'due'", orgId, orgId)]);
       for (const m of orgMembers(orgId)) setDuty(m.characterId, orgId, false);
       org.closed = true;
       events.emit('closed', { orgId });

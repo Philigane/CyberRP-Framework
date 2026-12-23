@@ -777,6 +777,8 @@ export async function startCore(d: BootDeps): Promise<RunningCore | undefined> {
       if (!jobs.membershipsOf(characterId).some((m) => m.orgId === orgId))
         bills.debtorGone(characterId, orgId);
     });
+    // Closing an organisation cancels the bills it issued or owes (same split).
+    jobs.events.on('closed', ({ orgId }) => bills.orgClosed(orgId));
     function syncJobs(player: RPPlayer) {
       const state = players.state(player.id);
       if (!state || state.character.id !== player.character.id) return;

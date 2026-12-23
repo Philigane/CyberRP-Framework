@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { createBills } from '../../src/jobs/bills';
 import { harness } from './harness';
 
@@ -63,14 +63,59 @@ describe('jobs bills', () => {
     expect((await h.bills.issue({ orgId: 3, issuerCharacterId: 2, debtorCharacterId: 1, kind: 'invoice', amount: 10, reason: 'x' })).ok).toBe(false); // free job: no account
   });
 
-  it('a closed organisation keeps the bill due, refuses payment, lets the admin cancel', async () => {
+  it('closing an organisation cancels the due bills it issued and emits settled', async () => {
     const h = await setup();
-    const { bill } = await h.invoice(300, 4);
+    h.jobs.events.on('closed', ({ orgId }) => h.bills.orgClosed(orgId));
+    const { bill: due } = await h.invoice(300, 4);
+    const { bill: refused } = await h.invoice(200, 4);
+    const { bill: other } = await h.invoice(100, 2);
+    await h.bills.refuse(refused!.id, 1);
+    const settled = vi.fn();
+    h.bills.events.on('settled', settled);
+    expect(await h.jobs.closeOrg(4)).toEqual({ ok: true });
+    expect(h.bills.dueOf(1).map(b => b.id)).toEqual([other!.id]);
+    expect(h.bills.get(refused!.id)!.state).toBe('refused');
+    expect(settled.mock.calls).toEqual([[expect.objectContaining({ id: due!.id, state: 'cancelled', settledAt: new Date(0) })]]);
+    expect(await h.bills.pay(due!.id, 1, 'personal-1')).toEqual({ ok: false, reason: 'notFound' });
+    expect(h.money.byNumber('personal-1')!.balance).toBe(1000);
+  });
+
+  it('closing an organisation cancels the bills it still owes and emits settled', async () => {
+    const h = await setup();
+    h.jobs.events.on('closed', ({ orgId }) => h.bills.orgClosed(orgId));
+    const { bill } = await h.bills.issue({ orgId: 1, issuerCharacterId: 2, debtorOrgId: 2, kind: 'fine', amount: 250, reason: 'Stationnement' });
+    const settled = vi.fn();
+    h.bills.events.on('settled', settled);
+    expect(await h.jobs.closeOrg(2)).toEqual({ ok: true });
+    expect(h.bills.dueOfOrg(2)).toEqual([]);
+    expect(h.bills.ofOrg(1, 'due')).toEqual([]);
+    expect(settled.mock.calls).toEqual([[expect.objectContaining({ id: bill!.id, state: 'cancelled' })]]);
+  });
+
+  it('refuses a bill for a closed debtor organisation', async () => {
+    const h = await setup();
+    await h.jobs.closeOrg(2);
+    expect(await h.bills.issue({ orgId: 1, issuerCharacterId: 2, debtorOrgId: 2, kind: 'fine', amount: 250, reason: 'Stationnement' }))
+      .toEqual({ ok: false, reason: 'closed' });
+  });
+
+  it('cancels at load the due bills left by organisations closed earlier, issued or owed', async () => {
+    const h = await setup();
     await h.jobs.closeOrg(4);
-    expect(await h.bills.pay(bill!.id, 1, 'personal-1')).toEqual({ ok: false, reason: 'closed' });
-    expect(h.bills.get(bill!.id)!.state).toBe('due');
-    expect(await h.bills.cancel(bill!.id, 'admin')).toEqual({ ok: true });
-    expect(h.bills.get(bill!.id)!.state).toBe('cancelled');
+    const row = (id: number, over: object) => ({ id, organization_id: 1, issuer_character_id: null, debtor_character_id: 1, debtor_org_id: null,
+      plate: null, chip_serial: null, kind: 'invoice', amount: 10, reason: 'x', state: 'due', created_at: new Date(0), settled_at: null, paid_from_number: null, ...over });
+    const rows = [row(1, { organization_id: 4 }), row(2, { debtor_character_id: null, debtor_org_id: 4 }), row(3, {}),
+      row(4, { organization_id: 4, state: 'paid', settled_at: new Date(5), paid_from_number: 'personal-1' })];
+    const db = { ...h.db, query: async <T>(sql: string, params?: unknown[]) => (sql.includes('FROM bills') ? rows as T[] : h.db.query<T>(sql, params)) };
+    const bills = createBills({ db, jobs: h.jobs, money: h.money, config: h.config, now: () => new Date(9), log: h.log });
+    const settled = vi.fn();
+    bills.events.on('settled', settled);
+    h.calls.length = 0;
+    await bills.load();
+    expect([1, 2, 3, 4].map(id => bills.get(id)!.state)).toEqual(['cancelled', 'cancelled', 'due', 'paid']);
+    expect(settled.mock.calls.map(([b]) => [b.id, b.state])).toEqual([[1, 'cancelled'], [2, 'cancelled']]);
+    expect(h.calls.filter(c => c.sql.startsWith('UPDATE bills')).map(c => c.params)).toEqual([
+      ['cancelled', new Date(9), null, 1], ['cancelled', new Date(9), null, 2]]);
   });
 
   it('cancels only with the matching right; debtorGone cancels in memory', async () => {

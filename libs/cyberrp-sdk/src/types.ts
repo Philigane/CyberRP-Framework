@@ -298,6 +298,7 @@ export interface CyberRPServerApi {
     can(playerOrCharacterId: RPPlayer | number, orgId: number, right: JobRight): boolean;
     /** Throws on an invalid definition (name taken, grades). A company opens its account. */
     createOrg(def: { kind: OrgKind; name: string; authority?: boolean; grades: JobGrade[] }): Promise<OrgInfo>;
+    /** Its account must be empty. Cancels the due bills it issued or owes (`billSettled` for each). */
     closeOrg(id: number): Promise<boolean>;
     join(orgId: number, characterId: number): Promise<JobsResult>;
     /** The top rank is refused here: name a boss with `setBoss`. */

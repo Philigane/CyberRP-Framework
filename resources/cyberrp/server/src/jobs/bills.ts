@@ -49,6 +49,8 @@ export function createBills(d: Deps) {
     return sql('UPDATE bills SET state = ?, settled_at = ?, paid_from_number = ? WHERE id = ?', state, b.settledAt, paidFrom, b.id);
   }
 
+  const orgIsClosed = (id: number | null) => id !== null && d.jobs.org(id)?.closed === true;
+
   return {
     events,
     async load(): Promise<void> {
@@ -64,6 +66,12 @@ export function createBills(d: Deps) {
         bills.set(b.id, b);
         nextId = Math.max(nextId, b.id + 1);
       }
+      // Bills left due by organisations closed before closing cancelled them: nobody can pay them.
+      const stuck = [...bills.values()].filter(b => b.state === 'due' && (orgIsClosed(b.orgId) || orgIsClosed(b.debtorOrgId)));
+      if (!stuck.length) return;
+      if (!await write(stuck.map(b => settle(b, 'cancelled')))) d.log('CyberRP: [jobs] cancellation of closed organisations\' bills refused by the database');
+      d.log(`CyberRP: [jobs] ${stuck.length} due bills of closed organisations cancelled`);
+      for (const b of stuck) events.emit('settled', copy(b));
     },
     async issue(input: IssueInput): Promise<JobsResult & { bill?: Bill }> {
       const org = d.jobs.org(input.orgId);
@@ -72,6 +80,7 @@ export function createBills(d: Deps) {
       const debtorCharacterId = input.debtorCharacterId ?? null; const debtorOrgId = input.debtorOrgId ?? null;
       if ((debtorCharacterId === null) === (debtorOrgId === null)) return no('invalid');
       if (debtorOrgId !== null && !d.jobs.org(debtorOrgId)) return no('notFound');
+      if (orgIsClosed(debtorOrgId)) return no('closed');
       const plate = input.plate ?? null; const chipSerial = input.chipSerial ?? null;
       if ((plate !== null && (typeof plate !== 'string' || plate.length > 16)) || (chipSerial !== null && (typeof chipSerial !== 'string' || chipSerial.length > 16))) return no('invalid');
       const reason = input.reason.trim();
@@ -151,6 +160,15 @@ export function createBills(d: Deps) {
         if (b.debtorCharacterId === characterId && b.state === 'due' && (orgId === undefined || b.orgId === orgId)) {
           b.state = 'cancelled'; b.settledAt = d.now();
         }
+      }
+    },
+    /** Memory side of the jobs service's database cancellation when an organisation closes: bills it issued and bills it owes. */
+    orgClosed(orgId: number): void {
+      for (const b of bills.values()) {
+        if (b.state !== 'due' || (b.orgId !== orgId && b.debtorOrgId !== orgId)) continue;
+        b.state = 'cancelled'; b.settledAt = d.now();
+        d.log(`CyberRP: [jobs] bill ${b.id} cancelled: organisation ${orgId} closed`);
+        events.emit('settled', copy(b));
       }
     },
   };
