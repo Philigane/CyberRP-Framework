@@ -142,9 +142,10 @@ function fakeDb(order: string[]) {
 describe('startCore stop sequence', () => {
   afterEach(() => vi.restoreAllMocks());
 
-  async function started() {
+  async function started(rows?: (sql: string) => unknown[]) {
     const order: string[] = [];
     const db = fakeDb(order);
+    if (rows) db.query.mockImplementation(async (sql) => rows(sql));
     let timers = 0;
     const t = fakeDeps({
       createDb: vi.fn(async () => db) as never,
@@ -215,6 +216,17 @@ describe('startCore stop sequence', () => {
     for (const fn of t.handlers.get('vehicleDespawn') ?? []) (fn as Function)(9);
     expect(enter).toHaveBeenCalledWith(7, 9, 0); expect(exit).toHaveBeenCalledWith(7, 9); expect(despawn).toHaveBeenCalledWith(9);
     await vehicles.drain(); await t.core.stop();
+  });
+
+  it('settles the due bills of a closed organisation and tells the SDK listeners', async () => {
+    const t = await started((sql) => sql.includes('FROM bills') ? [{ id: 7, organization_id: 4, issuer_character_id: null, debtor_character_id: 3,
+      debtor_org_id: null, plate: null, chip_serial: null, kind: 'invoice', amount: 10, reason: 'x', state: 'due', created_at: new Date(0),
+      settled_at: null, paid_from_number: null }] : []);
+    const emit = vi.spyOn(Emitter.prototype, 'emit');
+    jobsServices.at(-1)!.events.emit('closed', { orgId: 4 });
+    expect(emit.mock.calls.filter(([event]) => String(event) === 'billSettled')).toEqual([
+      ['billSettled', { bill: expect.objectContaining({ id: 7, state: 'cancelled' }) }]]);
+    await t.core.stop();
   });
 
   it('ticks payroll every 10 seconds and clears its timer at stop', async () => {

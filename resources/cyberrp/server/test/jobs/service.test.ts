@@ -71,6 +71,14 @@ describe('jobs service', () => {
       params: [1, 1],
     }));
   });
+  it('closing an organisation cancels in the database the due bills it issued or owes', async () => {
+    const { jobs, calls } = await harness();
+    expect(await jobs.closeOrg(2)).toEqual({ ok: true });
+    expect(calls).toContainEqual(expect.objectContaining({
+      sql: "UPDATE bills SET state = 'cancelled', settled_at = NOW() WHERE (organization_id = ? OR debtor_org_id = ?) AND state = 'due'",
+      params: [2, 2],
+    }));
+  });
   it('starts and reconnects off duty; factions have no duty; members and duty emit events', async () => {
     const { jobs } = await harness();
     const member = vi.fn(), duty = vi.fn();

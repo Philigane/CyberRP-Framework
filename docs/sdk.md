@@ -193,7 +193,7 @@ Les données sont ensuite dans `player.ext.reputation`. La sauvegarde a lieu à 
 | `door` | `{ hash, state, by }`, `by` vaut `null` pour une action admin ou SDK |
 | `jobMemberChanged`, `jobDutyChanged` | `{ orgId, characterId }`, plus `onDuty` pour le second |
 | `jobPaid`, `jobPayMissed` | `{ characterId, orgId, amount }` |
-| `billIssued`, `billSettled` | `{ bill }` |
+| `billIssued`, `billSettled` | `{ bill }` ; le second part au paiement, au refus et à l’annulation, y compris à la fermeture d’une organisation |
 | `jobAnnounced` | `{ announcement }` |
 | `vehicleLocationChanged`, `vehicleLockChanged`, `vehicleOwnerChanged`, `vehicleCoOwnerAdded`, `vehicleChipIssued`, `vehicleDestroyed`, `vehicleDriverChanged` | `{ vehicle }` |
 
@@ -418,7 +418,7 @@ The data is then in `player.ext.reputation`. It is saved every `autosaveMinutes`
 | `door` | `{ hash, state, by }`, `by` is `null` for an admin or SDK action |
 | `jobMemberChanged`, `jobDutyChanged` | `{ orgId, characterId }`, plus `onDuty` for the second |
 | `jobPaid`, `jobPayMissed` | `{ characterId, orgId, amount }` |
-| `billIssued`, `billSettled` | `{ bill }` |
+| `billIssued`, `billSettled` | `{ bill }`; the second fires on payment, refusal and cancellation, including when an organisation closes |
 | `jobAnnounced` | `{ announcement }` |
 | `vehicleLocationChanged`, `vehicleLockChanged`, `vehicleOwnerChanged`, `vehicleCoOwnerAdded`, `vehicleChipIssued`, `vehicleDestroyed`, `vehicleDriverChanged` | `{ vehicle }` |
 

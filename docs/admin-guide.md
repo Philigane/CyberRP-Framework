@@ -94,6 +94,8 @@ Une entreprise paie ses salaires avec son propre compte. **Sans argent dessus, l
 
 Ajouter enfin les membres et le patron dans la fiche de l’organisation.
 
+Fermer une organisation demande un compte vide. La fermeture annule les factures et amendes encore dues, celles qu’elle a émises comme celles qu’elle doit. Celles restées en suspens d’une organisation fermée auparavant sont annulées au démarrage du serveur.
+
 #### 2. Terminaux
 
 Les joueurs gèrent leur organisation sur un ordinateur du monde. Se placer devant, à moins de 3 mètres et dans la dimension 0, puis ouvrir **F7 → Économie → Terminaux** :
@@ -296,6 +298,8 @@ The highest grade has every right. Outside factions, a right only works while on
 A company pays salaries from its own account. **With no money in it, salaries are not paid**, and a missed payment is not made up later. Credit the account in step 3.
 
 Finally, add the members and the boss in the organisation sheet.
+
+Closing an organisation requires an empty account. Closing cancels the invoices and fines still due, both those it issued and those it owes. Bills left due by an organisation closed earlier are cancelled when the server starts.
 
 #### 2. Terminals
 
