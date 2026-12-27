@@ -1,5 +1,6 @@
 import type { gamedataCharacter_Record, gameObject } from '@cybermp/client-types/game';
 import { createVisualCatalog, visualParts } from './puppet-catalog';
+import { previewPrivacy } from './preview-privacy';
 import bodies from './puppet-bodies.json';
 import { mp } from './mp';
 import { readBodySex } from './body';
@@ -430,9 +431,15 @@ export function createClinicPuppet(
         const sameBody = sourceSex === sex;
         const weights = morphTargetsOf(source);
         const catalog = createVisualCatalog(sex);
+        const privacy = previewPrivacy(sex, choices, (path) =>
+          hashOf(mp.game.redResourceReferenceScriptToken.FromString(path)),
+        );
+        const hiddenOnPreview = (component: AnyComponent, path: string, ref: unknown) =>
+          sex === 'male' &&
+          privacy.excludes(path, hashOf(ref), String(component.skinning?.bindName ?? ''));
         const replacementIds = new Set<number>();
         const replacedPaths = new Set<string>();
-        const orderedChoices = [...choices].sort(
+        const orderedChoices = [...privacy.view].sort(
           ([a], [b]) =>
             Number(catalog.isVariantRoot(a)) - Number(catalog.isVariantRoot(b)),
         );
@@ -441,7 +448,7 @@ export function createClinicPuppet(
           // variant. Applying an inactive or duplicate child as a top-level
           // recipe would replace unrelated geometry.
           if (isEyeSlot(name) || catalog.variantParent(name)) continue;
-          const ids = catalog.resolve(name, index, choices);
+          const ids = catalog.resolve(name, index, privacy.view);
           if (!ids) continue;
           if (catalog.isVariantRoot(name)) {
             log(
@@ -481,9 +488,9 @@ export function createClinicPuppet(
           ? liveComponents.flatMap((component) => {
               const kind = kindOf(component);
               if (kind === 'other') return [];
-              const path = pathOf(
-                kind === 'morph' ? component.morphResource : component.mesh,
-              );
+              const ref = kind === 'morph' ? component.morphResource : component.mesh;
+              const path = pathOf(ref);
+              if (hiddenOnPreview(component, path, ref)) return [];
               const baseSkin = bodyMesh(path) || armMesh(path);
               const normalized = path
                 .toLowerCase()
@@ -517,7 +524,9 @@ export function createClinicPuppet(
           : bodies[sex].components
               .filter(
                 (part) =>
-                  !eyeMesh(part.resource) && !replacedPaths.has(part.resource),
+                  !eyeMesh(part.resource) &&
+                  !replacedPaths.has(part.resource) &&
+                  !privacy.excludes(part.resource),
               )
               .map((part) => {
                 remember(part.resource, part.variant);
@@ -526,6 +535,7 @@ export function createClinicPuppet(
         for (const id of replacementIds) {
           const [kind, resource, variant, mask, bind] = visualParts[id]!;
           remember(resource!, variant!);
+          if (privacy.excludes(resource!, null, bind)) continue;
           const part = {
             kind: kind!,
             name: 'preview',
@@ -576,10 +586,12 @@ export function createClinicPuppet(
         if (!copies.length) throw new Error('no visual components to copy');
         const fittings = garments.map(({ record, parts }) => ({
           record,
-          components: parts.map((part) => ({
-            kind: part.kind === 'morph' ? 'morph' as const : 'mesh' as const,
-            copy: fromPart(part),
-          })),
+          components: parts
+            .filter((part) => !privacy.excludes(part.resource, null, part.bind))
+            .map((part) => ({
+              kind: part.kind === 'morph' ? 'morph' as const : 'mesh' as const,
+              copy: fromPart(part),
+            })),
         }));
         for (const garment of fittings) {
           for (const { copy } of garment.components) copies.push(copy);
@@ -717,8 +729,16 @@ export function createClinicPuppet(
           const installedNames = new Map<string, AnyComponent>();
           for (const component of installed) {
             const name = nameOf(component);
-            if (name !== '?') installedNames.set(name, component);
             const kind = kindOf(component);
+            if (sex === 'male' && kind !== 'other') {
+              // Reassembly can expose native parts with no resolvable CName.
+              const ref = kind === 'morph' ? component.morphResource : component.mesh;
+              if (hiddenOnPreview(component, pathOf(ref), ref)) {
+                component.Toggle(false);
+                continue;
+              }
+            }
+            if (name !== '?') installedNames.set(name, component);
             if (kind === 'other') continue;
             const key = meshKey(component, kind === 'morph' ? 'morph' : 'mesh');
             if (key) installedMeshes.set(key, component);
